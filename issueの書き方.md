@@ -12,11 +12,11 @@
 $ sudo apt update
 ```
 * 表の記述方法
-| 表 | 型番 |
+
+| 項目 | 型番等 |
 | :---: | :---: |
 | Raspberry Pi | Raspberry Pi Model 3B+ |
-| OS | Ubuntu18.04 |
-
+| OS | Ubuntu 18.04 |
 
 | TH 左寄せ | TH 中央寄せ | TH 右寄せ |
 | :--- | :---: | ---: |

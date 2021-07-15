@@ -28,5 +28,6 @@ $ sudo apt update
 
 ## 関連するissue
 似たようなissue、参考にしたurl等を貼る？
+[issueの例](https://github.com/masuko-shingo/jetson-nano/issues/3#issue-945026390)
 
 

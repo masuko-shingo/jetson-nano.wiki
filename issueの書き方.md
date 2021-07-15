@@ -13,14 +13,15 @@ $ sudo apt update
 ```
 * 表の記述方法
 | 表 | 型番 |
-| :--: | :--: |
+| :---: | :---: |
 | Raspberry Pi | Raspberry Pi Model 3B+ |
 | OS | Ubuntu18.04 |
+
 
 | TH 左寄せ | TH 中央寄せ | TH 右寄せ |
 | :--- | :---: | ---: |
 | TD | TD | TD |
-| TD | TD | TD 
+| TD | TD | TD |
 ## 関連するissue
 似たようなissue、参考にしたurl等を貼る？
 

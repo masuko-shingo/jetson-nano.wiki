@@ -24,6 +24,7 @@ $ sudo apt update
 | TD | TD | TD |
 
 * 図の挿入方法
+(Editで見て)
 ![回路図ロボシス課題１](https://user-images.githubusercontent.com/72721963/101239901-aa4b0a80-372e-11eb-9ddb-fcbab11e1ce7.png)
 
 ## 関連するissue

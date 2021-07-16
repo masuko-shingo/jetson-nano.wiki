@@ -29,5 +29,5 @@ $ sudo apt update
 ## 関連するissue
 似たようなissue、参考にしたurl等を貼る？
 [issueの例](https://github.com/masuko-shingo/jetson-nano/issues/3#issue-945026390)
-
+[Markdownの書き方チートシート](https://qiita.com/Qiita/items/c686397e4a0f4f11683d)
 

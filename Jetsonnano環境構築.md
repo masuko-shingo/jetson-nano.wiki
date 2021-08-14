@@ -1,16 +1,19 @@
 ## 環境構築
 ### microSDにフラッシュする
 まず、microSDにJetPackというOSを導入していきます。  
-JetPackは、Jetson系列のOS
+JetPackは、Jetson系列のOS  
 raspberryPiにOSを導入と同じやり方です
 私は、フラッシュする際に使うソフトはetcherを用いました。  
 JetPackサイト:https://developer.nvidia.com/embedded/jetpack  
+JetPack Archive：https://developer.nvidia.com/embedded/jetpack-archive  
 今回は、JetPack4.5.1を使っていきます。
+
 etcher：https://www.balena.io/etcher/
 
 ### ハードウェアの設定
-上記のURLに
-Jetson Nano Developer Kit　Guideとあるので、詳しい
+https://developer.nvidia.com/embedded/jetpack
+上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。
+#### 参考画像
 
 * 電源
 microUSB(5V)から

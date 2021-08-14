@@ -4,17 +4,16 @@
 JetPackは、Jetson系列のOS  
 raspberryPiにOSを導入と同じやり方です
 私は、フラッシュする際に使うソフトはetcherを用いました。  
-JetPackサイト:https://developer.nvidia.com/embedded/jetpack  
-JetPack Archive：https://developer.nvidia.com/embedded/jetpack-archive  
-今回は、JetPack4.5.1を使っていきます。
-
-etcher：https://www.balena.io/etcher/
+今回は、JetPack4.5.1を使っていきます。  
+* JetPackサイト：https://developer.nvidia.com/embedded/jetpack  
+* JetPack Archive：https://developer.nvidia.com/embedded/jetpack-archive  
+* etcher：https://www.balena.io/etcher/
 
 ### ハードウェアの設定
-https://developer.nvidia.com/embedded/jetpack
+https://developer.nvidia.com/embedded/jetpack  
 上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。
 #### 参考画像
-![Jetsonnano環境構築画像１](https://user-images.githubusercontent.com/72721963/129449954-d98d56a6-d6b3-4818-a926-5052f97524b7.png)
+![Jetsonnano環境構築画像２](https://user-images.githubusercontent.com/72721963/129450142-f498d82c-4e78-4957-90b9-a45ea2850295.png)
 * 電源
 microUSB(5V)から
 

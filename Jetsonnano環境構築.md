@@ -1,12 +1,32 @@
 ## 環境構築
 ### microSDにフラッシュする
 microSDにJetPackというOSを導入していきます。  
-フラッシュする際に使うソフトはetcherを用います。  
+raspberryPiにOSを導入と同じやり方です
+私は、フラッシュする際に使うソフトはetcherを用いました。  
 JetPackサイト:https://developer.nvidia.com/embedded/jetpack  
 今回は、JetPack4.5.1を使っていきます。
-### JetPackのセットアップ
+etcher：
 
-### ros(melodic)の導入
+### ハードウェアの設定
+上記のURLに
+Jetson Nano Developer Kit　Guideとあるので、詳しい
+
+* 電源
+microUSB(5V)から
+
+GPIOpinから
+
+pinの
+### JetPackのセットアップ
+microSDにフラッシュできたら  
+言語設定はEnglish(US)に設定します。
+わかりづらい場合は日本語でも問題ないと思いますが、日本語設定による不具合がたびたびでる可能性があります。
+タイムゾーンは東京に設定
+### ROS(melodic)の導入
+無事、設定が完了した後は、ROSを導入していきます。今回のJetpack4.5.1では、ubuntu-desktop(18.04)とほぼ同じ環境なので、  
+ubuntuのバージョンと合ったROSのバージョンROS(melodic)を導入します。
+→ubuntuのバージョン、ROSのバージョンについてはこちらのサイト
+
 
 ### 必要なパッケージ等の導入
 

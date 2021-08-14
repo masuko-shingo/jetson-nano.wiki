@@ -14,7 +14,7 @@ etcher：https://www.balena.io/etcher/
 https://developer.nvidia.com/embedded/jetpack
 上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。
 #### 参考画像
-
+![Jetsonnano環境構築画像１](https://user-images.githubusercontent.com/72721963/129449954-d98d56a6-d6b3-4818-a926-5052f97524b7.png)
 * 電源
 microUSB(5V)から
 

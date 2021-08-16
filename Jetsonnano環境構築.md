@@ -28,7 +28,7 @@ https://developer.nvidia.com/embedded/jetpack
 * GPIOpinから
 RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、
 pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
-#### 40ピンヘッダの詳細
+#### 40ピンヘッダの詳細(J41)
 ![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
 [参考]：https://www.jetsonhacks.com/nvidia-jetson-nano-j41-header-pinout/  
 この画面は、端末で、

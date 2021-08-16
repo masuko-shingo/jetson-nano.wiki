@@ -6,10 +6,8 @@ linux,ubuntuに慣れてない方は書籍等を読みながら進めると良�
 * GPUが搭載され、深層学習等に用いやすい
 * ロボット機体がturtlebot3ベースのため、搭載しやすい
 ## 環境
-
 ## 環境構築
-[参考]:https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit  
-
+[参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
 ### microSDにフラッシュする
 まず、microSDにJetPackというOSを導入していきます。  
 JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。

@@ -75,7 +75,7 @@ e-manualと同じ
 
 #### エラーについて
 bringupが通らないエラーについては下記のissueを参考にしてください。
-issueのurl：
+issueのurl：https://github.com/masuko-shingo/jetson-nano/issues/4
 ## 最後に
 これで環境構築、セットアップは終了です。
 次は、Turtlebot3のシステムを使ったSLAM、Navigationを行っていきます。

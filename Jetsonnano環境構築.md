@@ -7,12 +7,12 @@ linux,ubuntuに慣れてない方は書籍等を読みながら進めると良�
 * ロボット機体がturtlebot3ベースのため、搭載しやすい
 ## 環境
 ## 環境構築
+基本的には、[参考]のサイト通りに進めていけば問題ありませんが、各所で違う部分があります。
 [参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
-### microSDにフラッシュする
-まず、microSDにJetPackというOSを導入していきます。  
-JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。
-導入方法はraspberryPiにOSを導入する方法と同じです。
-私は、フラッシュする際に使うソフトはetcherを用いました。  
+### microSDカードに画像を書き込む
+まず、microSDにJetPackというOSを書き込んでいきます。  
+JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。  
+導入方法はraspberryPiにOSを導入する方法と同じです。私は、フラッシュする際に使うソフトはetcherを用いました。  
 今回は、JetPack4.5.1を使っていきます。  
 ※2021年8月16日 現在、最新のJetPackは4.6となっているため、下記のJetPack ArchiveからJetPack 4.5.1をインストールしてください。  
 * JetPackサイト：https://developer.nvidia.com/embedded/jetpack  

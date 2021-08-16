@@ -9,6 +9,7 @@ linux,ubuntuに慣れてない方は書籍等を読みながら進めると良�
 ## 環境構築
 基本的には、下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、手順やコマンドの説明を示していきます。  
 [参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
+
 ### microSDカードに画像を書き込む
 まず、microSDにJetPackというOSを書き込んでいきます。  
 JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。  
@@ -59,8 +60,9 @@ $ コマンド
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/  
 基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
 ## PCのセットアップ
+ROSの導入は省く
 
-## Jetsonnanoのセットアップ
+## SBC(Jetsonnano)のセットアップ
 .bashrcファイルを変更して
 PCとJetsonnano間の通信を行えるようにします
 
@@ -72,7 +74,8 @@ e-manualと同じ
 確認のため、Bringupを行います。
 
 ### 参考文献
-url
+url：
 
 これで環境構築、セットアップは終了です。
 次は、Turtlebot3のシステムを使ったSLAM、Navigationを行っていきます。
+url：

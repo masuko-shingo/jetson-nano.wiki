@@ -1,7 +1,7 @@
 ## はじめに
-linux、ubuntuをある程度使えるようになり、自律移動やnavigationが扱えるようになる
-ついでに物体認識など深層学習を用いた技術を扱えるようになる
-linux,ubuntuに慣れてない方は書籍等を読みながら進めると良いかもしれない
+linux、ubuntuをある程度使えるようになり、自律移動やnavigationが扱えるようになる  
+ついでに物体認識など深層学習を用いた技術を扱えるようになる  
+linux,ubuntuに慣れてない方は書籍等を読みながら進めると良いかもしれない  
 #### なぜJetsonNanoを使うか
 * GPUが搭載され、深層学習等に用いやすい
 * ロボット機体がturtlebot3ベースのため、搭載しやすい
@@ -12,6 +12,7 @@ JetPackは、Jetson系列のOSでJetson XZAVIA
 raspberryPiにOSを導入と同じやり方です
 私は、フラッシュする際に使うソフトはetcherを用いました。  
 今回は、JetPack4.5.1を使っていきます。  
+※2021年8月16日 現在、最新のJetPackは4.6となっているため、下記のJetPack ArchiveからJetPack 4.5.1をインストールしてください。  
 * JetPackサイト：https://developer.nvidia.com/embedded/jetpack  
 * JetPack Archive：https://developer.nvidia.com/embedded/jetpack-archive  
 * etcher：https://www.balena.io/etcher/

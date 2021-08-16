@@ -74,7 +74,7 @@ e-manualと同じ
 確認のため、Teleoperation(キー操作)を行います。
 
 #### エラーについて
-bringupが通らないエラーについては下記のissueを参考にしてください。
+bringupが通らないエラーについては下記のissueを参考にしてください。  
 issueのurl：https://github.com/masuko-shingo/jetson-nano/issues/4
 ## 最後に
 これで環境構築、セットアップは終了です。

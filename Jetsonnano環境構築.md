@@ -58,7 +58,7 @@ $ コマンド
 
 ## Turtlebot3システムについてのセットアップ
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/  
-基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
+基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順やコマンドの説明を示していきます。
 ## PCのセットアップ
 ROSの導入は省く
 

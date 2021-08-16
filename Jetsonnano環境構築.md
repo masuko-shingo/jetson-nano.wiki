@@ -1,7 +1,14 @@
+## はじめに
+linux、ubuntuをある程度使えるようになり、自律移動やnavigationが扱えるようになる
+ついでに物体認識など深層学習を用いた技術を扱えるようになる
+linux,ubuntuに慣れてない方は書籍等を読みながら進めると良いかもしれない
+#### なぜJetsonNanoを使うか
+* GPUが搭載され、深層学習等に用いやすい
+* ロボット機体がturtlebot3ベースのため、搭載しやすい
 ## 環境構築
 ### microSDにフラッシュする
 まず、microSDにJetPackというOSを導入していきます。  
-JetPackは、Jetson系列のOS  
+JetPackは、Jetson系列のOSでJetson XZAVIA  
 raspberryPiにOSを導入と同じやり方です
 私は、フラッシュする際に使うソフトはetcherを用いました。  
 今回は、JetPack4.5.1を使っていきます。  
@@ -14,12 +21,13 @@ https://developer.nvidia.com/embedded/jetpack
 上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。
 #### 参考画像
 ![Jetsonnano環境構築画像２](https://user-images.githubusercontent.com/72721963/129450142-f498d82c-4e78-4957-90b9-a45ea2850295.png)
-* 電源
-microUSB(5V)から
-
-GPIOpinから
-
-pinの
+#### 電源
+* microUSB(5V)から
+直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。
+* GPIOpinから
+RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、
+pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
+#### ピンヘッダの
 ### JetPackのセットアップ
 microSDにフラッシュできたら  
 言語設定はEnglish(US)に設定します。

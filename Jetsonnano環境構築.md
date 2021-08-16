@@ -55,5 +55,24 @@ $ コマンド
 ```
 コマンドについての説明
 
+## Turtlebot3システムについてのセットアップ
+[参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/  
+基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
+## PCのセットアップ
+
+## Jetsonnanoのセットアップ
+.bashrcファイルを変更して
+PCとJetsonnano間の通信を行えるようにします
+
+
+## OpenCRのセットアップ
+e-manualと同じ
+
+## Bringup
+確認のため、Bringupを行います。
+
 ### 参考文献
 url
+
+これで環境構築、セットアップは終了です。
+次は、Turtlebot3のシステムを使ったSLAM、Navigationを行っていきます。

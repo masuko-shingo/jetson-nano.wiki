@@ -82,7 +82,7 @@ ROSの導入は省く
 
 
 ## OpenCRのセットアップ
-e-manualと同じ
+e-manualと同様の内容
 
 ## 動作確認
 確認のため、Teleoperation(キー操作)を行います。

@@ -7,7 +7,7 @@ linux,ubuntuに慣れてない方は書籍等を読みながら進めると良�
 * ロボット機体がturtlebot3ベースのため、搭載しやすい
 ## 環境
 ## 環境構築
-基本的には、[参考]のサイト通りに進めていけば問題ありませんが、各所で違う部分があります。
+基本的には、下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、手順やコマンドの説明を示していきます。  
 [参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
 ### microSDカードに画像を書き込む
 まず、microSDにJetPackというOSを書き込んでいきます。  

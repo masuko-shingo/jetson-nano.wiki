@@ -79,6 +79,7 @@ url：https://www.amazon.co.jp/Raspberry-Pi%E3%81%A7%E5%AD%A6%E3%81%B6-ROS%E3%83
 * 
 url：
 
+## 最後に
 これで環境構築、セットアップは終了です。
 次は、Turtlebot3のシステムを使ったSLAM、Navigationを行っていきます。
-url：
+SLAM、Navigationのページに移動するurl：

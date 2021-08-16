@@ -73,7 +73,9 @@ e-manualと同じ
 ## 動作確認
 確認のため、Teleoperation(キー操作)を行います。
 
-
+#### エラーについて
+bringupが通らないエラーについては下記のissueを参考にしてください。
+issueのurl：
 ## 最後に
 これで環境構築、セットアップは終了です。
 次は、Turtlebot3のシステムを使ったSLAM、Navigationを行っていきます。

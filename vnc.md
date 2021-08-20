@@ -1,0 +1,50 @@
+## vncを有効にする
+jetsonnanoにログイン
+```
+$ sudo vncpasswd
+$ sudo vncserver
+$ sudo vncserver -display :0 -passwordfile ~/.vnc/passwd
+$ vncserver -display :0 -passwordfile ~/.vnc/passwd
+$ vncserver -display :1 -passwordfile ~/.vnc/passwd
+$ x0vncserver -display :0 -passwordfile ~/.vnc/passwd
+$ x0vncserver -display :1 -passwordfile ~/.vnc/passwd
+```
+上記のコマンドを上から順に実行した後  
+PCで
+#### ubuntuの場合
+ホットキー(windowsキー)を入力し、出てきた検索バーに
+```
+vnc
+```
+と入力し、Remminaを選択  
+RDPと表示されている右横の▼を選択、  
+プルダウンからVNCを選択した後  
+VNCの横にある入力エリアにjetsonnanoのIPアドレスを入力  
+jetsonanoのIPアドレス名の別タブが開き、画面が表示される  
+マウスカーソルを動かし新しいターミナルを開く、文字を入力できれば完了
+## rvizのデモ
+jetsonnano側
+端末から
+```
+$ roscore
+```
+更に別端末から
+```
+$ rviz
+```
+を実行
+無事rvizが開ければ完了
+### rvizが開かない
+roscoreをしていない
+している、もしくは通らない場合は、  
+jetsonnanoの端末で
+```
+$ vi .bashrc
+```
+と実行し、
+```
+export ROS_MASTER_URI=http://localhost:11311
+export ROS_HOSTNAME=localhost
+```
+と変更(もともとあった行は変更せず、コメントアウトすると楽)  
+その後、再度rvizのデモを試す。

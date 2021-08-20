@@ -6,7 +6,7 @@ Jetsonnano側で
 ```
 $ ifconig
 ```
-で現在のIPアドレスを確認
+で現在のIPアドレスを確認  
 ※例
 ```
 wlan0: flags ...

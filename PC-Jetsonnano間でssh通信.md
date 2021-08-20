@@ -30,17 +30,19 @@ $ ssh jetsonnano@10.0.0.**
 $ ssh jetsonnano@192.168.0.***
 ```
 ログイン後、/dev/ttyUSB0が存在するか確認し、権限を与える
-(存在しなかったらおそらくLidar等のUSBが刺さってない)
+(存在しなかったらおそらくLidarのUSBが刺さってない)
 ```
 $ cd ~/catkin_ws/src/hls_lfcd_lds_driver/applications
 $ ls /dev/ttyUSB0
 $ sudo chmod a+rw /dev/ttyUSB0
 ```
-このままbringupできないので、/dev/ttyACM0が存在するか確認して、権限を与える
+続けて/dev/ttyACM0が存在するか確認して、権限を与える
+(存在しなかったらおそらくOpenCRのUSBが刺さってない)
 ```
 $ ls /dev/ttyACM0
 $ sudo chmod 777 /dev/ttyACM0
 ```
+
 ## IPアドレスが変わっていた場合
 
 ## うまく行かなかった場合

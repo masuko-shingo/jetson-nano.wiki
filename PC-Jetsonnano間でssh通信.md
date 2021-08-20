@@ -42,8 +42,17 @@ $ sudo chmod a+rw /dev/ttyUSB0
 $ ls /dev/ttyACM0
 $ sudo chmod 777 /dev/ttyACM0
 ```
+ctrl+alt+tで別端末を開いて、
+再度ssh通信でjetsonnanoにログイン
+ログイン後teleop_keyする
+```
+$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch  
+```
 
 ## IPアドレスが変わっていた場合
+```
+$ roslaunch turtlebot3_bringup turtlebot3_robot.launch 
+```
 
 ## うまく行かなかった場合
 https://github.com/masuko-shingo/jetson-nano/issues/4

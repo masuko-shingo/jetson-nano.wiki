@@ -2,6 +2,7 @@
 jetsonnanoにログイン
 ```
 $ sudo vncpasswd
+pass:turtlebot
 $ sudo vncserver
 $ sudo vncserver -display :0 -passwordfile ~/.vnc/passwd
 $ vncserver -display :0 -passwordfile ~/.vnc/passwd

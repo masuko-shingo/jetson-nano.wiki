@@ -50,8 +50,20 @@ $ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
 
 ## IPアドレスが変わっていた場合
+pc、jetsonnanoどちらも
 ```
-$ roslaunch turtlebot3_bringup turtlebot3_robot.launch 
+$ vi .bashrc
+ROS_MASTER＝IPアドレス:11311
+HOSTNAME=IPアドレス
+```
+IPアドレスを正しく変更、もしくは、コメントアウトし、新しくその二行を追加する。
+```
+# 変更前
+# ROS_MASTER＝変更前IPアドレス:11311
+# HOSTNAME=変更前IPアドレス
+# 変更後
+ROS_MASTER＝IPアドレス:11311
+HOSTNAME=IPアドレス
 ```
 
 ## うまく行かなかった場合

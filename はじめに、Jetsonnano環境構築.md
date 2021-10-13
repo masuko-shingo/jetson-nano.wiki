@@ -17,7 +17,7 @@ YOLO等を通して、深層学習を用いた物体認識について動かし�
 ## 環境
 今回使う環境は以下の通りです。  
 (使う機材や環境をまとめた表を載せる）
-## Jetsonnano環境構築
+## Jetsonnano環境構築(TA向け)
 最初は、Jesonnanoのセットアップを行っていきます。  
 基本的には、下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、手順やコマンドの説明を示していきます。  
 [参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
@@ -78,7 +78,7 @@ $ コマンド
 依存パッケージ等をインストールしていきます。  
 ROSの導入は省く
 
-## SBC(Jetsonnano)のセットアップ(TA向け)
+## SBC(Jetsonnano)のセットアップ
 .bashrcファイルを変更して、PCとJetsonnano間の通信を行えるようにします。
 
 

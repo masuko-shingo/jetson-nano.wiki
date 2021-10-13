@@ -78,7 +78,7 @@ $ コマンド
 依存パッケージ等をインストールしていきます。  
 ROSの導入は省く
 
-## SBC(Jetsonnano)のセットアップ
+## SBC(Jetsonnano)のセットアップ(TA向け)
 .bashrcファイルを変更して、PCとJetsonnano間の通信を行えるようにします。
 
 

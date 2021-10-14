@@ -56,6 +56,13 @@ microSDにフラッシュできたら
 タイムゾーンは東京に設定
 時間設定について
 ネットワーク設定について
+
+### vncの設定
+
+[参考]vino
+* https://www.answertopia.com/ubuntu/ubuntu-remote-desktop-access-with-vnc/
+* https://www.answertopia.com/ubuntu/ubuntu-remote-desktop-access-with-vino/
+
 ### ROS(melodic)の導入
 JetPackの設定が完了した後は、ROSを導入していきます。  
 今回のJetpack4.5.1では、ubuntu-desktop(18.04)とほぼ同じ環境なので、ubuntuのバージョンと合ったROSのバージョンROS(melodic)を導入します。  

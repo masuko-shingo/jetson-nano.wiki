@@ -107,3 +107,14 @@ RLException：<rosparam>タグの読み込みエラー：
 XMLは<rosparamcommand = "load" file = "$（find turtlebot3_navigation）/ param / costmap_common_params _ $（arg model）.yaml" ns = "global_costmap" />
 例外のトレースバックがログファイルに書き込まれました
 ```
+/opt/ros/melodic/share/turtlebot3_navigation/param/costmap_common_params_.yamlがあるか確認
+```
+masuko@masuko-PC-VKM24BZG1:~$ cd /opt/ros/melodic/share/turtlebot3_navigation/param
+masuko@masuko-PC-VKM24BZG1:/opt/ros/melodic/share/turtlebot3_navigation/param$ ls
+base_local_planner_params.yaml        dwa_local_planner_params_burger.yaml     local_costmap_params.yaml
+costmap_common_params_burger.yaml     dwa_local_planner_params_waffle.yaml     move_base_params.yaml
+costmap_common_params_waffle.yaml     dwa_local_planner_params_waffle_pi.yaml
+costmap_common_params_waffle_pi.yaml  global_costmap_params.yaml
+```
+存在しない  
+上記、slamの際にも生じたエラーと似た事例か？  

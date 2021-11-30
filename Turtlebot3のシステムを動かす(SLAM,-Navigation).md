@@ -273,6 +273,8 @@ masuko@masuko-PC-VKM24BZG1:~$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.
 ```
 緑の小さい矢印(パーティクル)がロボットモデルぐらいまで収束するまでランドマークと合わせ続ける
 ## rosbag
+参考：
+https://qiita.com/srs/items/f6e2c36996e34bcc4d73
 ### record
 ```
 $ rosbag record -a

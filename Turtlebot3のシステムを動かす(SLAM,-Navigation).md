@@ -229,6 +229,11 @@ jetsonnano$ roslaunch turtlebot3_bringup turtlebot3_robot.launch
 PC$ export TURTLEBOT3_MODEL=${TB3_MODEL}
 PC$ roslaunch turtlebot3_slam turtlebot3_slam.launch
 ```
-※export TURTLEBOT3_MODEL=${TB3_MODEL}は.bashrcに記述している場合は不要 
+※export TURTLEBOT3_MODEL=${TB3_MODEL}は.bashrcに記述している場合は不要　
 ※bringup時source ~/.bashrcの打ち忘れがあるとlidarのトピックが飛んでこず、rvizにmap,robotmodelに問題が発生する 
+別端末、PC側で
+```
+PC$ export TURTLEBOT3_MODEL=burger
+PC$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
+```
 ## rqt

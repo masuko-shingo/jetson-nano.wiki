@@ -711,4 +711,10 @@ process[rviz-5]: started with pid [12298]
 [ WARN] [1638304599.896375032]: No laser scan received (and thus no pose updates have been published) for 71.574128 seconds.  Verify that data is being published on the /scan topic.
 
 ```
-2d_pose_estimateした所、amclに問題が起きたようなポップアップが出現する
+2d_pose_estimateした所、amclに問題が起きたようなポップアップが出現する  
+rosbag取得(2021-12-01-06-15-13.bag)  
+動画(turtlebot3navigation-room-2021-12-01_06.13.23.mp4)  
+
+```
+
+```

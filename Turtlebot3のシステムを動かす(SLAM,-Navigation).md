@@ -247,6 +247,21 @@ rosrun map_server map_saver -f ~/map
 生成されるファイルはmap.pgmとmap.yaml  
 保存後は名前を変更してわかりやすく
 ## Navigation
-
-
+bringupまで同工程 
+PC側で
+```
+PC$ roscore
+```
+nano側で
+```
+PC$ ssh jetsonnano@192.168.0.57
+jetsonnano$ roslaunch turtlebot3_bringup turtlebot3_robot.launch
+```
+再度PC側
+```
+PC$ export TURTLEBOT3_MODEL=${TB3_MODEL}
+PC$ roslaunch turtlebot3_navigation turtlebot3_navigation.launch map_file:=$HOME/map.yaml
+```
+※export TURTLEBOT3_MODEL=${TB3_MODEL}は.bashrcに記述している場合は不要  
+※デフォルトで生成される地図ファイルは、＄HOMEにmap.yamlが生成されるが、名前、保存されている場所(パス)を変更した場合は対応させる。
 ## rqt

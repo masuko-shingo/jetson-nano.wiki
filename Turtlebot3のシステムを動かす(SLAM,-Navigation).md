@@ -241,7 +241,8 @@ PC$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
 rosrun map_server map_saver -f ~/map
 ```
-/home/（ユーザー名）に保存される　
+-fは地図をどこに保存するかのパスを指定できる　
+この場合/home/（ユーザー名）に保存される　
 生成されるファイルはmap.pgmとmap.yaml　
 保存後は名前を変更してわかりやすく
 ## Navigation

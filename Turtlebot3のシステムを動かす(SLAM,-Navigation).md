@@ -213,7 +213,7 @@ currently:	linear vel 0.03	 angular vel 0.0
 currently:	linear vel 0.04	 angular vel 0.0 
 ```
 動作できたらOK
-## Navigation
+## Slam
 bringupまで同工程 
 PC側で
 ```
@@ -236,4 +236,15 @@ PC$ roslaunch turtlebot3_slam turtlebot3_slam.launch
 PC$ export TURTLEBOT3_MODEL=burger
 PC$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
+ロボットを動かし、マッピングする
+マッピングした地図を保存
+```
+rosrun map_server map_saver -f ~/map
+```
+/home/（ユーザー名）に保存される　
+生成されるファイルはmap.pgmとmap.yaml　
+保存後は名前を変更してわかりやすく
+## Navigation
+
+
 ## rqt

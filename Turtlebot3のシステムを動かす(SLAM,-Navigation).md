@@ -262,6 +262,14 @@ jetsonnano$ roslaunch turtlebot3_bringup turtlebot3_robot.launch
 PC$ export TURTLEBOT3_MODEL=${TB3_MODEL}
 PC$ roslaunch turtlebot3_navigation turtlebot3_navigation.launch map_file:=$HOME/map.yaml
 ```
+map_fileはslamで保存した地図を選択する.  
 ※export TURTLEBOT3_MODEL=${TB3_MODEL}は.bashrcに記述している場合は不要  
 ※デフォルトで生成される地図ファイルは、＄HOMEにmap.yamlが生成されるが、名前、保存されている場所(パス)を変更した場合は対応させる。
+rvizが開き、マップ、ロボットモデル、などが表示されていれば成功  
+rviz画面上部にある2destimateをクリックし、ロボットが現在居る位置を設定する。ドラッグすることによって向きを指定できる。
+2destimateで現在位置を合わせたら、teleopで散らばったパーティクルを収束させる。  
+```
+masuko@masuko-PC-VKM24BZG1:~$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
+```
+緑の小さい矢印(パーティクル)がロボットモデルぐらいまで収束するまでランドマークと合わせ続ける
 ## rqt

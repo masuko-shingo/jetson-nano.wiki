@@ -213,4 +213,22 @@ currently:	linear vel 0.03	 angular vel 0.0
 currently:	linear vel 0.04	 angular vel 0.0 
 ```
 動作できたらOK
+## Navigation
+bringupまで同工程 
+PC側で
+```
+PC$ roscore
+```
+nano側で
+```
+PC$ ssh jetsonnano@192.168.0.57
+jetsonnano$ roslaunch turtlebot3_bringup turtlebot3_robot.launch
+```
+再度PC側
+```
+PC$ export TURTLEBOT3_MODEL=${TB3_MODEL}
+PC$ roslaunch turtlebot3_slam turtlebot3_slam.launch
+```
+※export TURTLEBOT3_MODEL=${TB3_MODEL}は.bashrcに記述している場合は不要 
+※bringup時source ~/.bashrcの打ち忘れがあるとlidarのトピックが飛んでこず、rvizにmap,robotmodelに問題が発生する 
 ## rqt

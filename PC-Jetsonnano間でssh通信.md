@@ -66,5 +66,9 @@ ROS_MASTER＝IPアドレス:11311
 HOSTNAME=IPアドレス
 ```
 
-## うまく行かなかった場合
+## ssh通信がうまく行かなかった場合
 https://github.com/masuko-shingo/jetson-nano/issues/4
+
+### WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!
+https://www.niandc.co.jp/sol/tech/date20150729_507.php
+https://qiita.com/hnw/items/0eeee62ce403b8d6a23c

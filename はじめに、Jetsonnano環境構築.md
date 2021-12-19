@@ -37,7 +37,7 @@ https://developer.nvidia.com/embedded/jetpack
 上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。
 #### 参考画像
 ![Jetsonnano環境構築画像２](https://user-images.githubusercontent.com/72721963/129450142-f498d82c-4e78-4957-90b9-a45ea2850295.png)
-ハードウェアの情報(DEVELOPER KIT SETUP AND HARDWARE)：Jetson Nano Developer Kit Guide pdf5,6,7ページ
+ハードウェアの情報(DEVELOPER KIT SETUP AND HARDWARE)：Jetson Nano Developer Kit Guide pdf5~9ページ
 #### 電源  (J28:Micro B USB)
 * microUSB(5V)から
 直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。

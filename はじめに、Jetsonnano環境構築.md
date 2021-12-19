@@ -72,10 +72,29 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 ![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
 #### DC電源  (J25:Power Jack)
 ```
-• [J25] Power jack for 5V⎓4A power supply. Accepts a 2.1×5.5×9.5 mm plug with
-positive polarity.
+[J25] Power jack for 5V⎓4A power supply. Accepts a 2.1×5.5×9.5 mm plug with
+positive polarit.
 ```
-
+pdf 9ページ
+```
+Other Power Supply Options
+If the developer kit’s total load is expected to exceed 2A, e.g., due to peripherals
+attached to the carrier board, connect the J48 Power Select Header pins to disable power
+supply via Micro-USB and enable 5V⎓4A via the J25 power jack. Another option is to
+supply 5V⎓5A via the J41 expansion header (2.5A per pin).
+The J25 power jack is 9.5 mm deep, and accepts positive polarity plugs with 2.1 mm inner diameter and 5.5 mm outer diameter. As an example, NVIDIA has validated
+Adafruit’s GEO241DA-0540 Power Supply for use with Jetson Nano Developer Kit.
+```
+和訳
+```
+その他の電源オプション
+周辺機器などにより、開発キットの総負荷が2Aを超えることが予想される場合
+キャリアボードに接続する場合は、J48パワーセレクトヘッダーのピンを接続して
+を供給し、J25 電源ジャック経由で 5V⎓4A を有効にします。もう一つの選択肢は
+J41 拡張ヘッダーから 5V⎓5A を供給します（各ピン 2.5A）。
+J25 電源ジャックの奥行きは 9.5 mm で、内径 2.1 mm、外径 5.5 mm の正極性プラグが使用可能です。一例として、NVIDIA社が検証した
+AdafruitのGEO241DA-0540電源は、Jetson Nano Developer Kitで使用することができます。
+```
 * アダプタ  
 https://www.amazon.co.jp/exec/obidos/ASIN/B015RKFAA2/karaage0703-22/
 * ジャンパーピン  

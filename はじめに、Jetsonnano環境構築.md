@@ -34,11 +34,35 @@ JetPackは、JetsonモジュールをサポートしているOS(オペレーシ�
 
 ### ハードウェアの設定
 https://developer.nvidia.com/embedded/jetpack  
-上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。
+上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。  
+ハードウェアの情報(DEVELOPER KIT SETUP AND HARDWARE)：Jetson Nano Developer Kit Guide pdf5~9ページ
 #### 参考画像
 ![Jetsonnano環境構築画像２](https://user-images.githubusercontent.com/72721963/129450142-f498d82c-4e78-4957-90b9-a45ea2850295.png)
-ハードウェアの情報(DEVELOPER KIT SETUP AND HARDWARE)：Jetson Nano Developer Kit Guide pdf5~9ページ
+
 #### 電源  (J28:Micro B USB)
+8,9ページ
+```
+Micro-USB Power Supply Options
+Out of the box, the developer kit is configured to accept power via the Micro-USB
+connector. Note that some Micro-USB power supplies are designed to output slightly 
+Jetson Nano Developer Kit DA_09402_003 | 5
+more than 5V to account for voltage loss across the cable. For example, Adafruit’s
+GEO151UB-6025 Power Supply (validated by NVIDIA for use with the Jetson Nano
+Developer Kit) is designed to provide 5.25V. The critical point is that the Jetson Nano
+module requires a minimum of 4.75V to operat
+```
+和訳
+```
+Micro-USB電源のオプション
+開発キットは、Micro-USB経由で電源を供給するように設定されています。
+コネクタに接続します。ただし、Micro-USB電源の中には、出力が若干小さくなるように設計されているものがあります。
+Jetson Nano Developer Kit DA_09402_003 | 5
+ケーブルの電圧損失を考慮し、5V以上の電圧で使用してください。例えば、Adafruit社の
+GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されています。
+デベロッパーキット）は、5.25Vを供給するように設計されています。重要なのは、Jetson Nanoは5.25Vを供給するように設計されていることです。
+モジュールが動作するには、最低でも4.75Vが必要です。
+```
+
 * microUSB(5V)から
 直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。
 * GPIOpinから

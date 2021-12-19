@@ -48,9 +48,10 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 #### DC電源  
 * アダプタ  
 https://www.amazon.co.jp/exec/obidos/ASIN/B015RKFAA2/karaage0703-22/
-
 * ジャンパーピン  
 https://www.amazon.co.jp/BULLET-Bullet-%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%91%E3%83%BC%E3%83%94%E3%83%B35%E8%89%B2%E3%82%BB%E3%83%83%E3%83%88-JP02/dp/B005KVKKRC/ref=pd_sbs_2/357-4633742-6187440?pd_rd_w=ioLJ0&pf_rd_p=4e34a507-1281-42ae-953a-93a761caa89c&pf_rd_r=QR08AXXFZ3ZZ5AV5X0MN&pd_rd_r=6d0faf28-06bc-4f5f-ad8a-b0605bf30cc4&pd_rd_wg=RE4CV&pd_rd_i=B005KVKKRC&psc=1
+* ケーブル(DCジャック外形5.5内径2.1)
+https://www.amazon.co.jp/SODIAL-USB-2-1mm-5-5mm%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BFDC%E3%83%90%E3%83%AC%E3%83%AB%E3%82%AA%E3%82%B9%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E9%9B%BB%E6%BA%90%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%97%E3%83%A9%E3%82%B0%E3%80%81USB-DC%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB-1M%EF%BC%885V%EF%BC%9FDC-12V%EF%BC%89/dp/B07B6HVWXH/ref=sr_1_15?keywords=%E5%87%BA%E5%8A%9B5v4a+dc&qid=1639907219&sr=8-15
 
 [参考]
   

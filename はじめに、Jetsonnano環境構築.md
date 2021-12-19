@@ -46,13 +46,15 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 #### 40ピンヘッダの詳細(J41)
 ![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
 * DC電源
-アダプタ
+アダプタ  
 https://www.amazon.co.jp/exec/obidos/ASIN/B015RKFAA2/karaage0703-22/
-ジャンパーピン
+
+ジャンパーピン  
 https://www.amazon.co.jp/BULLET-Bullet-%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%91%E3%83%BC%E3%83%94%E3%83%B35%E8%89%B2%E3%82%BB%E3%83%83%E3%83%88-JP02/dp/B005KVKKRC/ref=pd_sbs_2/357-4633742-6187440?pd_rd_w=ioLJ0&pf_rd_p=4e34a507-1281-42ae-953a-93a761caa89c&pf_rd_r=QR08AXXFZ3ZZ5AV5X0MN&pd_rd_r=6d0faf28-06bc-4f5f-ad8a-b0605bf30cc4&pd_rd_wg=RE4CV&pd_rd_i=B005KVKKRC&psc=1
 
 [参考]
-* 
+  
+* https://karaage.hatenadiary.jp/entry/2019/08/19/073000
 * https://www.jetsonhacks.com/nvidia-jetson-nano-j41-header-pinout/  
 * https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/hw_setup_jetson_io.html
 

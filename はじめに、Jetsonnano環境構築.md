@@ -167,5 +167,5 @@ SLAM、Navigationのページに移動するurl：https://github.com/masuko-shin
 ### 参考文献
 * Raspberry Piで学ぶ ROSロボット入門  
 url：https://www.amazon.co.jp/Raspberry-Pi%E3%81%A7%E5%AD%A6%E3%81%B6-ROS%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%85%A5%E9%96%80-%E4%B8%8A%E7%94%B0-%E9%9A%86%E4%B8%80/dp/4822239292/ref=asc_df_4822239292/?tag=jpgo-22&linkCode=df0&hvadid=295706574430&hvpos=&hvnetw=g&hvrand=14626331669425143640&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009299&hvtargid=pla-526453135916&psc=1&th=1&psc=1  
-* 
-url：
+* nvidia developer jetpack sdk
+url：https://developer.nvidia.com/embedded/jetpack

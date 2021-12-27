@@ -40,7 +40,7 @@ https://developer.nvidia.com/embedded/jetpack
 ![Jetsonnano環境構築画像２](https://user-images.githubusercontent.com/72721963/129450142-f498d82c-4e78-4957-90b9-a45ea2850295.png)
 
 #### 電源  (J28:Micro B USB)
-pdf 8,9ページ
+Jetson Nano Developer Kit Guide pdf 8,9ページ
 ```
 Micro-USB Power Supply Options
 Out of the box, the developer kit is configured to accept power via the Micro-USB
@@ -63,10 +63,10 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 モジュールが動作するには、最低でも4.75Vが必要です。
 ```
 
-* microUSB(5V)から
+* microUSB(5V)から  
 直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。
-* GPIOpinから
-RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、
+* GPIOpinから  
+RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、  
 pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 
 #### 40ピンヘッダの詳細(J41)
@@ -77,7 +77,7 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 [J25] Power jack for 5V⎓4A power supply. Accepts a 2.1×5.5×9.5 mm plug with
 positive polarit.
 ```
-pdf 9ページ
+Jetson Nano Developer Kit Guide pdf 9ページ
 ```
 Other Power Supply Options
 If the developer kit’s total load is expected to exceed 2A, e.g., due to peripherals

@@ -45,13 +45,36 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 ```
 
 * microUSB(5V)から  
-直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。
+直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。  
+アダプタurl
+
 * GPIOpinから  
+- 5V2.5A供給
 RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、  
-pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
+pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。  
+- 5V5A供給
+pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。 
+[ケーブルの図]  
+[OpenCRとjetsonnanoを接続した状態の図]
 
 #### 40ピンヘッダの詳細(J41)
 ![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
+
+#### 5V5A給電ケーブル
+[ケーブルの図]  
+○cmのケーブルを、赤2本、黒1本用意する  
+[図]  
+ケーブルの両側の被覆を1cm剥く  
+[図]  
+被服を向いた片方にピンコネクタ端子(メス)を圧着する  
+[図]  
+圧着した端子を3ピンコネクタに接続  
+[図]  
+もう片方にOpenCR端子を接続
+jetsonnano側端子  
+URL
+OpenCR側端子  
+URL
 
 #### DC電源  (J25:Power Jack)
 ```

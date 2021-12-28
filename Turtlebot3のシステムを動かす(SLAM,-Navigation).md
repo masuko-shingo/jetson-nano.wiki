@@ -4,7 +4,42 @@
 ## Bringup
 ## 準備
 jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
-電源投入
+- 電源投入
+→microUSB Bの場合は接続
+→ripoバッテリーの場合はOpenCRのスイッチをONに
+## PCとjetsonnanoを接続する
+モニタにログイン画面が表示されたら、パスワードを入力
+```
+# turtlebot
+```
+ここにログイン画面の図を挿入
+ログイン後GUIが表示されたら、  
+GUIのホーム画面の図を挿入  
+左側のアイコンが並ぶ部分(以下、doc:ドックと呼称する)にある黒いアイコンを選択
+図を挿入  
+※ docが無い場合は、キーボードのホットキー(windowsマーク等のキー)を押す
+図を挿入
+このような画面になるので、画面上部のシークバーに
+```
+# terminal
+```
+と入力
+terminal(端末)と言う名前の黒いアイコンを選択する。  
+選択するとterminalが開く
+図を挿入  
+terminalに
+```
+$ ifconfig
+```
+と入力する  
+- ifconfig
+ifconfigは、WiFiやEthernet等の接続状況や、IPアドレス等の詳細を表示するコマンド。
+
+図を挿入  
+wnp0を確認する  
+wnp0をハイライト、IPアドレスに下線を引いた図を挿入  
+赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
+
 ## IPアドレスが変更されていた場合
 PC側で
 ROS_MASTER等のIPを変更する
@@ -41,7 +76,7 @@ $ ssh jetsonnano@192.168.0.57
 $ cd ~/catkin_ws/src/hls_lfcd_lds_driver/applications
 $ ls /dev/ttyUSB0
 ```
-例:存在しない場合  
+存在しない場合のメッセージ例  
 ```
 $ Permission denied
 ```

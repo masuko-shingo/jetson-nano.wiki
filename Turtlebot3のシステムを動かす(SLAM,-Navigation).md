@@ -4,8 +4,8 @@
 ## Bringup
 ## 準備
 jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
-- 電源投入
-→microUSB Bの場合は接続
+- 電源投入  
+→microUSB Bの場合は接続  
 →ripoバッテリーの場合はOpenCRのスイッチをONに
 ## PCとjetsonnanoを接続する
 モニタにログイン画面が表示されたら、パスワードを入力
@@ -32,7 +32,7 @@ terminalに
 $ ifconfig
 ```
 と入力する  
-- ifconfig
+- ifconfig  
 ifconfigは、WiFiやEthernet等の接続状況や、IPアドレス等の詳細を表示するコマンド。
 
 図を挿入  

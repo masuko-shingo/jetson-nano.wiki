@@ -41,6 +41,10 @@ $ ssh jetsonnano@192.168.0.57
 $ cd ~/catkin_ws/src/hls_lfcd_lds_driver/applications
 $ ls /dev/ttyUSB0
 ```
+例:存在しない場合  
+```
+$ Permission denied
+```
 存在する場合は権限を与える  
 (存在しなかったらおそらくLidarのUSBが接続されていない)
 ```
@@ -245,7 +249,8 @@ rosrun map_server map_saver -f ~/map
 -fは地図をどこに保存するかのパスを指定できる  
 この場合/home/（ユーザー名）に保存される  
 生成されるファイルはmap.pgmとmap.yaml  
-保存後は名前を変更してわかりやすく
+保存後は名前を変更してわかりやすく  
+※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨
 ## Navigation
 bringupまで同工程 
 PC側で

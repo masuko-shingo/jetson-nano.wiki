@@ -8,6 +8,7 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 →microUSB Bの場合は接続  
 →ripoバッテリーの場合はOpenCRのスイッチをONに
 ## PCとjetsonnanoを接続する
+### jetsonnanoのIPアドレスを確認する
 モニタにログイン画面が表示されたら、パスワードを入力
 ```
 # turtlebot
@@ -39,7 +40,13 @@ ifconfigは、WiFiやEthernet等の接続状況や、IPアドレス等の詳細�
 wnp0を確認する  
 wnp0をハイライト、IPアドレスに下線を引いた図を挿入  
 赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
-
+### PC、jetsonnano間のssh接続
+前項で確認したjetsonnanoのIPアドレスを使用してPCとjetsonnano間でssh接続を行う。  
+terminalに
+```
+$ ssh jetsonnano@IPアドレス
+```
+と入力
 ## IPアドレスが変更されていた場合
 PC側で
 ROS_MASTER等のIPを変更する

@@ -9,9 +9,9 @@ linux,ubuntuに慣れてない方は参考文献に記載されている書籍�
 Jetsonnanoのセットアップを行うことや、turtlebot3のSLAMやnavigationのシステムを動かしながら理解する。
 YOLO等を通して、深層学習を用いた物体認識について動かしながら理解する。
 
-#### なぜJetsonNanoを使うか
+#### なぜJetsonNanoを使うか(変更した理由)
 * GPUが搭載され、深層学習等に用いやすい
-* ロボット機体がturtlebot3ベースのため、搭載しやすい
+* ロボット機体がturtlebot3ベースで変更前の制御回路がlinux準拠のRaspberryPiのため、搭載しやすい
 #### 構成
 
 ## 環境

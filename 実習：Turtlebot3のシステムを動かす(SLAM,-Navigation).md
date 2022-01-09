@@ -342,6 +342,8 @@ bagファイルは，大まかに説明するとノード，プロセス間の�
 動作させた際のロボットやプログラムの状況を確認,することができます．そのため，デバッグ作業等で用いることが多いです．  
 参考：
 https://qiita.com/srs/items/f6e2c36996e34bcc4d73
+
+http://wiki.ros.org/rosbag/Commandline
 ### rosbag record
 ```
 $ rosbag record -a
@@ -355,13 +357,18 @@ $ rosbag play
 ```
 このコマンドで取得したbagファイルを再生します．
 オプションにより，再生速度や，ループ再生等が可能です．
+
+- 試しに，navigationを行った際のbagファイルを取得し，再生してみましょう．
 ## rqt
-図  
+図  lidarを回している際のトピックを図示したrqtグラフ
 この図はrqtグラフとよばれ，ノード間で飛んでいる(publish，subscribeされている)，トピックを図で表したものです．
 ```
 $ rqt_graph
 ```
 このコマンドで，現在ROSで飛んでいるトピックを図示し，視覚化してくれます．
 
+- slamノードを立ち上げた状態でrqtグラフを見てみましょう．
 参考：  
 https://qiita.com/srs/items/e6fb075ff57fa7ff8812
+
+http://wiki.ros.org/rqt_graph

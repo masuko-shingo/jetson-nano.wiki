@@ -335,16 +335,33 @@ rviz画面上部にある2destimateをクリックし、ロボットが現在居
 masuko@masuko-PC-VKM24BZG1:~$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
 緑の小さい矢印(パーティクル)がロボットモデルぐらいまで収束するまでランドマークと合わせ続ける
-## rosbag
+## bagファイルを録る(rosbag)
+rosbagというコマンドを用いてbagファイルを取得します．  
+bagファイルは，大まかに説明するとノード，プロセス間のトピックを記録したもので，  
+ロボットや，プログラムを動作させている状態で録ると，取得できたbagファイルの再生を行うことにより，  
+動作させた際のロボットやプログラムの状況を確認,することができます．そのため，デバッグ作業等で用いることが多いです．  
 参考：
 https://qiita.com/srs/items/f6e2c36996e34bcc4d73
-### record
+### rosbag record
 ```
 $ rosbag record -a
 ```
+-aというオプションはすべてのトピックを記録するという意味です．
+取り漏らしがないように，基本的にはこのコマンドを使用します．
+
 ### play
 ```
 $ rosbag play 
 ```
-
+このコマンドで取得したbagファイルを再生します．
+オプションにより，再生速度や，ループ再生等が可能です．
 ## rqt
+図  
+この図はrqtグラフとよばれ，ノード間で飛んでいる(publish，subscribeされている)，トピックを図で表したものです．
+```
+$ rqt_graph
+```
+このコマンドで，現在ROSで飛んでいるトピックを図示し，視覚化してくれます．
+
+参考：  
+https://qiita.com/srs/items/e6fb075ff57fa7ff8812

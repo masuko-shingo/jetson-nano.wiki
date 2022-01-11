@@ -48,7 +48,7 @@ Yolov3サイト：
 https://pjreddie.com/darknet/yolo/
 
 使用するリポジトリ：
-
+https://github.com/AlexeyAB/darknet
 
 動作確認済みUSBカメラ  
 Logicool C310 HD WEBCAM

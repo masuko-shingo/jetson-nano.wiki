@@ -23,6 +23,31 @@ $ cd darknet #darknetに移動
 $ wget https://pjreddie.com/media/files/yolov3.weights
 $ wget https://pjreddie.com/media/files/yolov3-tiny.weights
 ```
+### GPU, CUDA, CUDNN, OPENCVを有効にする
+Makefileを編集して，GPU，CUDA，CUDNN，OPENCVを有効にします．
+```
+$ sudo vi Makefile
+```
+で，Makefileを編集できるようにして，
+文頭のパラメータを変更します．
+Makefile変更前
+```
+GPU=0
+CUDNN=0
+OPENCV=0
+OPENMP=0
+DEBUG=0
+
+```
+変更後
+```
+GPU=1
+CUDNN=1
+OPENCV=1
+OPENMP=0
+DEBUG=0
+
+```
 ## 画像認識(学習済みモデル)
 
 ## 物体検出(学習済みモデル)

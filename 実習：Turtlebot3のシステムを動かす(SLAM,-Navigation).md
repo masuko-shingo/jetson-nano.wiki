@@ -372,3 +372,6 @@ $ rqt_graph
 https://qiita.com/srs/items/e6fb075ff57fa7ff8812
 
 http://wiki.ros.org/rqt_graph
+
+### 画像認識の実習
+https://github.com/masuko-shingo/jetson-nano.wiki.git

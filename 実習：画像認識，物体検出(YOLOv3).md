@@ -28,7 +28,29 @@ https://github.com/developer0hye/Yolo_Label
 ### 学習
 作成したデータセットで学習させます．
 これにより，データセットのクラスを認識するモデルが生成されます．
+http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 
+```
+$ roscd image_view
+$ rosmake image_view --rosdep-install
+$ sudo apt-get install aptitude
+```
+`sudo: aptitude: command not found`と出た場合
+```
+$ sudo aptitude install mjpegtools
+```
+USBカメラの起動
+```
+$ roscore
+$ roslaunch usb_cam usb_cam-test.launch
+```
+全部撮る場合(推奨)
+```
+$ rosbag record -a
+```
+```
+$ rosbag record 
+```
 #### データセットをネットから持ってくる場合
 
 

@@ -8,6 +8,7 @@
 ここでは，yolov3としていますが，名前はなんでも構いません.
 ```
 $ mkdir yolov3
+$ cd yolov3
 ```
 
 - aptの更新  

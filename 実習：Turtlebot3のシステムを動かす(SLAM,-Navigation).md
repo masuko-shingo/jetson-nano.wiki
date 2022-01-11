@@ -355,6 +355,10 @@ $ rosbag record -a
 ```
 $ rosbag play 
 ```
+ループ再生させる
+```
+$ rosbag play -l recorded1.bag
+```
 このコマンドで取得したbagファイルを再生します．
 オプションにより，再生速度や，ループ再生等が可能です．
 

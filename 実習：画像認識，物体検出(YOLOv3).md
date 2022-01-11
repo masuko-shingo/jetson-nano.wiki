@@ -50,7 +50,7 @@ https://pjreddie.com/darknet/yolo/
 使用するリポジトリ：
 https://github.com/AlexeyAB/darknet
 
-動作確認済みUSBカメラ  
+### 使用したUSBカメラ  
 Logicool C310 HD WEBCAM
 https://www.amazon.co.jp/%E3%83%AD%E3%82%B8%E3%82%AF%E3%83%BC%E3%83%AB-C310n-%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%83%8E%E3%82%A4%E3%82%BA%E3%83%AA%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-2%E5%B9%B4%E9%96%93%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E4%BF%9D%E8%A8%BC/dp/B084CC82PH/ref=psdc_2152019051_t3_B08LYZD32B
 

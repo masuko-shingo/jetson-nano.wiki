@@ -374,4 +374,4 @@ https://qiita.com/srs/items/e6fb075ff57fa7ff8812
 http://wiki.ros.org/rqt_graph
 
 ### 画像認識の実習
-https://github.com/masuko-shingo/jetson-nano.wiki.git
+https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9A%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98%EF%BC%8C%E7%89%A9%E4%BD%93%E6%A4%9C%E5%87%BA(YOLOv3)

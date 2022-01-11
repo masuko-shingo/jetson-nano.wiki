@@ -47,5 +47,6 @@ Yolov3サイト：
 https://pjreddie.com/darknet/yolo/
 使用するリポジトリ：
 
-動作確認済みUSBカメラ
+動作確認済みUSBカメラ  
+Microsoft LifeCam HD3000 T4H-00006
 https://www.amazon.co.jp/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88-LifeCam-HD-3000-Business-T4H-00006/dp/B005LDY12E/ref=asc_df_B005LDY12E/?tag=jpgo-22&linkCode=df0&hvadid=208345878889&hvpos=&hvnetw=g&hvrand=18226324874716618128&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009264&hvtargid=pla-440078420362&th=1

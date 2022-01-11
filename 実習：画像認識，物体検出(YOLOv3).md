@@ -56,3 +56,6 @@ https://www.amazon.co.jp/%E3%83%AD%E3%82%B8%E3%82%AF%E3%83%BC%E3%83%AB-C310n-%E3
 
 Microsoft LifeCam HD3000 T4H-00006
 https://www.amazon.co.jp/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88-LifeCam-HD-3000-Business-T4H-00006/dp/B005LDY12E/ref=asc_df_B005LDY12E/?tag=jpgo-22&linkCode=df0&hvadid=208345878889&hvpos=&hvnetw=g&hvrand=18226324874716618128&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009264&hvtargid=pla-440078420362&th=1
+
+## SLAM，ナビゲーションの実習
+https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ATurtlebot3%E3%81%AE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99(SLAM,-Navigation)

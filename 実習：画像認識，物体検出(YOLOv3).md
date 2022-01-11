@@ -11,19 +11,21 @@ CUDA(GPUのドライバ)のパスを通して，GPUを使うための準備を�
 ```
 $ export PATH=/usr/local/cuda-10.0/bin${PATH:+:${PATH}}
 $ export LD_LIBRARY_PATH=/usr/local/cuda-10.0/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+- Yolov3をcloneする
 ```
-Yolov3のリポジトリをgithubからクローンしてきます．
+Yolov3のリポジトリをgithubからcloneしてきます．
 ```
 $ git clone https://github.com/AlexeyAB/darknet
 $ cd darknet #darknetに移動
 ```
+- 重みのダウンロード
 重みをダウンロードしてきます．  
 ダウンロードする場所はdarknetのままで問題ありません．
 ```
 $ wget https://pjreddie.com/media/files/yolov3.weights
 $ wget https://pjreddie.com/media/files/yolov3-tiny.weights
 ```
-### GPU, CUDA, CUDNN, OPENCVを有効にする
+- GPU, CUDA, CUDNN, OPENCVを有効にする
 Makefileを編集して，GPU，CUDA，CUDNN，OPENCVを有効にします．
 ```
 $ sudo vi Makefile

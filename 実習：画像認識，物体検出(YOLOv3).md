@@ -43,9 +43,12 @@ https://github.com/developer0hye/Yolo_Label
 ## 参考文献
 Yolov3論文：
 https://arxiv.org/abs/1804.02767
+
 Yolov3サイト：
 https://pjreddie.com/darknet/yolo/
+
 使用するリポジトリ：
+
 
 動作確認済みUSBカメラ  
 Logicool C310 HD WEBCAM

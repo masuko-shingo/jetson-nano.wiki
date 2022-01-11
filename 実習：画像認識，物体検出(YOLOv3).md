@@ -3,7 +3,26 @@
 論文や著者のサイトは末尾の"参考文献"に記述しています．
 
 ## 環境構築
-
+まず，aptを更新しておきます．
+```
+$ sudo apt-get update
+```
+CUDA(GPUのドライバ)のパスを通して，GPUを使うための準備をします．
+```
+$ export PATH=/usr/local/cuda-10.0/bin${PATH:+:${PATH}}
+$ export LD_LIBRARY_PATH=/usr/local/cuda-10.0/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+```
+Yolov3のリポジトリをgithubからクローンしてきます．
+```
+$ git clone https://github.com/AlexeyAB/darknet
+$ cd darknet #darknetに移動
+```
+重みをダウンロードしてきます．  
+ダウンロードする場所はdarknetのままで問題ありません．
+```
+$ wget https://pjreddie.com/media/files/yolov3.weights
+$ wget https://pjreddie.com/media/files/yolov3-tiny.weights
+```
 ## 画像認識(学習済みモデル)
 
 ## 物体検出(学習済みモデル)

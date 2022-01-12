@@ -86,14 +86,7 @@ $ cd ~/darknet
 、上記角度の斜め上から写真、上面
 各2枚ずつ  
 8x2+8x2+1=33枚
-#### アノテーション(ラベリング)
-使用するツール
-https://github.com/developer0hye/Yolo_Label
-
-### 学習
-作成したデータセットで学習させます．
-これにより，データセットのクラスを認識するモデルが生成されます．
-http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
+- bagfileから画像を取得する方法  
 
 ```
 $ roscd image_view
@@ -113,10 +106,23 @@ $ roslaunch usb_cam usb_cam-test.launch
 ```
 $ rosbag record -a
 ```
-```
-$ rosbag record 
-```
+カメラを起動した状態で`rosbag record -a`  
+
+bagfileが取得できたら，`rosbag play -l bagfile.bag`  
+※bagfile.bagはrecordした任意のbagfileに当てはめてください．
+
+[参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
+
 #### データセットをネットから持ってくる場合
+
+#### アノテーション(ラベリング)
+使用するツール
+https://github.com/developer0hye/Yolo_Label
+
+### 学習
+作成したデータセットで学習させます．
+これにより，データセットのクラスを認識するモデルが生成されます．
+http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 
 
 ### 推論

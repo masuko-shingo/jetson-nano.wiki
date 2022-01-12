@@ -87,8 +87,8 @@ $ cd ~/darknet
 各2枚ずつ  
 8x2+8x2+1=33枚
 
-- bagfileから画像を取得する方法  
-まず，bagfileを取得します．  
+#### bagfileから画像を取得する方法  
+- bagfileを取得  
 USBカメラの起動
 ```
 $ roscore
@@ -102,7 +102,7 @@ $ rosbag record -a
 
 認識したい物体を撮影します．
 
-bagfileから画像を取得します．
+- bagfileから画像を取得
 ```
 $ roscd image_view
 $ rosmake image_view --rosdep-install

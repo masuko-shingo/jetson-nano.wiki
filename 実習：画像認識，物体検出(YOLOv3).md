@@ -86,17 +86,9 @@ $ cd ~/darknet
 、上記角度の斜め上から写真、上面
 各2枚ずつ  
 8x2+8x2+1=33枚
-- bagfileから画像を取得する方法  
 
-```
-$ roscd image_view
-$ rosmake image_view --rosdep-install
-$ sudo apt-get install aptitude
-```
-`sudo: aptitude: command not found`と出た場合
-```
-$ sudo aptitude install mjpegtools
-```
+- bagfileから画像を取得する方法  
+まず，bagfileを取得します．  
 USBカメラの起動
 ```
 $ roscore
@@ -108,11 +100,51 @@ $ rosbag record -a
 ```
 カメラを起動した状態で`rosbag record -a`  
 
+認識したい物体を撮影します．
+
+bagfileから画像を取得します．
+```
+$ roscd image_view
+$ rosmake image_view --rosdep-install
+$ sudo apt-get install aptitude
+```
+※`sudo: aptitude: command not found`と出た場合
+```
+$ sudo aptitude install mjpegtools
+```
+ディレクトリを作ります．
+```
+$ mkdir workspace
+$ cd workspace
+$ source devel/setup.bash
+```
+ディレクトリ内でlaunchファイルを作成します．
+```
+$ vim export.launch
+```
+launchファイルに以下の内容を記述します．  
+例
+```
+<launch>
+   <node pkg="rosbag" type="play" name="rosbag" args="-d 2 /home/masuko/2022-01-12-16-48-01.bag"/>
+   <node name="extract" pkg="image_view" type="extract_images" respawn="false" output="screen" cwd="ROS_HOME">
+     <remap from="image" to="/image_raw"/>
+   </node>
+</launch>
+~
+```
+※`/home/masuko/2022-01-12-16-48-01.bag`の部分は，recordした任意のbagfileが存在するパスに当てはめてください．  
+`/image_raw`の部分は，`rosbag info`で確認できます．
+
+作成したlaunchファイルを実行します．
+```
+$ roslaunch export.launch
+```
 bagfileが取得できたら，`rosbag play -l bagfile.bag`  
 ※bagfile.bagはrecordした任意のbagfileに当てはめてください．
 
-[参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 
+[参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 #### データセットをネットから持ってくる場合
 
 #### アノテーション(ラベリング)

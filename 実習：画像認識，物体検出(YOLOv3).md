@@ -135,11 +135,31 @@ launchファイルに以下の内容を記述します．
 ```
 ※`/home/masuko/2022-01-12-16-48-01.bag`の部分は，recordした任意のbagfileが存在するパスに当てはめてください．  
 `/image_raw`の部分は，`rosbag info`で確認できます．
-
+例
+```
+$ rosbag info 2022-01-12-16-48-01.bag
+中略
+topics:      /camera_info                                        838 msgs    : sensor_msgs/CameraInfo               
+             /image_raw                                          838 msgs    : sensor_msgs/Image                    
+             /image_raw/compressed                               838 msgs    : sensor_msgs/CompressedImage          
+             /image_raw/compressed/parameter_descriptions          1 msg     : dynamic_reconfigure/ConfigDescription
+             /image_raw/compressed/parameter_updates               1 msg     : dynamic_reconfigure/Config           
+             /image_raw/compressedDepth/parameter_descriptions     1 msg     : dynamic_reconfigure/ConfigDescription
+             /image_raw/compressedDepth/parameter_updates          1 msg     : dynamic_reconfigure/Config           
+             /image_raw/theora                                   841 msgs    : theora_image_transport/Packet        
+             /image_raw/theora/parameter_descriptions              1 msg     : dynamic_reconfigure/ConfigDescription
+             /image_raw/theora/parameter_updates                   1 msg     : dynamic_reconfigure/Config           
+             /image_view/output                                  838 msgs    : sensor_msgs/Image                    
+             /image_view/parameter_descriptions                    1 msg     : dynamic_reconfigure/ConfigDescription
+             /image_view/parameter_updates                         1 msg     : dynamic_reconfigure/Config           
+             /rosout                                             852 msgs    : rosgraph_msgs/Log                     (3 connections)
+             /rosout_agg                                         838 msgs    : rosgraph_msgs/Log
+```
 作成したlaunchファイルを実行します．
 ```
 $ roslaunch export.launch
 ```
+
 bagfileが取得できたら，`rosbag play -l bagfile.bag`  
 ※bagfile.bagはrecordした任意のbagfileに当てはめてください．
 

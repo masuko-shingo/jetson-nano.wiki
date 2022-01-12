@@ -71,9 +71,7 @@ $ Make
 ```
 $ cd ~/darknet
 ```
-## 物体検出(学習済みモデル)
-
-## 画像認識
+## 画像認識(自作データセット)
 学習済みモデルでは，データセットはCOCOデータセット，ネットワークのモデルは学習済みのモデルを用いて，推論を行っていました．  
 ここからは，実際にデータセットを作成し，自作データセットでの学習，推論を行います．
 ### データセット作成
@@ -158,11 +156,16 @@ topics:      /camera_info                                        838 msgs    : s
 作成したlaunchファイルを実行します．
 ```
 $ roslaunch export.launch
+...
+[rosbag-1] process has finished cleanly
+log file: /home/masuko/.ros/log/e7529e8c-737a-11ec-aa06-7c7635a4ab69/rosbag-1*.log
 ```
-
-bagfileが取得できたら，`rosbag play -l bagfile.bag`  
-※bagfile.bagはrecordした任意のbagfileに当てはめてください．
-
+取得した画像は，`~/.ros`に生成されています．  
+```
+$ cd ~/workspace
+$ mv ~/.ros/frame*.jpg workspace/
+```
+で画像を移動させます．
 
 [参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 #### データセットをネットから持ってくる場合

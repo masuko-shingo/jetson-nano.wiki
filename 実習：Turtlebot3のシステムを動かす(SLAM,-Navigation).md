@@ -274,7 +274,7 @@ currently:	linear vel 0.03	 angular vel 0.0
 currently:	linear vel 0.04	 angular vel 0.0 
 ```
 動作できたらOK
-## Slam
+## SLAM
 bringupまで同工程 
 PC側で
 ```

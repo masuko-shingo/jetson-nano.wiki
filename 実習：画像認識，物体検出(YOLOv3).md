@@ -192,8 +192,6 @@ http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 ## 物体検出(自作データセット)
 
 
-## 物体追従
-
 ## 参考文献
 Yolov3論文：
 https://arxiv.org/abs/1804.02767

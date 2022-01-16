@@ -4,10 +4,10 @@
 ## 準備
 jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
 - 電源投入  
-→microUSB Bの場合は接続  
+→microUSB Bの場合はケーブルを接続  
+![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
 
 →ripoバッテリーの場合はOpenCRのスイッチをONに  
-
 ![opencr_switch](https://user-images.githubusercontent.com/72721963/149659080-b2d6bec6-9d72-4eaf-abe8-f1a063eec1ee.png)
 
 ## PCとjetsonnanoを接続する

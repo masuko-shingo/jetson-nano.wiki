@@ -39,8 +39,9 @@ $ ifconfig
 - ifconfig  
 ifconfigは、WiFiやEthernet等の接続状況や、IPアドレス等の詳細を表示するコマンド。
 
-![documents_ifconfig](https://user-images.githubusercontent.com/72721963/149659782-96ccc957-2b55-466c-aab3-1e25537f1393.png)
-  
+![doc_ifconfig (1)](https://user-images.githubusercontent.com/72721963/149660857-c2fb64f7-c8a8-49a0-a836-126e385ee777.png)
+
+
 wnp0を確認する  
 wnp0をハイライト、IPアドレスに下線を引いた図を挿入  
 赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 

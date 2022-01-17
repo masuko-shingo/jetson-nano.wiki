@@ -28,7 +28,7 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 左側のアイコンが並ぶ部分(以下、doc:ドックと呼称する)にある黒いアイコンを選択
 [docの図]  
 ※ docが無い場合は、キーボードのホットキー(windowsマーク等のキー)を押す
-![Screenshot from 2021-12-29 00-20-46](https://user-images.githubusercontent.com/72721963/147581202-59d7d50d-a03c-4b3c-8c4d-af32ae343847.png)
+![doc seek-bar Screenshot  2021-12-08 18-17-51](https://user-images.githubusercontent.com/72721963/149749380-d15ce831-36c3-4fa0-a995-4d82d6c69c66.png)
 
 このような画面になるので、画面上部のシークバーに
 ```

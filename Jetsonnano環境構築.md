@@ -154,9 +154,69 @@ $ コマンド
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/  
 基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順やコマンドの説明を示していきます。
 ## PCのセットアップ
+
 依存パッケージ等をインストールしていきます。  
 ROSの導入は省く
+### ROS依存パッケージのインストール
+ここでは、必要なROSの依存パッケージをインストールします。
+```
+$ sudo apt-get install ros-melodic-joy ros-melodic-teleop-twist-joy \
+  ros-melodic-teleop-twist-keyboard ros-melodic-laser-proc \
+  ros-melodic-rgbd-launch ros-melodic-depthimage-to-laserscan \
+  ros-melodic-rosserial-arduino ros-melodic-rosserial-python \
+  ros-melodic-rosserial-server ros-melodic-rosserial-client \
+  ros-melodic-rosserial-msgs ros-melodic-amcl ros-melodic-map-server \
+  ros-melodic-move-base ros-melodic-urdf ros-melodic-xacro \
+  ros-melodic-compressed-image-transport ros-melodic-rqt* \
+  ros-melodic-gmapping ros-melodic-navigation ros-melodic-interactive-markers
+```
+とコマンドが記述されていますが、この方法でうまくインストールできない場合
+```
+$ sudo apt-get install ros-melodic-joy 
+$ sudo apt-get install ros-melodic-teleop-twist-joy
+...
+```
+のように一つずつインストールを行ってください。  
+また、ROBOTIS e-manualでは基本的にapt-getを使用してインストールしていますが、
+```
+$ sudo apt install ros-melodic-joy ros-melodic-teleop-twist-joy \
+  ros-melodic-teleop-twist-keyboard ros-melodic-laser-proc \
+  ros-melodic-rgbd-launch ros-melodic-depthimage-to-laserscan \
+  ros-melodic-rosserial-arduino ros-melodic-rosserial-python \
+  ros-melodic-rosserial-server ros-melodic-rosserial-client \
+  ros-melodic-rosserial-msgs ros-melodic-amcl ros-melodic-map-server \
+  ros-melodic-move-base ros-melodic-urdf ros-melodic-xacro \
+  ros-melodic-compressed-image-transport ros-melodic-rqt* \
+  ros-melodic-gmapping ros-melodic-navigation ros-melodic-interactive-markers
+```
 
+```
+$ sudo apt install ros-melodic-joy 
+$ sudo apt install ros-melodic-teleop-twist-joy
+...
+```
+のようにaptでインストールしても問題ありません。
+### Turtlebot3のrosパッケージをインストール
+turtlebot3を動かすために必要なパッケージをインストールします。
+```
+$ sudo apt install ros-melodic-dynamixel-sdk
+$ sudo apt install ros-melodic-turtlebot3-msgs
+$ sudo apt install ros-melodic-turtlebot3
+```
+ここで一応apt updateを行ってください
+```
+$ sudo apt update
+```
+
+### TurtleBot3モデルの設定
+ここでは、用いるturtlebot3のモデルを設定していきます。  
+turtlebot3には、  
+* burger  
+* waffle  
+などいくつかありますが、今回はburgerを使います。
+```
+$ echo "export TURTLEBOT3_MODEL=burger" >> ~/.bashrc
+```
 ## SBC(JetsonNano)のセットアップ
 .bashrcファイルを変更して、PCとNano間の通信を行えるようにします。
 

@@ -137,7 +137,7 @@ launchファイルに以下の内容を記述します．
 ~
 ```
 ※`/home/masuko/2022-01-12-16-48-01.bag`の部分は，recordした任意のbagfileが存在するパスに当てはめてください．  
-`/image_raw`の部分は，`rosbag info`で確認できます．
+`/image_raw`の部分は，`rosbag info`で確認できます．  
 例
 ```
 $ rosbag info 2022-01-12-16-48-01.bag
@@ -180,14 +180,21 @@ $ mv ~/.ros/frame*.jpg workspace/
 https://github.com/tzutalin/labelImg/tree/98e88371adc0203e170a7aa423e1b22df0570589
 
 #### 環境構築
-pip3のインストール
+pip3のインストール  
+※pip3が入ってない場合
 ```
 $ sudo apt install python3-pip
 ```
-
+アノテーションツールをインストール
 ```
 $ pip3 install labelImg
 ```
+インストールができたら，`labelImg`でツールを起動
+```
+$ labelImg
+```
+インストールできない場合
+url：https://github.com/masuko-shingo/jetson-nano/issues/8
 
 ### 学習
 作成したデータセットで学習させます．

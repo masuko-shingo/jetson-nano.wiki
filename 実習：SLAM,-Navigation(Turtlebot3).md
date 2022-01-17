@@ -30,7 +30,7 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 と入力
 terminal(端末)と言う名前の黒いアイコンを選択する。  
 選択するとterminalが開く
-図を挿入  
+[terminal図を挿入]  
 terminalに
 ```
 $ ifconfig
@@ -67,7 +67,7 @@ password:
 # turtlebot
 ```
 以下の図のように、パスワードを入力してもなにも表示されないが、正しく入力されている。  
-図を挿入  
+[ssh passwd図を挿入]  
 
 ## IPアドレスが変更されていた場合
 PC側で

@@ -6,8 +6,8 @@
 ### microSDカードにOSをフラッシュ
 まず、microSDにJetPackというOSを書き込んでいきます。  
 JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。  
-導入方法はraspberryPiにOSを導入する方法と同じです。私は、フラッシュする際に使うソフトはetcherを用いました。  
-今回は、JetPack4.5.1を使っていきます。  
+導入方法はraspberryPiにOSを導入する方法とほぼ同じです。  
+今回フラッシュする際に用いるソフトはetcherを，OSはJetPack4.5.1を使っていきます。  
 ※2021年8月16日 現在、最新のJetPackは4.6となっているため、下記のJetPack ArchiveからJetPack 4.5.1をインストールしてください。  
 * JetPackサイト：https://developer.nvidia.com/embedded/jetpack  
 * JetPack Archive：https://developer.nvidia.com/embedded/jetpack-archive  

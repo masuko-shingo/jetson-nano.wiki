@@ -258,6 +258,10 @@ $ vi ~/.bashrc
 # export ROS_MASTER_URI=http://PCのIPアドレス:11311
 # export ROS_HOSTNAME=PCのIPアドレス
 ```
+bashrcの変更を更新するために`source ~/.bashrc`を実行する．
+```
+$ source ~/.bashrc
+```
 ## SBC(JetsonNano)のセットアップ
 .bashrcファイルを変更して、PCとNano間の通信を行えるようにします。
 

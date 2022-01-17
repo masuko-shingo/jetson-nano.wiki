@@ -13,6 +13,8 @@ JetPackは、JetsonモジュールをサポートしているOS(オペレーシ�
 * JetPack Archive：https://developer.nvidia.com/embedded/jetpack-archive  
 * etcher：https://www.balena.io/etcher/
 
+約10分かかります．
+
 ### ハードウェアの設定
 https://developer.nvidia.com/embedded/jetpack  
 上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。  

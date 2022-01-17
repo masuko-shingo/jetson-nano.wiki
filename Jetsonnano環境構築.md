@@ -1,9 +1,9 @@
-## Jetsonnano環境構築(TA向け)
-最初は、Jesonnanoのセットアップを行っていきます。  
+## JetsonNano環境構築(TA向け)
+最初は、JesonNano(以下Nano)のセットアップを行っていきます。  
 基本的には、下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、手順やコマンドの説明を示していきます。  
 [参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
 
-### microSDカードにイメージを書き込む
+### microSDカードにOSをフラッシュ
 まず、microSDにJetPackというOSを書き込んでいきます。  
 JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。  
 導入方法はraspberryPiにOSを導入する方法と同じです。私は、フラッシュする際に使うソフトはetcherを用いました。  
@@ -56,7 +56,7 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 - 5V5A供給
 pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。 
 [ケーブルの図]  
-[OpenCRとjetsonnanoを接続した状態の図]
+[OpenCRとJetsonNanoを接続した状態の図]
 
 #### 40ピンヘッダの詳細(J41)
 ![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
@@ -72,7 +72,7 @@ pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。
 圧着した端子を3ピンコネクタに接続  
 [図]  
 もう片方にOpenCR端子を接続
-jetsonnano側端子  
+Nano側端子  
 URL
 OpenCR側端子  
 URL
@@ -151,8 +151,8 @@ $ コマンド
 依存パッケージ等をインストールしていきます。  
 ROSの導入は省く
 
-## SBC(Jetsonnano)のセットアップ
-.bashrcファイルを変更して、PCとJetsonnano間の通信を行えるようにします。
+## SBC(JetsonNano)のセットアップ
+.bashrcファイルを変更して、PCとNano間の通信を行えるようにします。
 
 
 ## OpenCRのセットアップ

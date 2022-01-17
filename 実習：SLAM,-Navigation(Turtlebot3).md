@@ -13,6 +13,7 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 ## PCとjetsonnanoを接続する
 ### jetsonnanoのIPアドレスを確認する
 例：ログイン画面
+
 ![DSC_1829](https://user-images.githubusercontent.com/72721963/149748782-f37186fa-6058-4951-b6e5-8f2e6e2bd085.jpg)
 
 モニタにログイン画面が表示されたら、パスワードを入力
@@ -28,6 +29,7 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 [docの図]  
 ※ docが無い場合は、キーボードのホットキー(windowsマーク等のキー)を押す
 ![Screenshot from 2021-12-29 00-20-46](https://user-images.githubusercontent.com/72721963/147581202-59d7d50d-a03c-4b3c-8c4d-af32ae343847.png)
+
 このような画面になるので、画面上部のシークバーに
 ```
 # terminal
@@ -35,7 +37,8 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 と入力
 terminal(端末)と言う名前の黒いアイコンを選択する。  
 選択するとterminalが開く
-[terminal図を挿入]  
+![doc terminal Screenshot from 2021-12-08 18-18-34](https://user-images.githubusercontent.com/72721963/149749117-7e649603-70b3-49ea-9293-c441067c9cae.png)
+
 terminalに
 ```
 $ ifconfig

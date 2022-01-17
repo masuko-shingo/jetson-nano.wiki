@@ -56,8 +56,8 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 - 5V5A供給
 pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。 
 [ケーブルの図]  
-![gpiopin5vgnd](https://user-images.githubusercontent.com/72721963/149796420-7a993853-ec48-4de7-b03b-65ddc655c7d3.JPG)
-![opencr5vconnector](https://user-images.githubusercontent.com/72721963/149796534-3bdafc18-97dd-4085-aefb-896fcecfd8ad.JPG)
+![gpiopin5vgnd](https://user-images.githubusercontent.com/72721963/149796942-e498d9bc-4ff3-4303-a8de-88a3e1c9658c.jpg)
+![opencr5vconnector](https://user-images.githubusercontent.com/72721963/149796963-39fdb8de-b7a1-4ae2-a51d-b1b775744722.jpg)
 
 
 #### 40ピンヘッダの詳細(J41)

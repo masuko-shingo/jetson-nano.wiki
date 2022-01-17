@@ -126,7 +126,7 @@ microSDにフラッシュできたら，OSのセットアップに入ります�
 ![](https://digital-light.jp/wp-content/uploads/2019/04/0n04.jpg)  
 acceptしてcontinue  
 ![](https://digital-light.jp/wp-content/uploads/2019/04/on05.jpg)  
-システムの言語設定はEnglish(US)に設定します。
+システムの言語設定はEnglish(US)に設定します。  
 ※わかりづらい場合は日本語でも問題ないと思いますが、日本語設定による不具合が度々出現する可能性があります。  
 ![](https://digital-light.jp/wp-content/uploads/2019/04/on07.jpg)  
 タイムライン(タイムゾーン)は東京(tokyo)に設定  
@@ -246,8 +246,8 @@ $ ifconfig
 ```
 ![doc_ifconfig](https://user-images.githubusercontent.com/72721963/149799867-da92e538-32c1-40a9-ba87-df36f7c7b491.png)
 
-wlp4sを確認する．
-※wlp4sは，wlan0，wnp0の場合もある．    
+wlp4s0を確認する．  
+※wlp4s0は，wlan0，wnp0の場合もある．    
 赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
 確認したIPアドレスをbashrcに追加する．
 ```

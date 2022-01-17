@@ -2,7 +2,7 @@
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  
 基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
 ## 準備
-jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
+JetsonNano以下(Nano)に、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
 - 電源投入  
 →microUSB Bの場合はケーブルを接続  
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
@@ -10,8 +10,8 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 →ripoバッテリーの場合はOpenCRのスイッチをONに  
 ![opencr_switch](https://user-images.githubusercontent.com/72721963/149659080-b2d6bec6-9d72-4eaf-abe8-f1a063eec1ee.png)
 
-## PCとjetsonnanoを接続する
-### jetsonnanoのIPアドレスを確認する
+## PCとJetsonNanoを接続する
+### JetsonNanoのIPアドレスを確認する
 例：ログイン画面
 
 ![DSC_1829](https://user-images.githubusercontent.com/72721963/149748782-f37186fa-6058-4951-b6e5-8f2e6e2bd085.jpg)
@@ -51,17 +51,16 @@ ifconfigは、WiFiやEthernet等の接続状況や、IPアドレス等の詳細�
 
 
 wlan0を確認する  
-wlan0をハイライト、IPアドレスに下線を引いた図を挿入  
 赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
 ### PC、jetsonnano間のssh接続
 前項で確認したjetsonnanoのIPアドレスを使用してPCとjetsonnano間でssh接続を行う。
-自分のPC側でterminalを開き、  
+PC側でterminalを開き、  
 terminalに
 ```
 $ ssh jetsonnano@IPアドレス
 ```
 と入力
-初めて接続する場合は以下のようなメッセージが表示されるが、yesと打ち、許可をする。  
+初めて接続する場合は以下の例のようなメッセージが表示されるが、yesと打ち、許可をする。  
 例
 ![doc-firstssh drawio](https://user-images.githubusercontent.com/72721963/149745008-9525f327-0c04-498a-9c83-57673c70f056.png)
 
@@ -96,7 +95,7 @@ $ vim ~/.bashrc
 $ source ~/.bashrc
 ```
 
-JetsonNano側でも同じく、
+Nano側でも同じく、
 ROS_MASTER等のIPを変更
 ```
 $ vim ~/.bashrc
@@ -112,7 +111,7 @@ $ source ~/.bashrc
 ```
 ## bringup
 PC側で
-roscoreを立ち上げ、jetsonnanoとPCのやりとりができるようにする
+roscoreを立ち上げ、NanoとPCのやりとりができるようにする
 ```
 $ roscore
 ```
@@ -148,7 +147,9 @@ $ ls /dev/ttyACM0
 ```
 $ sudo chmod 777 /dev/ttyACM0
 ```
-/dev/ttyACM0、/dev/ttyUSB0に権限を与えたら、bringup
+/dev/ttyACM0、/dev/ttyUSB0に権限を与えたら、bringupする  
+
+例
 ```
 $ roslaunch turtlebot3_bringup turtlebot3_robot.launch 
 ... logging to /home/jetsonnano/.ros/log/99e71d62-f459-11eb-9fcf-7c7635a4ab69/roslaunch-jetsonnano-desktop-10309.log
@@ -210,7 +211,10 @@ process[turtlebot3_diagnostics-3]: started with pid [10323]
 [INFO] [1627995281.683916]: Start Calibration of Gyro
 [INFO] [1627995284.123878]: Calibration End
 ```
-ctrl+alt+tで別端末を開いて、
+`ctrl+alt+t`
+もしくは、
+`ctrl+shift+t`で別端末を開いて
+
 再度ssh通信でjetsonnanoにログイン
 ```
 $ ssh jetsonnano@192.168.0.57
@@ -305,7 +309,7 @@ currently:	linear vel 0.02	 angular vel 0.0
 currently:	linear vel 0.03	 angular vel 0.0 
 currently:	linear vel 0.04	 angular vel 0.0 
 ```
-動作できたらOK
+キーボードの `w`,`a`,`s`,`d`キーでロボット動かせれば完了
 ## SLAM
 bringupまで同工程 
 PC側で

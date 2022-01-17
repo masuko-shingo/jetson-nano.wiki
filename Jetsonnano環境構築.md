@@ -46,8 +46,6 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 
 * microUSB(5V)から  
 直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。  
-アダプタurl:
-https://www.amazon.co.jp/AC%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC-%E5%A4%A7%E6%89%8B%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BCOEM%E7%A4%BE%E8%A3%BD%E5%93%81-%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B9-%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E5%BC%8F-%E5%87%BA%E5%8A%9B%E3%83%97%E3%83%A9%E3%82%B0%E5%A4%96%E5%BE%845-5mm/dp/B015RKFAA2
 
 ![DSC_1806](https://user-images.githubusercontent.com/72721963/149657551-06d2b4c7-6d2a-4278-bc4b-173b488188dd.jpg)
 
@@ -81,6 +79,7 @@ URL
 -->
 
 #### DC電源  (J25:Power Jack)
+
 ```
 [J25] Power jack for 5V⎓4A power supply. Accepts a 2.1×5.5×9.5 mm plug with
 positive polarit.

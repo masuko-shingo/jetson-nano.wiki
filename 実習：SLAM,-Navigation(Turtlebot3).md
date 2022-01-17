@@ -36,10 +36,10 @@ JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、lidar、Op
 ```
 と入力
 terminal(以下端末)と言う名前の黒いアイコンを選択する。  
-選択するとterminalが開く
+選択すると端末が開く
 ![doc terminal Screenshot from 2021-12-08 18-18-34](https://user-images.githubusercontent.com/72721963/149749117-7e649603-70b3-49ea-9293-c441067c9cae.png)
 
-terminalに
+端末に
 ```
 $ ifconfig
 ```
@@ -54,8 +54,8 @@ wlan0を確認する
 赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
 ### PC、jetsonnano間のssh接続
 前項で確認したjetsonnanoのIPアドレスを使用してPCとjetsonnano間でssh接続を行う。
-PC側でterminalを開き、  
-terminalに
+PC側で端末を開き、  
+端末に
 ```
 $ ssh jetsonnano@IPアドレス
 ```

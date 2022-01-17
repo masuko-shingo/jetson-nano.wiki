@@ -54,7 +54,8 @@ $ ssh jetsonnano@IPアドレス
 ```
 と入力
 初めて接続する場合は以下のようなメッセージが表示されるが、yesと打ち、許可をする。  
-図を挿入  
+![doc-firstssh drawio](https://user-images.githubusercontent.com/72721963/149745008-9525f327-0c04-498a-9c83-57673c70f056.png)
+
 許可をした後は、
 以下のようにパスワードの入力を求められるので
 ```

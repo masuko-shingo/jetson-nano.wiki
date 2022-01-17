@@ -217,6 +217,22 @@ turtlebot3には、
 ```
 $ echo "export TURTLEBOT3_MODEL=burger" >> ~/.bashrc
 ```
+### ROS_MASTER_URIの設定
+```
+$ ifconfig
+```
+![doc_ifconfig](https://user-images.githubusercontent.com/72721963/149799867-da92e538-32c1-40a9-ba87-df36f7c7b491.png)
+wlan0を確認する  
+赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
+確認したIPアドレスをbashrcに追加する．
+```
+$ vi ~/.bashrc
+```
+追加例
+```
+# export ROS_MASTER_URI=http://PCのIPアドレス:11311
+# export ROS_HOSTNAME=PCのIPアドレス
+```
 ## SBC(JetsonNano)のセットアップ
 .bashrcファイルを変更して、PCとNano間の通信を行えるようにします。
 

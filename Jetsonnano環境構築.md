@@ -169,7 +169,8 @@ issueのurl：https://github.com/masuko-shingo/jetson-nano/issues/4
 ## 最後に
 これで環境構築、セットアップは終了です。
 次は、Turtlebot3のシステムを使ったSLAM、Navigationを行っていきます。
-SLAM、Navigationのページに移動するurl：https://github.com/masuko-shingo/jetson-nano/wiki/Turtlebot3%E3%81%AE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99(SLAM,-Navigation)
+SLAM、Navigationのページに移動するurl：  
+https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)
 
 ### 参考文献
 * Raspberry Piで学ぶ ROSロボット入門  

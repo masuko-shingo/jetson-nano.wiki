@@ -245,7 +245,9 @@ $ echo "export TURTLEBOT3_MODEL=burger" >> ~/.bashrc
 $ ifconfig
 ```
 ![doc_ifconfig](https://user-images.githubusercontent.com/72721963/149799867-da92e538-32c1-40a9-ba87-df36f7c7b491.png)
-wlan0を確認する  
+
+wlp4sを確認する．
+※wlp4sは，wlan0，wnp0の場合もある．    
 赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
 確認したIPアドレスをbashrcに追加する．
 ```

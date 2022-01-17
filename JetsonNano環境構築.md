@@ -142,11 +142,15 @@ choose passwordは任意で設定
 ロードを待って
 ![](https://digital-light.jp/wp-content/uploads/2019/04/on09.jpg)  
 ログイン画面
+![DSC_1829](https://user-images.githubusercontent.com/72721963/149748782-f37186fa-6058-4951-b6e5-8f2e6e2bd085.jpg)
+先程設定したパスワードを入力してログインする．  
+ログインできたら完了です．  
+![doc home Screenshot from 2021-12-08 18-18-51](https://user-images.githubusercontent.com/72721963/149749010-07e21851-ef0d-4133-8b04-b690805ce48d.png)
 
-  
-
-時間設定について
-ネットワーク設定について
+- 時間設定について  
+セットアップ後に時間がずれた場合  
+https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano-%E6%99%82%E9%96%93%E8%A8%AD%E5%AE%9A%E3%80%81%E5%90%88%E3%82%8F%E3%81%9B%E6%96%B9
+- ネットワーク設定について  
 
 ### vncの設定
 

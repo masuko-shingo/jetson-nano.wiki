@@ -21,7 +21,9 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 ```
 
 ログイン後GUIが表示されたら、  
-[GUIのホーム画面の図]  
+
+![doc home Screenshot from 2021-12-08 18-18-51](https://user-images.githubusercontent.com/72721963/149749010-07e21851-ef0d-4133-8b04-b690805ce48d.png)
+
 左側のアイコンが並ぶ部分(以下、doc:ドックと呼称する)にある黒いアイコンを選択
 [docの図]  
 ※ docが無い場合は、キーボードのホットキー(windowsマーク等のキー)を押す

@@ -75,6 +75,12 @@ ROS_MASTER等のIPを変更する
 ```
 $ vim ~/.bashrc
 ```
+例
+```
+# export ROS_MASTER_URI=http://IPaddress:11311
+# export ROS_HOSTNAME=Ipaddress
+```
+
 変更を反映させる  
 ```
 $ source ~/.bashrc

@@ -12,11 +12,14 @@ jetsonnanoに、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モ�
 
 ## PCとjetsonnanoを接続する
 ### jetsonnanoのIPアドレスを確認する
+例：ログイン画面
+![DSC_1829](https://user-images.githubusercontent.com/72721963/149748782-f37186fa-6058-4951-b6e5-8f2e6e2bd085.jpg)
+
 モニタにログイン画面が表示されたら、パスワードを入力
 ```
 # turtlebot
 ```
-[ログイン画面の図]
+
 ログイン後GUIが表示されたら、  
 [GUIのホーム画面の図]  
 左側のアイコンが並ぶ部分(以下、doc:ドックと呼称する)にある黒いアイコンを選択

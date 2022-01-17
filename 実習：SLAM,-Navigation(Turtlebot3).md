@@ -79,7 +79,7 @@ password:
 
 ## IPアドレスが変更されていた場合
 PC側で
-ROS_MASTER等のIPアドレスを変更する
+ROS_MASTER_URI,ROS_HOSTNAMEのIPアドレスを変更する
 ```
 $ vim ~/.bashrc
 ```

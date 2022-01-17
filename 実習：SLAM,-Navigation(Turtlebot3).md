@@ -2,7 +2,7 @@
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  
 基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
 ## 準備
-JetsonNano以下(Nano)に、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
+JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
 - 電源投入  
 →microUSB Bの場合はケーブルを接続  
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
@@ -35,7 +35,7 @@ JetsonNano以下(Nano)に、有線LANケーブル(WiFiドングル)、lidar、Op
 # terminal
 ```
 と入力
-terminal(端末)と言う名前の黒いアイコンを選択する。  
+terminal(以下端末)と言う名前の黒いアイコンを選択する。  
 選択するとterminalが開く
 ![doc terminal Screenshot from 2021-12-08 18-18-34](https://user-images.githubusercontent.com/72721963/149749117-7e649603-70b3-49ea-9293-c441067c9cae.png)
 

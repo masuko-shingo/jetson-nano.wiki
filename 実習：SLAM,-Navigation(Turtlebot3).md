@@ -42,8 +42,8 @@ ifconfigは、WiFiやEthernet等の接続状況や、IPアドレス等の詳細�
 ![doc-ifconfig drawio](https://user-images.githubusercontent.com/72721963/149734104-6f621867-97ee-49ea-84cf-6ff7d3321345.png)
 
 
-wnp0を確認する  
-wnp0をハイライト、IPアドレスに下線を引いた図を挿入  
+wlan0を確認する  
+wlan0をハイライト、IPアドレスに下線を引いた図を挿入  
 赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
 ### PC、jetsonnano間のssh接続
 前項で確認したjetsonnanoのIPアドレスを使用してPCとjetsonnano間でssh接続を行う。

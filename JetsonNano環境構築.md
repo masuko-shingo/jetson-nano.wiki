@@ -122,10 +122,29 @@ https://www.amazon.co.jp/SODIAL-USB-2-1mm-5-5mm%E3%83%A2%E3%82%B8%E3%83%A5%E3%83
 * https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/hw_setup_jetson_io.html
 
 ### JetPackのセットアップ
-microSDにフラッシュできたら  
+microSDにフラッシュできたら，OSのセットアップに入ります．  
+![](https://digital-light.jp/wp-content/uploads/2019/04/0n04.jpg)  
+acceptしてcontinue  
+![](https://digital-light.jp/wp-content/uploads/2019/04/on05.jpg)  
 システムの言語設定はEnglish(US)に設定します。
 ※わかりづらい場合は日本語でも問題ないと思いますが、日本語設定による不具合が度々出現する可能性があります。  
-タイムゾーンは東京に設定
+![](https://digital-light.jp/wp-content/uploads/2019/04/on07.jpg)  
+タイムライン(タイムゾーン)は東京(tokyo)に設定  
+※デフォルト  
+アカウント設定  
+Yourname:jetsonnano　(任意)  
+Yourcomputer'sname:jetsonnano-desktop  (任意)
+※Yournameにjetsonnanoと入力すると勝手にdesktopと追加される  
+choose passwordは任意で設定  
+ここでは，turltlebotとします．  
+名前、パスワードを決定したらContinue  
+
+ロードを待って
+![](https://digital-light.jp/wp-content/uploads/2019/04/on09.jpg)  
+ログイン画面
+
+  
+
 時間設定について
 ネットワーク設定について
 

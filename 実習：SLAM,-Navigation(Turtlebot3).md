@@ -88,7 +88,7 @@ $ vim ~/.bashrc
 ```
 $ source ~/.bashrc
 ```
-## bringup手順
+## bringup
 PC側で
 roscoreを立ち上げ、jetsonnanoとPCのやりとりができるようにする
 ```

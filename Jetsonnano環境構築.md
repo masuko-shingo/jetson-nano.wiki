@@ -46,7 +46,9 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 
 * microUSB(5V)から  
 直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。  
-アダプタurl
+アダプタurl:
+https://www.amazon.co.jp/AC%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC-%E5%A4%A7%E6%89%8B%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BCOEM%E7%A4%BE%E8%A3%BD%E5%93%81-%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B9-%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E5%BC%8F-%E5%87%BA%E5%8A%9B%E3%83%97%E3%83%A9%E3%82%B0%E5%A4%96%E5%BE%845-5mm/dp/B015RKFAA2
+
 ![DSC_1806](https://user-images.githubusercontent.com/72721963/149657551-06d2b4c7-6d2a-4278-bc4b-173b488188dd.jpg)
 
 * GPIOpinから  
@@ -60,7 +62,7 @@ pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。
 
 #### 40ピンヘッダの詳細(J41)
 ![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
-
+<!--
 #### 5V5A給電ケーブル
 [ケーブルの図]  
 ○cmのケーブルを、赤2本、黒1本用意する  
@@ -76,6 +78,7 @@ Nano側端子
 URL
 OpenCR側端子  
 URL
+-->
 
 #### DC電源  (J25:Power Jack)
 ```

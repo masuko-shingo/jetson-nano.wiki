@@ -47,7 +47,7 @@ $ ifconfig
 - ifconfig  
 ifconfigは、WiFiやEthernet等の接続状況や、IPアドレス等の詳細を表示するコマンド。
 
-![doc-ifconfig drawio](https://user-images.githubusercontent.com/72721963/149734104-6f621867-97ee-49ea-84cf-6ff7d3321345.png)
+![doc-ifconfig drawio (1)](https://user-images.githubusercontent.com/72721963/149750586-26655df6-3832-4f22-b83e-b4a390936753.png)
 
 
 wlan0を確認する  

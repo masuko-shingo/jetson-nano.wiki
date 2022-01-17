@@ -181,7 +181,13 @@ https://github.com/tzutalin/labelImg/tree/98e88371adc0203e170a7aa423e1b22df05705
 
 #### 環境構築
 pip3のインストール
+```
+$ sudo apt install python3-pip
+```
 
+```
+$ pip3 install labelImg
+```
 
 ### 学習
 作成したデータセットで学習させます．

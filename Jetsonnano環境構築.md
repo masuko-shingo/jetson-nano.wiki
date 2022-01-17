@@ -47,7 +47,7 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 * microUSB(5V)から  
 直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。  
 
-![DSC_1806](https://user-images.githubusercontent.com/72721963/149657551-06d2b4c7-6d2a-4278-bc4b-173b488188dd.jpg)
+![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
 
 * GPIOpinから  
 - 5V2.5A供給

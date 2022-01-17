@@ -57,8 +57,8 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。 
 [ケーブルの図]  
 ![gpiopin5vgnd](https://user-images.githubusercontent.com/72721963/149796420-7a993853-ec48-4de7-b03b-65ddc655c7d3.JPG)
+![opencr5vconnector](https://user-images.githubusercontent.com/72721963/149796534-3bdafc18-97dd-4085-aefb-896fcecfd8ad.JPG)
 
-[OpenCRとJetsonNanoを接続した状態の図]
 
 #### 40ピンヘッダの詳細(J41)
 ![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  

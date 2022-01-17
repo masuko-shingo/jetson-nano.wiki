@@ -101,6 +101,10 @@ $ ssh jetsonnano@192.168.0.57
 ```
 ログイン後、/dev/ttyUSB0が存在するか確認
 ```
+$ ls /dev/ttyUSB0
+```
+もしくは
+```
 $ cd ~/catkin_ws/src/hls_lfcd_lds_driver/applications
 $ ls /dev/ttyUSB0
 ```
@@ -109,7 +113,7 @@ $ ls /dev/ttyUSB0
 $ Permission denied
 ```
 存在する場合は権限を与える  
-(存在しなかったらおそらくLidarのUSBが接続されていない)
+※存在しない場合はLidarが接続されていない可能性
 ```
 $ sudo chmod a+rw /dev/ttyUSB0
 ```
@@ -118,7 +122,7 @@ $ sudo chmod a+rw /dev/ttyUSB0
 $ ls /dev/ttyACM0
 ```
 存在する場合は権限を与える
-(存在しなかったら、OpenCRのUSBが接続されていない)
+※存在しない場合はOpenCRが接続されていない可能性
 ```
 $ sudo chmod 777 /dev/ttyACM0
 ```

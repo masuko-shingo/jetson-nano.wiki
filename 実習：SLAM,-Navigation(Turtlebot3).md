@@ -54,6 +54,7 @@ $ ssh jetsonnano@IPアドレス
 ```
 と入力
 初めて接続する場合は以下のようなメッセージが表示されるが、yesと打ち、許可をする。  
+例
 ![doc-firstssh drawio](https://user-images.githubusercontent.com/72721963/149745008-9525f327-0c04-498a-9c83-57673c70f056.png)
 
 許可をした後は、
@@ -71,14 +72,15 @@ password:
 
 ## IPアドレスが変更されていた場合
 PC側で
-ROS_MASTER等のIPを変更する
+ROS_MASTER等のIPアドレスを変更する
 ```
 $ vim ~/.bashrc
 ```
+
 例
 ```
-# export ROS_MASTER_URI=http://IPaddress:11311
-# export ROS_HOSTNAME=Ipaddress
+# export ROS_MASTER_URI=http://PCのIPアドレス:11311
+# export ROS_HOSTNAME=PCのIPアドレス
 ```
 
 変更を反映させる  
@@ -86,11 +88,16 @@ $ vim ~/.bashrc
 $ source ~/.bashrc
 ```
 
-jetsonnano側でも同じく、
+JetsonNano側でも同じく、
 ROS_MASTER等のIPを変更
 ```
 $ vim ~/.bashrc
 ```
+```
+# export ROS_MASTER_URI=http://PCのIPアドレス:11311
+# export ROS_HOSTNAME=JetsonNanoのIPアドレス
+```
+
 変更を反映させる  
 ```
 $ source ~/.bashrc

@@ -1,5 +1,6 @@
 ## SLAM, Navigation(Turtlebot3)
-
+この項目では，地図生成やナビゲーションについて，実習を通して学んでいきます．
+以下に，手順，説明を示します．
 ## 準備
 基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  

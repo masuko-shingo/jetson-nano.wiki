@@ -80,7 +80,7 @@ password:
 以下の図のように、パスワードを入力してもなにも表示されないが、正しく入力されている。  
 [ssh passwd図を挿入]  
 
-## IPアドレスが変更されていた場合
+### IPアドレスが変更されていた場合
 PC側で
 ROS_MASTER_URI,ROS_HOSTNAMEのIPアドレスを変更する
 ```
@@ -113,6 +113,7 @@ $ vim ~/.bashrc
 $ source ~/.bashrc
 ```
 ## bringup
+前項の，
 PC側で
 roscoreを立ち上げ、NanoとPCのやりとりができるようにする
 ```

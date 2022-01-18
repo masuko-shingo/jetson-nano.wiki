@@ -173,6 +173,7 @@ $ mv ~/.ros/frame*.jpg workspace/
 で画像を移動させます．
 
 [参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
+
 #### データセットをネットから持ってくる場合
 
 ### アノテーション(ラベリング)
@@ -199,7 +200,17 @@ url：https://github.com/masuko-shingo/jetson-nano/issues/8
 ### 学習
 作成したデータセットで学習させます．
 これにより，データセットのクラスを認識するモデルが生成されます．
-http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
+
+yolov3.cfgの編集
+
+編集後
+yolov3.cfgの内容をコピーして，yolo-obj.cfgファイルを作成します．
+```
+$ vi yolo-obj.cfg
+```
+
+darknet53.conv74のダウンロード
+
 
 
 ### 推論

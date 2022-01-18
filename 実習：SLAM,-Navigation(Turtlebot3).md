@@ -113,7 +113,9 @@ $ vim ~/.bashrc
 $ source ~/.bashrc
 ```
 ## bringup
-前項の，
+前項の，[JetsonNanoとPCを接続する](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#pc%E3%81%A8jetsonnano%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B)
+ができた後は，turtlebot3のrosパッケージを用いて，bringupを行います．
+### 手順
 PC側で
 roscoreを立ち上げ、NanoとPCのやりとりができるようにする
 ```
@@ -240,6 +242,10 @@ To see these additional updates run: apt list --upgradable
 Last login: Tue Aug  3 22:52:58 2021 from 192.168.0.42
 ```
 ## Teleoperation
+bringupでロボットを立ち上げることができたら，  
+ここからは，Teleoperation(遠隔操作)で動かしていきます．  
+同じくturltebot3のrosパッケージを用います．
+### 手順
 ログインできたら、teleop_keyする
 ```
 $ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch 
@@ -313,9 +319,16 @@ currently:	linear vel 0.02	 angular vel 0.0
 currently:	linear vel 0.03	 angular vel 0.0 
 currently:	linear vel 0.04	 angular vel 0.0 
 ```
-キーボードの `w`,`a`,`s`,`d`キーでロボット動かせれば完了
+キーボードの `w`,`a`,`s`,`d`キーでロボット動かせれば完了です．
+### 備考
+`s`キーで停止できます．
+joystickでのteleoperationも行えます．
 ## SLAM
-bringupまで同工程 
+ここまでは，ロボットを立ち上げるbringup，動かすteleoperationを行いました．  
+ここからは，ロボットを動かして，自分の位置推定を行いながら，地図を生成する，SLAMを行います．  
+
+### 手順
+まず，最初にbringupを行います．  
 PC側で
 ```
 PC$ roscore
@@ -326,6 +339,7 @@ PC$ ssh jetsonnano@192.168.0.57
 jetsonnano$ roslaunch turtlebot3_bringup turtlebot3_robot.launch
 ```
 再度PC側
+SLAMノードを起動します．
 ```
 PC$ export TURTLEBOT3_MODEL=${TB3_MODEL}
 PC$ roslaunch turtlebot3_slam turtlebot3_slam.launch

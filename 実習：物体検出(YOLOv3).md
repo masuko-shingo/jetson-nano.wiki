@@ -203,8 +203,8 @@ url：https://github.com/masuko-shingo/jetson-nano/issues/8
 
 darknet53.conv74のダウンロード
 ```
-$ cd darknet/build/darknet/x64/data
-$ wget 
+$ cd darknet/build/darknet/x64/
+$ wget https://pjreddie.com/media/files/darknet53.conv.74
 ```
 yolov3.cfgの編集
 編集後

@@ -2,10 +2,13 @@
 この項目では，地図生成やナビゲーションについて，実習を通して学んでいきます．
 以下に，手順，説明を示します．
 ## 準備
-基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
+基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。  
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  
 
-JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
+### 手順
+JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、LiDAR、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
+[図を挿入]  
+
 - 電源投入  
 →microUSB Bの場合はケーブルを接続  
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)

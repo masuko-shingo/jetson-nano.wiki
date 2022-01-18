@@ -275,11 +275,15 @@ e-manualと同様の内容
 #### エラーについて
 bringupが通らないエラーについては下記のissueを参考にしてください。  
 issueのurl：https://github.com/masuko-shingo/jetson-nano/issues/4
+
 ## 最後に
 これで環境構築、セットアップは終了です。
-次は、Turtlebot3のシステムを使ったSLAM、Navigationを行っていきます。
-SLAM、Navigationのページに移動するurl：  
+
+## その他の項目
+実習：SLAM, Navigation(Turtlebot3)：  
 https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)
+
+実習：画像認識，物体検出(YOLOv3)：
 
 ### 参考文献
 * Raspberry Piで学ぶ ROSロボット入門  

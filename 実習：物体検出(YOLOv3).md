@@ -174,8 +174,6 @@ $ mv ~/.ros/frame*.jpg workspace/
 
 [参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 
-#### データセットをネットから持ってくる場合
-
 ### アノテーション(ラベリング)
 使用するツール
 https://github.com/tzutalin/labelImg/tree/98e88371adc0203e170a7aa423e1b22df0570589
@@ -194,6 +192,8 @@ $ pip3 install labelImg
 ```
 $ labelImg
 ```
+YOLO形式で矩形(バウンディングボックス)を作成してください．
+
 インストールできない場合
 url：https://github.com/masuko-shingo/jetson-nano/issues/8
 
@@ -201,17 +201,18 @@ url：https://github.com/masuko-shingo/jetson-nano/issues/8
 作成したデータセットで学習させます．
 これにより，データセットのクラスを認識するモデルが生成されます．
 
+darknet53.conv74のダウンロード
+```
+$ cd darknet/build/darknet/x64/data
+$ wget 
+```
 yolov3.cfgの編集
-
 編集後
-yolov3.cfgの内容をコピーして，yolo-obj.cfgファイルを作成します．
+yolov3.cfgと同内容の，yolo-obj.cfgファイルを作成します．  
+※yolov3.cfgの内容をコピーして，yolo-obj.cfgファイルを作成しても問題ありません．  
 ```
 $ vi yolo-obj.cfg
 ```
-
-darknet53.conv74のダウンロード
-
-
 
 ### 推論
 最後に，自作データセットで学習させたモデルを用いて画像認識を行っていきます．

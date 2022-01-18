@@ -281,6 +281,8 @@ issueのurl：https://github.com/masuko-shingo/jetson-nano/issues/4
 その他ドキュメントについては，その他の項目を参照してください．
 
 ## その他の項目
+はじめに：
+
 実習：SLAM, Navigation(Turtlebot3)：  
 https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)
 
@@ -288,7 +290,7 @@ https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLA
 https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9A%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98%EF%BC%8C%E7%89%A9%E4%BD%93%E6%A4%9C%E5%87%BA(YOLOv3)
 
 ### 参考文献
-* Raspberry Piで学ぶ ROSロボット入門  
+* Raspberry Piで学ぶ ROSロボット入門(書籍)  
 url：https://www.amazon.co.jp/Raspberry-Pi%E3%81%A7%E5%AD%A6%E3%81%B6-ROS%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%85%A5%E9%96%80-%E4%B8%8A%E7%94%B0-%E9%9A%86%E4%B8%80/dp/4822239292/ref=asc_df_4822239292/?tag=jpgo-22&linkCode=df0&hvadid=295706574430&hvpos=&hvnetw=g&hvrand=14626331669425143640&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009299&hvtargid=pla-526453135916&psc=1&th=1&psc=1  
 * nvidia developer jetpack sdk  
 url：https://developer.nvidia.com/embedded/jetpack

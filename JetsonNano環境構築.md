@@ -151,25 +151,28 @@ choose passwordは任意で設定
 セットアップ後に時間がずれた場合  
 https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano-%E6%99%82%E9%96%93%E8%A8%AD%E5%AE%9A%E3%80%81%E5%90%88%E3%82%8F%E3%81%9B%E6%96%B9
 - ネットワーク設定について  
-
+<!--
 ### vncの設定
 
 [参考]vino
 * https://www.answertopia.com/ubuntu/ubuntu-remote-desktop-access-with-vnc/
 * https://www.answertopia.com/ubuntu/ubuntu-remote-desktop-access-with-vino/
 
+-->
+
 ### ROS(melodic)の導入
 JetPackの設定が完了した後は、ROSを導入していきます。  
 今回のJetpack4.5.1では、ubuntu-desktop(18.04)とほぼ同じ環境なので、ubuntuのバージョンと合ったROSのバージョンROS(melodic)を導入します。  
 →ubuntuのバージョン、ROSのバージョンについてはこちらのサイト：
 
-
+<!--
 ### 必要なパッケージ等の導入
 なぜ必要かの説明
 ```
 $ コマンド
 ```
 コマンドについての説明  
+-->
 
 これで、JetPack、ROS(melodic)のセットアップが終了しました。次はturtlebot3のシステムを扱うためのセットアップに入ります。
 ## Turtlebot3システムについてのセットアップ
@@ -281,7 +284,8 @@ issueのurl：https://github.com/masuko-shingo/jetson-nano/issues/4
 その他ドキュメントについては，その他の項目を参照してください．
 
 ## その他の項目
-はじめに：
+はじめに：  
+https://github.com/masuko-shingo/jetson-nano/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB
 
 実習：SLAM, Navigation(Turtlebot3)：  
 https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)

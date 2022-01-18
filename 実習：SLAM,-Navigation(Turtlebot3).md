@@ -1,7 +1,9 @@
 ## SLAM, Navigation(Turtlebot3)
-[参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  
-基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
+
 ## 準備
+基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。
+[参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  
+
 JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、lidar、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
 - 電源投入  
 →microUSB Bの場合はケーブルを接続  

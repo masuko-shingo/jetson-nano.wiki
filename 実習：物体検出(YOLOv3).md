@@ -175,8 +175,10 @@ $ mv ~/.ros/frame*.jpg workspace/
 [参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 
 ### アノテーション(ラベリング)
-使用するツール
-https://github.com/tzutalin/labelImg/tree/98e88371adc0203e170a7aa423e1b22df0570589
+使用するツール：labelImg  
+https://github.com/tzutalin/labelImg/tree/98e88371adc0203e170a7aa423e1b22df0570589  
+Yolo_Labelの場合はこちら：  
+https://github.com/masuko-shingo/jetson-nano/wiki/%E3%82%A2%E3%83%8E%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%84%E3%83%BC%E3%83%ABYolo_Label%E3%82%92%E4%BD%BF%E3%81%86%E5%A0%B4%E5%90%88
 
 #### 環境構築
 pip3のインストール  

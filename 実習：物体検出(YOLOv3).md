@@ -258,25 +258,67 @@ classes.txt frame0293.txt
 
 これで，アノテーション作業は終了です．
 次の項目では，学習(トレーニング)に入っていきます．
-### 学習
+## 学習
 作成したデータセットで学習させます．
 これにより，データセットのクラスを認識するモデルが生成されます．
 まずは，学習を始める準備を行います．
 
-darknet53.conv74のダウンロード
+### darknet53.conv74のダウンロード
+特徴抽出機darknet53.conv74のダウンロードをします．
 ```
 $ cd darknet/build/darknet/x64/
 $ wget https://pjreddie.com/media/files/darknet53.conv.74
 ```
-yolov3.cfgの編集
+### yolov3.cfgの編集
+yolov3.cfgの編集を行います．
+- batch,subdivisionsの変更  
+まず，batch,subdivisionsを`# Testing`から`# Training`に切り替えます．  
+文頭のパラメータを編集
+```
+[net]
+# Testing
+# batch=1
+# subdivisions=1
+# Training
+batch=64
+subdivisions=16
+...
+```
+- max_batchesの変更  
+次に，max_batchesを変更します．  
+設定する値は，クラス数*2000を目安に変更します．  
+※訓練画像の枚数以上の値となるようにしてください．  
+クラス数が1の際(18行~20行)例：
+```
+learning_rate=0.001
+burn_in=1000
+max_batches = 2000
+```
+- stepsの変更  
+次に，stepsを変更します．  
+設定する値は，max_batchesの0.8倍,0.9倍を目安に変更します．  
+クラス数が1の際(18行~23行)例：
+```
+learning_rate=0.001
+burn_in=1000
+max_batches = 2000
+policy=steps
+steps=1600,1800
+scales=.1,.1
+```
+
+
 編集後
 yolov3.cfgと同内容の，yolo-obj.cfgファイルを作成します．  
 ※yolov3.cfgの内容をコピーして，yolo-obj.cfgファイルを作成しても問題ありません．  
 ```
 $ vi yolo-obj.cfg
 ```
-
-### 推論
+### 学習を回す
+```
+$ ./darknet detector train build/darknet/x64/data/obj.data cfg/yolo-obj.cfg darknet53.conv.74
+```
+## 推論
 最後に，自作データセットで学習させたモデルを用いて画像認識を行っていきます．
 ここは，学習済みモデルを用いた際と同じ流れになります．
 

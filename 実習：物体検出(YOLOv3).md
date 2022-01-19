@@ -237,9 +237,21 @@ YOLO形式でアノテーションを行いたいため，「PascalVOC」を選�
 ![doc_annotation3_Screenshot from 2022-01-19 15-07-02](https://user-images.githubusercontent.com/72721963/150074643-407e097b-99d5-4774-b322-4e8db618dd4a.png)
 ラベル名を設定後は，「保存する」もしくは'ctrl+s'でアノテーション結果を保存します．
 ![doc_annotation4_Screenshot from 2022-01-19 15-07-15](https://user-images.githubusercontent.com/72721963/150074693-3f72dccd-9b24-4365-a183-00f36ce3871f.png)
-保存したディレクトリで確認にテキストファイルがあるか確認します． 
+保存したディレクトリにテキストファイルがあるか確認します．  
+保存できていれば，ラベル名が記述されているclasses.txtと，画像に対応したtxtファイルが生成されています．  
+例
+```
+$ cd test/label
+$ ls
+classes.txt frame0293.txt
+```
+- YOLO形式のtxtファイルの内容について
+例
+```
 
+```
 
+これで
 ### 学習
 作成したデータセットで学習させます．
 これにより，データセットのクラスを認識するモデルが生成されます．

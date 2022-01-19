@@ -310,8 +310,9 @@ steps=1600,1800
 width=416
 height=416
 ```
-- [yolo]層，classesを設定する
-yolo層のclassesの値を変更します．
+
+- [yolo]層のclassesを設定する
+３つあるyolo層(推定層)のclassesの値を変更します．
 クラス数が1の際(610行目)例
 ```
 [yolo]
@@ -348,6 +349,8 @@ ignore_thresh = .5
 truth_thresh = 1
 random=1
 ```
+-  [yolo]層直前の[convolutional]層，filtersを設定する  
+[yolo]層(推定層)直前にある
 
 編集後
 yolov3.cfgと同内容の，yolo-obj.cfgファイルを作成します．  

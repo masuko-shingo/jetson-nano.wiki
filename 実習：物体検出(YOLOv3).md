@@ -235,10 +235,10 @@ YOLO形式でアノテーションを行いたいため，「PascalVOC」を選�
 ラベル名を設定します．  
 ここでは例としてtb3とします．
 ![doc_annotation3_Screenshot from 2022-01-19 15-07-02](https://user-images.githubusercontent.com/72721963/150074643-407e097b-99d5-4774-b322-4e8db618dd4a.png)
-ラベル名を設定後は，「保存する」もしくは'ctrl+s'でアノテーションを
+ラベル名を設定後は，「保存する」もしくは'ctrl+s'でアノテーション結果を保存します．
 ![doc_annotation4_Screenshot from 2022-01-19 15-07-15](https://user-images.githubusercontent.com/72721963/150074693-3f72dccd-9b24-4365-a183-00f36ce3871f.png)
-![doc_annotation5_Screenshot from 2022-01-18 14-57-13](https://user-images.githubusercontent.com/72721963/150069473-8838ee80-d22a-4cab-be87-a50a158e06c8.png)
-![doc_annotation6_Screenshot from 2022-01-18 14-57-16](https://user-images.githubusercontent.com/72721963/150069480-dff0bfb9-bdaf-4cdb-bcc5-e30e592ff8da.png)
+保存したディレクトリで確認にテキストファイルがあるか確認します． 
+
 
 ### 学習
 作成したデータセットで学習させます．

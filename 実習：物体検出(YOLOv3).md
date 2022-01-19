@@ -286,7 +286,7 @@ subdivisions=16
 ...
 ```
 - max_batchesの設定  
-次に，max_batchesを変更します．  
+次に，max_batchesの値を変更します．  
 設定する値は，クラス数*2000を目安に変更します．  
 ※訓練画像の枚数以上の値となるようにしてください．  
 クラス数が1の際(20行目)例：
@@ -294,7 +294,7 @@ subdivisions=16
 max_batches = 2000
 ```
 - stepsの設定  
-次に，stepsを変更します．  
+次に，stepsの値を変更します．  
 設定する値は，max_batchesの0.8倍,0.9倍を目安に変更します．  
 クラス数が1の際(20行~22行目)例：
 ```
@@ -303,14 +303,19 @@ policy=steps
 steps=1600,1800
 ```
 - width,heightの設定  
-次に，stepsを変更します．  
+次に，width,heightを設定します．  
 設定する値は，416か，32の倍数に変更します．  
 (8行,9行目)
 ```
 width=416
 height=416
 ```
+- [yolo]層，classesを設定する
+yolo層のclassesの値を変更します．
 
+```
+
+```
 編集後
 yolov3.cfgと同内容の，yolo-obj.cfgファイルを作成します．  
 ※yolov3.cfgの内容をコピーして，yolo-obj.cfgファイルを作成しても問題ありません．  

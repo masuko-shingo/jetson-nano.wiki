@@ -271,9 +271,10 @@ $ wget https://pjreddie.com/media/files/darknet53.conv.74
 ```
 ### yolov3.cfgの編集
 yolov3.cfgの編集を行います．
-- batch,subdivisionsの変更  
+- batch,subdivisionsの設定  
 まず，batch,subdivisionsを`# Testing`から`# Training`に切り替えます．  
 文頭のパラメータを編集
+(1行〜7行目)
 ```
 [net]
 # Testing
@@ -284,29 +285,31 @@ batch=64
 subdivisions=16
 ...
 ```
-- max_batchesの変更  
+- max_batchesの設定  
 次に，max_batchesを変更します．  
 設定する値は，クラス数*2000を目安に変更します．  
 ※訓練画像の枚数以上の値となるようにしてください．  
-クラス数が1の際(18行~20行)例：
+クラス数が1の際(20行目)例：
 ```
-learning_rate=0.001
-burn_in=1000
 max_batches = 2000
 ```
-- stepsの変更  
+- stepsの設定  
 次に，stepsを変更します．  
 設定する値は，max_batchesの0.8倍,0.9倍を目安に変更します．  
-クラス数が1の際(18行~23行)例：
+クラス数が1の際(20行~22行目)例：
 ```
-learning_rate=0.001
-burn_in=1000
 max_batches = 2000
 policy=steps
 steps=1600,1800
-scales=.1,.1
 ```
-
+- width,heightの設定  
+次に，stepsを変更します．  
+設定する値は，416か，32の倍数に変更します．  
+(8行,9行目)
+```
+width=416
+height=416
+```
 
 編集後
 yolov3.cfgと同内容の，yolo-obj.cfgファイルを作成します．  

@@ -92,20 +92,21 @@ $ cd ~/darknet
 各2枚ずつ  
 8x2+8x2+1=33枚
 
-#### bagfileから画像を取得する方法  
-- bagfileを取得  
-USBカメラの起動
+#### bagfileから画像を生成する方法  
+まずUSBカメラを起動させた状態でbagfileを取得します．
+USBカメラを起動した状態で`rosbag record -a`を行います．  
+- USBカメラの起動  
 ```
 $ roscore
 $ roslaunch usb_cam usb_cam-test.launch
 ```
-全部撮る場合(推奨)
+- bagfileを取得する  
+全てのトピックを撮る場合(推奨)
 ```
 $ rosbag record -a
 ```
-カメラを起動した状態で`rosbag record -a`  
-
-認識したい物体を撮影します．
+bagfileの記録が始まったのを確認したら，認識したい物体を撮影します．  
+できるだけ様々な環境(背景)で，いろいろな角度の物体を撮影しましょう．  
 
 - bagfileから画像を取得
 ```
@@ -163,7 +164,7 @@ topics:      /camera_info                                        838 msgs    : s
 作成したlaunchファイルを実行します．
 ```
 $ roslaunch export.launch
-...
+中略
 [rosbag-1] process has finished cleanly
 log file: /home/masuko/.ros/log/e7529e8c-737a-11ec-aa06-7c7635a4ab69/rosbag-1*.log
 ```
@@ -176,7 +177,8 @@ $ ls
 frame0000.jpg
 ...
 ```
-任意のディレクトリ作成し，
+任意のディレクトリ作成します．  
+※workspaceは例
 ```
 $ cd ~/workspace
 ```
@@ -185,34 +187,57 @@ $ mv ~/.ros/frame*.jpg workspace/
 ```
 で画像を移動させます．
 
-※workspaceは例なので，任意のディレクトリに移動させてください．
-
 [参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 
 ### アノテーション(ラベリング)
+ここでは，labelImgというアノテーションツールを用います．
+labelImgはpascalVOC形式，YOLO形式どちらの形式でもアノテーションできるツールです．
+Yolo_Labelというツールもありますが，ここではlabelImgでのアノテーション手順を示していきます．
+
 使用するツール：labelImg  
 https://github.com/tzutalin/labelImg/tree/98e88371adc0203e170a7aa423e1b22df0570589  
+
 Yolo_Labelの場合はこちら：  
 https://github.com/masuko-shingo/jetson-nano/wiki/%E3%82%A2%E3%83%8E%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%84%E3%83%BC%E3%83%ABYolo_Label%E3%82%92%E4%BD%BF%E3%81%86%E5%A0%B4%E5%90%88
 
-#### 環境構築
+#### アノテーションツールのインストール
 pip3のインストール  
 ※pip3が入ってない場合
 ```
 $ sudo apt install python3-pip
 ```
-アノテーションツールをインストール
+- アノテーションツールをインストール
+pip3で
 ```
 $ pip3 install labelImg
 ```
-インストールができたら，`labelImg`でツールを起動
+※インストールできない場合，こちらのissueを試してください．
+url：https://github.com/masuko-shingo/jetson-nano/issues/8
+
+#### ラベリング
+前項目でインストールができたら，`labelImg`でツールを起動
 ```
 $ labelImg
 ```
-YOLO形式で矩形(バウンディングボックス)を作成してください．
+起動時の画面  
+![doc_annotation0_Screenshot from 2022-01-19 14-11-56](https://user-images.githubusercontent.com/72721963/150069425-f158eed5-fead-44f7-9a1c-
+ce52a4c378f6.png)
 
-インストールできない場合
-url：https://github.com/masuko-shingo/jetson-nano/issues/8
+「ディレクトリを開く」で，生成したjpg画像が格納されているディレクトリを開いてください．  
+例
+![doc_annotation1_Screenshot from 2022-01-18 14-56-43](https://user-images.githubusercontent.com/72721963/150069441-b18e5eaf-c99a-4f89-a5a6-5351fc647792.png)
+YOLO形式でアノテーションを行いたいため，「PascalVOC」を選択して「YOLO」と表示された状態にします．  
+
+「矩形を作成する」を選択して矩形(バウンディングボックス)を作成します．  
+認識したい物体をドラッグで囲みます.  
+例
+![doc_annotation3_Screenshot from 2022-01-18 14-58-39](https://user-images.githubusercontent.com/72721963/150069458-3c7cccae-eb20-4afb-b886-116cb34ce5d4.png)
+ラベル名を設定します．  
+ここでは例としてtb3とします．
+![doc_annotation4_Screenshot from 2022-01-18 14-56-58](https://user-images.githubusercontent.com/72721963/150069466-cfb6bba1-109e-4f6a-9bb4-681e99e57915.png)
+ラベル名を設定後は，「保存する」もしくは'ctrl+s'でアノテーションを
+![doc_annotation5_Screenshot from 2022-01-18 14-57-13](https://user-images.githubusercontent.com/72721963/150069473-8838ee80-d22a-4cab-be87-a50a158e06c8.png)
+![doc_annotation6_Screenshot from 2022-01-18 14-57-16](https://user-images.githubusercontent.com/72721963/150069480-dff0bfb9-bdaf-4cdb-bcc5-e30e592ff8da.png)
 
 ### 学習
 作成したデータセットで学習させます．

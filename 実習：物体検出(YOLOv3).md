@@ -220,22 +220,23 @@ url：https://github.com/masuko-shingo/jetson-nano/issues/8
 $ labelImg
 ```
 起動時の画面  
-![doc_annotation0_Screenshot from 2022-01-19 14-11-56](https://user-images.githubusercontent.com/72721963/150069425-f158eed5-fead-44f7-9a1c-
-ce52a4c378f6.png)
+![doc_annotation0_Screenshot from 2022-01-19 14-11-56](https://user-images.githubusercontent.com/72721963/150074579-46346d04-fcfb-43bf-963d-7df8b1c6799d.png)
 
 「ディレクトリを開く」で，生成したjpg画像が格納されているディレクトリを開いてください．  
 例
 ![doc_annotation1_Screenshot from 2022-01-18 14-56-43](https://user-images.githubusercontent.com/72721963/150069441-b18e5eaf-c99a-4f89-a5a6-5351fc647792.png)
 YOLO形式でアノテーションを行いたいため，「PascalVOC」を選択して「YOLO」と表示された状態にします．  
+![doc_annotation2 Diagram drawio](https://user-images.githubusercontent.com/72721963/150078259-8e684f09-5df1-4756-9451-03d7d19dde18.png)
 
 「矩形を作成する」を選択して矩形(バウンディングボックス)を作成します．  
 認識したい物体をドラッグで囲みます.  
 例
-![doc_annotation3_Screenshot from 2022-01-18 14-58-39](https://user-images.githubusercontent.com/72721963/150069458-3c7cccae-eb20-4afb-b886-116cb34ce5d4.png)
+![doc_annotation2_Screenshot from 2022-01-19 15-06-51](https://user-images.githubusercontent.com/72721963/150074622-93d36774-9cd7-4954-a18a-c0b636ad22e6.png)
 ラベル名を設定します．  
 ここでは例としてtb3とします．
-![doc_annotation4_Screenshot from 2022-01-18 14-56-58](https://user-images.githubusercontent.com/72721963/150069466-cfb6bba1-109e-4f6a-9bb4-681e99e57915.png)
+![doc_annotation3_Screenshot from 2022-01-19 15-07-02](https://user-images.githubusercontent.com/72721963/150074643-407e097b-99d5-4774-b322-4e8db618dd4a.png)
 ラベル名を設定後は，「保存する」もしくは'ctrl+s'でアノテーションを
+![doc_annotation4_Screenshot from 2022-01-19 15-07-15](https://user-images.githubusercontent.com/72721963/150074693-3f72dccd-9b24-4365-a183-00f36ce3871f.png)
 ![doc_annotation5_Screenshot from 2022-01-18 14-57-13](https://user-images.githubusercontent.com/72721963/150069473-8838ee80-d22a-4cab-be87-a50a158e06c8.png)
 ![doc_annotation6_Screenshot from 2022-01-18 14-57-16](https://user-images.githubusercontent.com/72721963/150069480-dff0bfb9-bdaf-4cdb-bcc5-e30e592ff8da.png)
 

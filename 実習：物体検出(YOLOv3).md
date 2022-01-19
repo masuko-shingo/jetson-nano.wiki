@@ -312,10 +312,43 @@ height=416
 ```
 - [yolo]層，classesを設定する
 yolo層のclassesの値を変更します．
-
+クラス数が1の際(610行目)例
+```
+[yolo]
+mask = 6,7,8
+anchors = 10,13,  16,30,  33,23,  30,61,  62,45,  59,119,  116,90,  156,198,  373,326
+classes=1
+num=9
+jitter=.3
+ignore_thresh = .5
+truth_thresh = 1
+random=1
+```
+クラス数が1の際(696行目)例
+```
+[yolo]
+mask = 3,4,5
+anchors = 10,13,  16,30,  33,23,  30,61,  62,45,  59,119,  116,90,  156,198,  373,326
+classes=1
+num=9
+jitter=.3
+ignore_thresh = .5
+truth_thresh = 1
+random=1
+```
+クラス数が1の際(783行目)例
+```
+[yolo]
+mask = 0,1,2
+anchors = 10,13,  16,30,  33,23,  30,61,  62,45,  59,119,  116,90,  156,198,  373,326
+classes=1
+num=9
+jitter=.3
+ignore_thresh = .5
+truth_thresh = 1
+random=1
 ```
 
-```
 編集後
 yolov3.cfgと同内容の，yolo-obj.cfgファイルを作成します．  
 ※yolov3.cfgの内容をコピーして，yolo-obj.cfgファイルを作成しても問題ありません．  

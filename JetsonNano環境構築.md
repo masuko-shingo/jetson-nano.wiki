@@ -192,37 +192,55 @@ https://www.amazon.co.jp/SODIAL-USB-2-1mm-5-5mm%E3%83%A2%E3%82%B8%E3%83%A5%E3%83
 (Jetson Nano Developer Kit Guide pdf 5~9ページ)
 * https://karaage.hatenadiary.jp/entry/2019/08/19/073000
 
+## ソフトウェアの設定
+
 ### JetPack(OS)のセットアップ
 JetpackをmicroSDにフラッシュできたら，OSのセットアップに入ります．  
-Nanoの電源をつけ
+Nanoの電源をつけた後，以下のような画面になるまで待ちます．  
+
+##### 起動画面
 ![](https://digital-light.jp/wp-content/uploads/2019/04/0n04.jpg)  
 acceptしてcontinue  
+
+##### システムの言語設定
 ![](https://digital-light.jp/wp-content/uploads/2019/04/on05.jpg)  
 システムの言語設定はEnglish(US)に設定します。  
 ※わかりづらい場合は日本語でも問題ないと思いますが、日本語設定による不具合が度々出現する可能性があります。  
+
+##### タイムラインの設定
 ![](https://digital-light.jp/wp-content/uploads/2019/04/on07.jpg)  
-タイムライン(タイムゾーン)は東京(tokyo)に設定  
-※デフォルト  
-アカウント設定  
+タイムライン(タイムゾーン)は東京(Tokyo)に設定  
+
+##### アカウント設定  
+アカウントの名前とパスワードを登録します．  
+入力例
+```
 Yourname:jetsonnano　(任意)  
 Yourcomputer'sname:jetsonnano-desktop  (任意)
+```
 ※Yournameにjetsonnanoと入力すると勝手にdesktopと追加される  
+
 choose passwordは任意で設定  
 ここでは，turltlebotとします．  
+```
+turltebot
+```
 名前、パスワードを決定したらContinue  
-
-ロードを待って
+しばらくロードを待って
 ![](https://digital-light.jp/wp-content/uploads/2019/04/on09.jpg)  
-ログイン画面
+
+##### ログイン画面
 ![DSC_1829](https://user-images.githubusercontent.com/72721963/149748782-f37186fa-6058-4951-b6e5-8f2e6e2bd085.jpg)
-先程設定したパスワードを入力してログインする．  
+先程設定したパスワードを入力してログインします．  
 ログインできたら完了です．  
+##### ホーム画面
 ![doc home Screenshot from 2021-12-08 18-18-51](https://user-images.githubusercontent.com/72721963/149749010-07e21851-ef0d-4133-8b04-b690805ce48d.png)
 
 - 時間設定について  
 セットアップ後に時間がずれた場合  
 https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano-%E6%99%82%E9%96%93%E8%A8%AD%E5%AE%9A%E3%80%81%E5%90%88%E3%82%8F%E3%81%9B%E6%96%B9
 - ネットワーク設定について  
+Wi-Fiドングルがある場合は
 
 <!--
 Anydeskでもいいかも  
@@ -237,15 +255,19 @@ Anydeskでもいいかも
 ### ROS(melodic)の導入
 JetPackの設定が完了した後は、ROSを導入していきます。  
 今回のJetpack4.5.1では、ubuntu-desktop(18.04)とほぼ同じ環境なので、ubuntuのバージョンと合ったROSのバージョンROS(melodic)を導入します。  
+
 ```
 $ sudo apt-get update
 $ sudo apt-get install -y git
 $ sudo apt-get install -y openssh-server
 ```
-```
-$ git clone https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu18.04_desktop.git
-```
 
+```
+$ git clone https://github.com/masuko-shingo/ros_setup_scripts_Ubuntu18.04_server.git
+```
+```
+./ bashrc
+```
 <!--
 ### 必要なパッケージ等の導入
 なぜ必要かの説明

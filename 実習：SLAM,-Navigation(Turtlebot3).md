@@ -426,7 +426,7 @@ $ rosbag play -l recorded1.bag
 
 - 試しに，navigationを行った際のbagファイルを取得し，再生してみましょう．
 
-## rqt
+## rqt_graph
 例  Bringupした際のトピックを図示したrqtグラフ  
 ![220117turtlebot3bringup_active-topic_rosgraph](https://user-images.githubusercontent.com/72721963/149799508-9851a869-6e2f-4f5e-8db6-e68bf650d4cc.png)  
 この図はrqtグラフとよばれ，ノード間で飛んでいる(publish，subscribeされている)，トピックを図で表したものです．  

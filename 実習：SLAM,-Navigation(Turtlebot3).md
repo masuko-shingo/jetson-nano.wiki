@@ -441,9 +441,9 @@ https://qiita.com/srs/items/e6fb075ff57fa7ff8812
 http://wiki.ros.org/rqt_graph  
 
 ### ドキュメント
-・はじめに
-https://github.com/masuko-shingo/jetson-nano/blob/main/README.md
-・環境構築
-https://github.com/masuko-shingo/jetson-nano/wiki/Jetsonnano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89
+・はじめに  
+https://github.com/masuko-shingo/jetson-nano/blob/main/README.md  
+・JetsonNano環境構築  
+https://github.com/masuko-shingo/jetson-nano/wiki/Jetsonnano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89  
 ・実習：物体検出(YOLOv3)  
-https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9A%E7%89%A9%E4%BD%93%E6%A4%9C%E5%87%BA(YOLOv3)
+https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9A%E7%89%A9%E4%BD%93%E6%A4%9C%E5%87%BA(YOLOv3)  

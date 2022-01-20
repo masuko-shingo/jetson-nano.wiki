@@ -58,8 +58,8 @@ ifconfigは、WiFiやEthernet等の接続状況や、IPアドレス等の詳細�
 
 wlan0を確認する  
 赤の下線が引かれたアドレスが、jetsonnnanoのIPアドレスとなっている。 
-### PC、jetsonnano間のssh接続
-前項で確認したjetsonnanoのIPアドレスを使用してPCとjetsonnano間でssh接続を行う。
+### PC、JetsonNano間のssh接続
+前項で確認したNanoのIPアドレスを使用してPCとNano間でssh接続を行う。
 PC側で端末を開き、  
 端末に
 ```
@@ -124,10 +124,10 @@ roscoreを立ち上げ、NanoとPCのやりとりができるようにする
 ```
 $ roscore
 ```
-ssh通信でjetsonnanoにログイン  
+ssh通信でNanoにログイン  
 (下記は例)
 ```
-$ ssh jetsonnano@192.168.0.57
+$ ssh jetsonnano@IPアドレス
 ```
 ログイン後、/dev/ttyUSB0が存在するか確認
 ```
@@ -224,7 +224,7 @@ process[turtlebot3_diagnostics-3]: started with pid [10323]
 もしくは、
 `ctrl+shift+t`で別端末を開いて
 
-再度ssh通信でjetsonnanoにログイン
+再度ssh通信でNanoにログイン
 ```
 $ ssh jetsonnano@192.168.0.57
 jetsonnano@192.168.0.57's password: 
@@ -336,7 +336,7 @@ PC側で
 ```
 PC$ roscore
 ```
-nano側で
+Nano側で，bringupを立ち上げる
 ```
 PC$ ssh jetsonnano@192.168.0.57
 jetsonnano$ roslaunch turtlebot3_bringup turtlebot3_robot.launch

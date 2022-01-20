@@ -1,4 +1,4 @@
-## JetsonNano環境構築(TA向け)
+## JetsonNano環境構築
 このドキュメントは，JetsonNano(以下Nano)の環境構築を行うTA向けのドキュメントになります.  
 <!--
 このドキュメントは，JetsonNano(以下Nano)の環境構築を行います.  

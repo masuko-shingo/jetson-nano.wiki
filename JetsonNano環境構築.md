@@ -33,7 +33,7 @@ windowsの場合は，「管理者権限で起動」でetcherを立ち上げて�
 ##### ハードウェアの構成表
 | Item | Model | Quantiny |
 | :--- | :---: | :---: |
-| Base Robot | Tutlebot3 | 1 |
+| Base Robot | Turtlebot3 | 1 |
 | Actuators | DYNAMIXEL XL430-W250 | 2 |
 | Battery | LI-PO Battery 11.1V 1800mAh | 1 |
 | Lidar | LDS-01(HLS-LFCD2) | 1 |

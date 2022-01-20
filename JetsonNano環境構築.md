@@ -253,21 +253,39 @@ Anydeskでもいいかも
 -->
 
 ### ROS(melodic)の導入
-JetPackの設定が完了した後は、ROSを導入していきます。  
-今回のJetpack4.5.1では、ubuntu-desktop(18.04)とほぼ同じ環境なので、ubuntuのバージョンと合ったROSのバージョンROS(melodic)を導入します。  
+JetPackの設定が完了した後は，ROSを導入していきます．  
+今回のJetpack4.5.1では，ubuntu-desktop(18.04)とほぼ同じ環境なので，ubuntuのバージョンと合わせた，ROS(melodic)を導入します．  
+上田隆一(ryuichiueda)先生のセットアップスクリプトを用いてセットアップを行います．
 
+#### 準備
+まずは，aptの更新，アップグレードと，  
+バージョン管理システムgit，ssh通信を行うためのopenssh-serverのインストールを行います．
 ```
 $ sudo apt-get update
 $ sudo apt-get install -y git
 $ sudo apt-get install -y openssh-server
 ```
-
+#### リポジトリをclone
+リポジトリをcloneしてくる．
 ```
 $ git clone https://github.com/masuko-shingo/ros_setup_scripts_Ubuntu18.04_server.git
 ```
+#### スクリプトを起動
+スクリプトを立ち上げる
 ```
-./ bashrc
+$ ./ step1.bash
 ```
+#### セットアップの反映
+```
+$ source ~/.bashrc
+```
+#### セットアップが完了しているかの確認
+`roscore`でROSのセットアップができているか確認します．  
+例
+```
+$ roscore
+```
+
 <!--
 ### 必要なパッケージ等の導入
 なぜ必要かの説明
@@ -277,15 +295,16 @@ $ コマンド
 コマンドについての説明  
 -->
 
-これで、JetPack、ROS(melodic)のセットアップが終了しました。次はturtlebot3のシステムを扱うためのセットアップに入ります。
+これで、JetPack、ROS(melodic)のセットアップが終了しました。次はTurtlebot3のシステムを扱うためのセットアップに入ります。
+
 ## Turtlebot3システムについてのセットアップ
 上の項目で、ROSのインストールは完了しているので、ROSの導入部分については省略します。  
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/  
-基本的にはROBOTISのe-manualに従ってセットアップを行っていきますが、度々異なる点があるため、手順やコマンドの説明を示していきます。
-## PCのセットアップ
+基本的にはROBOTISのe-manualに沿ってセットアップを行っていきますが、度々異なる点があるため、手順やコマンドの説明を示していきます。
 
-依存パッケージ等をインストールしていきます。  
-ROSの導入は省く
+## PCのセットアップ
+ここでは，rosの依存パッケージや，等をインストールしていきます。  
+
 ### ROS依存パッケージのインストール
 ここでは、必要なROSの依存パッケージをインストールします。
 ```
@@ -332,7 +351,7 @@ $ sudo apt install ros-melodic-dynamixel-sdk
 $ sudo apt install ros-melodic-turtlebot3-msgs
 $ sudo apt install ros-melodic-turtlebot3
 ```
-ここで一応apt updateを行ってください
+ここで一応aptの更新を行ってください
 ```
 $ sudo apt update
 ```
@@ -373,7 +392,8 @@ $ source ~/.bashrc
 
 
 ## OpenCRのセットアップ
-e-manualと同様の内容
+e-manualと同様の内容になります．
+
 
 ## 動作確認
 確認のため、Teleoperation(キー操作)を行います。
@@ -397,6 +417,8 @@ https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLA
 https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9A%E7%94%BB%E5%83%8F%E8%AA%8D%E8%AD%98%EF%BC%8C%E7%89%A9%E4%BD%93%E6%A4%9C%E5%87%BA(YOLOv3)
 
 ### 参考文献
+* github ryuichiueda ros_setup_scripts_Ubuntu18.04_desktop  
+https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu18.04_desktop
 * Raspberry Piで学ぶ ROSロボット入門(書籍)  
 https://www.amazon.co.jp/Raspberry-Pi%E3%81%A7%E5%AD%A6%E3%81%B6-ROS%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%85%A5%E9%96%80-%E4%B8%8A%E7%94%B0-%E9%9A%86%E4%B8%80/dp/4822239292/ref=asc_df_4822239292/?tag=jpgo-22&linkCode=df0&hvadid=295706574430&hvpos=&hvnetw=g&hvrand=14626331669425143640&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009299&hvtargid=pla-526453135916&psc=1&th=1&psc=1  
 * nvidia developer jetpack sdk  

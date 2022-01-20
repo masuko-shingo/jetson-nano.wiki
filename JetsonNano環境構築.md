@@ -1,9 +1,12 @@
 ## JetsonNano環境構築(TA向け)
-最初は、JesonNano(以下Nano)のセットアップを行っていきます。  
-基本的には、下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、手順やコマンドの説明を示していきます。  
+このドキュメントは，JetsonNano(以下Nano)の環境構築を行うTA向けのドキュメントになります.  
+<!--
+このドキュメントは，JetsonNano(以下Nano)の環境構築を行います.  
+-->
+基本的には下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、手順やコマンドの説明を示していきます。  
 [参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
 
-### microSDカードにOSをフラッシュ
+## microSDカードにOSをフラッシュ
 まず、microSDにJetPackというOSを書き込んでいきます。  
 JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。  
 導入方法はraspberryPiにOSを導入する方法とほぼ同じです。  
@@ -15,14 +18,16 @@ JetPackは、JetsonモジュールをサポートしているOS(オペレーシ�
 
 約10分かかります．
 
-### ハードウェアの設定
+## ハードウェアの設定
+
+
 https://developer.nvidia.com/embedded/jetpack  
 上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。  
 ハードウェアの情報(DEVELOPER KIT SETUP AND HARDWARE)：Jetson Nano Developer Kit Guide pdf5~9ページ
-#### 参考画像
+##### 参考画像
 ![Jetsonnano環境構築画像２](https://user-images.githubusercontent.com/72721963/129450142-f498d82c-4e78-4957-90b9-a45ea2850295.png)
 
-#### 電源  (J28:Micro B USB)
+### 電源
 Jetson Nano Developer Kit Guide pdf 8,9ページ
 ```
 Micro-USB Power Supply Options
@@ -46,24 +51,34 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 モジュールが動作するには、最低でも4.75Vが必要です。
 ```
 
-* microUSB(5V)から  
-直流の5V, 2.0Aであれば、microUSB(B)で電源が供給できます。  
+#### microUSB(J28:Micro B USB)から  
+直流の5V, 2.0Aであれば、microUSBジャック(J28:Micro B USB)から電源が供給できます。  
 
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
 
-* GPIOpinから  
+#### GPIOpinから  
 - 5V2.5A供給
 RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、  
 pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。  
+<!--
+[ケーブルの図]  
+-->
+
+##### 接続の様子
+![gpiopin5vgnd](https://user-images.githubusercontent.com/72721963/149796942-e498d9bc-4ff3-4303-a8de-88a3e1c9658c.jpg)
+![opencr5vconnector](https://user-images.githubusercontent.com/72721963/149796963-39fdb8de-b7a1-4ae2-a51d-b1b775744722.jpg
+
 - 5V5A供給
 pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。 
-[ケーブルの図]  
-![gpiopin5vgnd](https://user-images.githubusercontent.com/72721963/149796942-e498d9bc-4ff3-4303-a8de-88a3e1c9658c.jpg)
-![opencr5vconnector](https://user-images.githubusercontent.com/72721963/149796963-39fdb8de-b7a1-4ae2-a51d-b1b775744722.jpg)
+この場合はジャンパーピンをJ48のピン(J48 Power Select Header pins)に追加します．  
+<!--
+##### [J48のピンの図]  
+-->
 
+<!--
+##### [ケーブルの図]  
+-->
 
-#### 40ピンヘッダの詳細(J41)
-![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
 <!--
 #### 5V5A給電ケーブル
 [ケーブルの図]  
@@ -82,7 +97,15 @@ OpenCR側端子
 URL
 -->
 
-#### DC電源  (J25:Power Jack)
+##### 40ピンヘッダの詳細(J41)
+![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
+
+#### DC電源(J25:Power Jack)から
+DC電源から5V4Aで給電する場合は，DC電源ジャック(J25 power jack)にアダプタを接続します．  
+DC電源ジャックの内径は2.1mm，外径は5.5mmとなっています．  
+<!--
+##### [DC電源ジャックの図]
+-->
 
 ```
 [J25] Power jack for 5V⎓4A power supply. Accepts a 2.1×5.5×9.5 mm plug with
@@ -151,6 +174,7 @@ choose passwordは任意で設定
 セットアップ後に時間がずれた場合  
 https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano-%E6%99%82%E9%96%93%E8%A8%AD%E5%AE%9A%E3%80%81%E5%90%88%E3%82%8F%E3%81%9B%E6%96%B9
 - ネットワーク設定について  
+
 <!--
 ### vncの設定
 
@@ -163,7 +187,14 @@ https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano-%E6%99%82%E9%96%93%
 ### ROS(melodic)の導入
 JetPackの設定が完了した後は、ROSを導入していきます。  
 今回のJetpack4.5.1では、ubuntu-desktop(18.04)とほぼ同じ環境なので、ubuntuのバージョンと合ったROSのバージョンROS(melodic)を導入します。  
-→ubuntuのバージョン、ROSのバージョンについてはこちらのサイト：
+```
+$ sudo apt-get update
+$ sudo apt-get install -y git
+$ sudo apt-get install -y openssh-server
+```
+```
+$ git clone https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu18.04_desktop.git
+```
 
 <!--
 ### 必要なパッケージ等の導入

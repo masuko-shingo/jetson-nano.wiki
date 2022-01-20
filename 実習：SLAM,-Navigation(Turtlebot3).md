@@ -1,12 +1,12 @@
 ## SLAM, Navigation(Turtlebot3)
 この項目では，地図生成やナビゲーションについて，実習を通して学んでいきます．
-以下に，手順，説明を示します．
+以下に手順，説明を示します．
 ## 準備
 基本的にはROBOTISのe-manualに近いセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。  
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  
 
 ### 手順
-JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、LiDAR、OpenCR、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
+JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
 [図を挿入]  
 
 - 電源投入  
@@ -118,18 +118,21 @@ $ source ~/.bashrc
 ## bringup
 前項の，[JetsonNanoとPCを接続する](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#pc%E3%81%A8jetsonnano%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B)
 ができた後は，turtlebot3のrosパッケージを用いて，bringupを行います．
+
+### 準備
+まずはJetsonNano(以下Nano)に，有線LANケーブル(WiFiドングル)，LiDAR，OpenCR，モニタ(HDMIもしくはDisplayPort)が接続されているか確認する。
+
 ### 手順
-PC側で
-roscoreを立ち上げ、NanoとPCのやりとりができるようにする
+PC側で，`roscore`を立ち上げ、NanoとPCのやりとりができるようにする
 ```
 $ roscore
 ```
-ssh通信でNanoにログイン  
+`ssh`でNanoにログイン  
 (下記は例)
 ```
 $ ssh jetsonnano@IPアドレス
 ```
-ログイン後、/dev/ttyUSB0が存在するか確認
+ログイン後、`/dev/ttyUSB0`が存在するか確認
 ```
 $ ls /dev/ttyUSB0
 ```
@@ -147,7 +150,7 @@ $ Permission denied
 ```
 $ sudo chmod a+rw /dev/ttyUSB0
 ```
-/dev/ttyACM0が存在するか確認
+`/dev/ttyACM0`が存在するか確認
 ```
 $ ls /dev/ttyACM0
 ```
@@ -156,7 +159,7 @@ $ ls /dev/ttyACM0
 ```
 $ sudo chmod 777 /dev/ttyACM0
 ```
-/dev/ttyACM0、/dev/ttyUSB0に権限を与えたら、bringupする  
+`/dev/ttyACM0`、`/dev/ttyUSB0`に権限を与えたら、bringupする  
 
 例
 ```
@@ -244,10 +247,12 @@ To see these additional updates run: apt list --upgradable
 
 Last login: Tue Aug  3 22:52:58 2021 from 192.168.0.42
 ```
+
 ## Teleoperation
 bringupでロボットを立ち上げることができたら，  
 ここからは，Teleoperation(遠隔操作)で動かしていきます．  
 同じくturltebot3のrosパッケージを用います．
+
 ### 手順
 ログインできたら、teleop_keyする
 ```

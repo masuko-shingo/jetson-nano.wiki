@@ -388,9 +388,9 @@ https://github.com/AlexeyAB/darknet
 
 
 ## ドキュメント
-・はじめに
-https://github.com/masuko-shingo/jetson-nano/blob/main/README.md
-・環境構築
-https://github.com/masuko-shingo/jetson-nano/wiki/Jetsonnano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89
-・実習:ナビゲーション面
-https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)
+・はじめに  
+https://github.com/masuko-shingo/jetson-nano/blob/main/README.md  
+・Jetson Nano環境構築  
+https://github.com/masuko-shingo/jetson-nano/wiki/Jetsonnano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89  
+・実習：SLAM, Navigation(Turtlebot3)  
+https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)  

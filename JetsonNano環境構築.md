@@ -3,22 +3,15 @@
 <!--
 このドキュメントは，JetsonNano(以下Nano)の環境構築を行います.  
 -->
-構成は，
-はーど
-そふと
-手順やコマンドの説明を示していきます。  
-
-基本的には下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、
-[参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit  
- 
+構成としては，ハードウェア面の設定を行ってから，ソフトウェア面の環境構築を行います．
+基本的にすべての項目で，手順やコマンドの説明を示していきます。  
 
 ## microSDカードにOSをフラッシュ
 まず、microSDにJetPackというOSを書き込んでいきます。  
 JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。  
 導入方法はraspberryPiにOSを導入する方法とほぼ同じです。  
 今回フラッシュする際に用いるソフトはetcherを，OSはJetPack4.5.1を使っていきます。  
-※2022年1月20日 現在、最新のJetPackは4.6となっているため、下記のJetPack ArchiveからJetPack 4.5.1をインストールしてください。  
-* JetPackサイト：https://developer.nvidia.com/embedded/jetpack  
+※2022年1月20日 現在、最新のJetPackは4.6となっているため、下記のJetPack ArchiveからJetPack 4.5.1をインストールしてください。    
 * JetPack Archive：https://developer.nvidia.com/embedded/jetpack-archive  
 * etcher：https://www.balena.io/etcher/
 
@@ -189,10 +182,12 @@ https://www.amazon.co.jp/SODIAL-USB-2-1mm-5-5mm%E3%83%A2%E3%82%B8%E3%83%A5%E3%83
 
 [参考]
   
-* https://karaage.hatenadiary.jp/entry/2019/08/19/073000
-* https://www.jetsonhacks.com/nvidia-jetson-nano-j41-header-pinout/  
+* https://www.jetsonhacks.com/nvidia-jetson-nano-j41-header-pinout/
+* https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit  
+* https://developer.nvidia.com/embedded/jetpack  
 * https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/hw_setup_jetson_io.html
 (Jetson Nano Developer Kit Guide pdf 5~9ページ)
+* https://karaage.hatenadiary.jp/entry/2019/08/19/073000
 
 ### JetPack(OS)のセットアップ
 microSDにフラッシュできたら，OSのセットアップに入ります．  

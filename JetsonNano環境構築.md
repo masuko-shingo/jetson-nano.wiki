@@ -96,7 +96,8 @@ JetsonNanoのデフォルト給電方式になります．
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
 
 #### GPIOpin(J41 expansion header)から  
--5　2.5A供給
+アダプタを使用せず，RiPoバッテリからOpenCRを介して電源供給をする場合は、PIOpin(J41 expansion header)からの給電を行います．  
+- 5V2.5A供給
 RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、  
 pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。  
 <!--

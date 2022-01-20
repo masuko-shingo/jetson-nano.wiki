@@ -247,7 +247,8 @@ Last login: Tue Aug  3 22:52:58 2021 from 192.168.0.42
 ```
 
 ## Teleoperation
-bringupでロボットを立ち上げることができたら，  
+[bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#bringup)
+でロボットを立ち上げることができたら，  
 ここからは，Teleoperation(遠隔操作)で動かしていきます．  
 同じくturltebot3のrosパッケージを用います．
 
@@ -395,15 +396,16 @@ rviz画面上部にある2destimateをクリックし、ロボットが現在居
 masuko@masuko-PC-VKM24BZG1:~$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
 緑の小さい矢印(パーティクル)がロボットモデルぐらいまで収束するまでランドマークと合わせ続ける
+
 ## bagファイルを録る(rosbag)
 rosbagというコマンドを用いてbagファイルを取得します．  
 bagファイルは，大まかに説明するとノード，プロセス間のトピックを記録したもので，  
 ロボットや，プログラムを動作させている状態で録ると，取得できたbagファイルの再生を行うことにより，  
 動作させた際のロボットやプログラムの状況を確認,することができます．そのため，デバッグ作業等で用いることが多いです．  
-参考：
-https://qiita.com/srs/items/f6e2c36996e34bcc4d73
+参考：  
+https://qiita.com/srs/items/f6e2c36996e34bcc4d73  
+http://wiki.ros.org/rosbag/Commandline  
 
-http://wiki.ros.org/rosbag/Commandline
 ### rosbag record
 ```
 $ rosbag record -a
@@ -423,6 +425,7 @@ $ rosbag play -l recorded1.bag
 オプションにより，再生速度や，ループ再生等が可能です．
 
 - 試しに，navigationを行った際のbagファイルを取得し，再生してみましょう．
+
 ## rqt
 例  Bringupした際のトピックを図示したrqtグラフ  
 ![220117turtlebot3bringup_active-topic_rosgraph](https://user-images.githubusercontent.com/72721963/149799508-9851a869-6e2f-4f5e-8db6-e68bf650d4cc.png)  

@@ -3,31 +3,75 @@
 <!--
 このドキュメントは，JetsonNano(以下Nano)の環境構築を行います.  
 -->
-基本的には下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、手順やコマンドの説明を示していきます。  
-[参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit
+構成は，
+はーど
+そふと
+手順やコマンドの説明を示していきます。  
+
+基本的には下記のサイト通りに進めていけば問題ありませんが、各所で違う部分があるので、
+[参考]：https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit  
+ 
 
 ## microSDカードにOSをフラッシュ
 まず、microSDにJetPackというOSを書き込んでいきます。  
 JetPackは、JetsonモジュールをサポートしているOS(オペレーションシステム)です。  
 導入方法はraspberryPiにOSを導入する方法とほぼ同じです。  
 今回フラッシュする際に用いるソフトはetcherを，OSはJetPack4.5.1を使っていきます。  
-※2021年8月16日 現在、最新のJetPackは4.6となっているため、下記のJetPack ArchiveからJetPack 4.5.1をインストールしてください。  
+※2022年1月20日 現在、最新のJetPackは4.6となっているため、下記のJetPack ArchiveからJetPack 4.5.1をインストールしてください。  
 * JetPackサイト：https://developer.nvidia.com/embedded/jetpack  
 * JetPack Archive：https://developer.nvidia.com/embedded/jetpack-archive  
 * etcher：https://www.balena.io/etcher/
 
+
+### microSDをPCにセット  
+
+### etcherを開く  
+
+### JetPack 4.5.1を選択  
+
+### フラッシュする  
+
 約10分かかります．
 
-## ハードウェアの設定
+※etcherでフラッシュできない場合  
+windowsの場合は，「管理者権限で起動」でetcherを立ち上げてください．
 
+
+## ハードウェアの設定
+##### ハードウェアの構成表
+| Item | Model | Quantiny |
+| :--- | :---: | :---: |
+| Base Robot | Tutlebot3 | 1 |
+| Actuators | DYNAMIXEL XL430-W250 | 2 |
+| Battery | LI-PO Battery 11.1V 1800mAh | 1 |
+| Lidar | LDS-01(HLS-LFCD2) | 1 |
+| SBC | OpenCR 1.0 | 1 |
+|  | Jetson Nano Developer Kit a02 | 1 |
+| Camera | Microsoft LifeCam HD5000 7ND-00006 | 1 |
+| WiFi Dongle | TP-Link TL-WN725N | 1 |
+
+### ロボットの組み立て
+まず，Turtlebot3をRaspberryPiを取り付けない状態で組み立てます．
+[参考]：http://www.robotis.com/service/download.php?no=748  
+
+RaspberryPiの代わりにJetonNanoを取り付けます．
+<!--
+##### 取り付け例
+[JetsonNano取り付けた図]
+##### USBカメラ取り付け位置
+[取り付けた図]
+##### Lidar(USBLDS-2)取り付け位置
+[取り付けた図]
+-->
 
 https://developer.nvidia.com/embedded/jetpack  
 上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。  
-ハードウェアの情報(DEVELOPER KIT SETUP AND HARDWARE)：Jetson Nano Developer Kit Guide pdf5~9ページ
+Jetson Nanoハードウェアの情報(DEVELOPER KIT SETUP AND HARDWARE)：Jetson Nano Developer Kit Guide pdf5~9ページ
 ##### 参考画像
 ![Jetsonnano環境構築画像２](https://user-images.githubusercontent.com/72721963/129450142-f498d82c-4e78-4957-90b9-a45ea2850295.png)
 
 ### 電源
+<!--
 Jetson Nano Developer Kit Guide pdf 8,9ページ
 ```
 Micro-USB Power Supply Options
@@ -50,13 +94,14 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 デベロッパーキット）は、5.25Vを供給するように設計されています。重要なのは、Jetson Nanoは5.25Vを供給するように設計されていることです。
 モジュールが動作するには、最低でも4.75Vが必要です。
 ```
+-->
 
 #### microUSB(J28:Micro B USB)から  
 直流の5V, 2.0Aであれば、microUSBジャック(J28:Micro B USB)から電源が供給できます。  
 
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
 
-#### GPIOpinから  
+#### GPIOpin(J41 expansion header)から  
 - 5V2.5A供給
 RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、  
 pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。  
@@ -66,6 +111,7 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 
 ##### 接続の様子
 ![gpiopin5vgnd](https://user-images.githubusercontent.com/72721963/149796942-e498d9bc-4ff3-4303-a8de-88a3e1c9658c.jpg)
+
 ![opencr5vconnector](https://user-images.githubusercontent.com/72721963/149796963-39fdb8de-b7a1-4ae2-a51d-b1b775744722.jpg
 
 - 5V5A供給
@@ -97,7 +143,7 @@ OpenCR側端子
 URL
 -->
 
-##### 40ピンヘッダの詳細(J41)
+##### 40ピンヘッダの詳細(J41 expansion header)
 ![Screenshot from 2021-08-16 18-13-58](https://user-images.githubusercontent.com/72721963/129547185-4d66e4e2-b3b4-4c00-a118-2b6cbd68f255.png)  
 
 #### DC電源(J25:Power Jack)から
@@ -107,6 +153,7 @@ DC電源ジャックの内径は2.1mm，外径は5.5mmとなっています．
 ##### [DC電源ジャックの図]
 -->
 
+<!--
 ```
 [J25] Power jack for 5V⎓4A power supply. Accepts a 2.1×5.5×9.5 mm plug with
 positive polarit.
@@ -131,7 +178,9 @@ J41 拡張ヘッダーから 5V⎓5A を供給します（各ピン 2.5A）。
 J25 電源ジャックの奥行きは 9.5 mm で、内径 2.1 mm、外径 5.5 mm の正極性プラグが使用可能です。一例として、NVIDIA社が検証した
 AdafruitのGEO241DA-0540電源は、Jetson Nano Developer Kitで使用することができます。
 ```
-* アダプタ  
+-->
+
+* アダプタ(DC電源)    
 https://www.amazon.co.jp/exec/obidos/ASIN/B015RKFAA2/karaage0703-22/
 * ジャンパーピン  
 https://www.amazon.co.jp/BULLET-Bullet-%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%91%E3%83%BC%E3%83%94%E3%83%B35%E8%89%B2%E3%82%BB%E3%83%83%E3%83%88-JP02/dp/B005KVKKRC/ref=pd_sbs_2/357-4633742-6187440?pd_rd_w=ioLJ0&pf_rd_p=4e34a507-1281-42ae-953a-93a761caa89c&pf_rd_r=QR08AXXFZ3ZZ5AV5X0MN&pd_rd_r=6d0faf28-06bc-4f5f-ad8a-b0605bf30cc4&pd_rd_wg=RE4CV&pd_rd_i=B005KVKKRC&psc=1
@@ -143,8 +192,9 @@ https://www.amazon.co.jp/SODIAL-USB-2-1mm-5-5mm%E3%83%A2%E3%82%B8%E3%83%A5%E3%83
 * https://karaage.hatenadiary.jp/entry/2019/08/19/073000
 * https://www.jetsonhacks.com/nvidia-jetson-nano-j41-header-pinout/  
 * https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/hw_setup_jetson_io.html
+(Jetson Nano Developer Kit Guide pdf 5~9ページ)
 
-### JetPackのセットアップ
+### JetPack(OS)のセットアップ
 microSDにフラッシュできたら，OSのセットアップに入ります．  
 ![](https://digital-light.jp/wp-content/uploads/2019/04/0n04.jpg)  
 acceptしてcontinue  
@@ -176,6 +226,7 @@ https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano-%E6%99%82%E9%96%93%
 - ネットワーク設定について  
 
 <!--
+Anydeskでもいいかも  
 ### vncの設定
 
 [参考]vino
@@ -326,6 +377,7 @@ https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9A%E7
 
 ### 参考文献
 * Raspberry Piで学ぶ ROSロボット入門(書籍)  
-url：https://www.amazon.co.jp/Raspberry-Pi%E3%81%A7%E5%AD%A6%E3%81%B6-ROS%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%85%A5%E9%96%80-%E4%B8%8A%E7%94%B0-%E9%9A%86%E4%B8%80/dp/4822239292/ref=asc_df_4822239292/?tag=jpgo-22&linkCode=df0&hvadid=295706574430&hvpos=&hvnetw=g&hvrand=14626331669425143640&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009299&hvtargid=pla-526453135916&psc=1&th=1&psc=1  
+https://www.amazon.co.jp/Raspberry-Pi%E3%81%A7%E5%AD%A6%E3%81%B6-ROS%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%85%A5%E9%96%80-%E4%B8%8A%E7%94%B0-%E9%9A%86%E4%B8%80/dp/4822239292/ref=asc_df_4822239292/?tag=jpgo-22&linkCode=df0&hvadid=295706574430&hvpos=&hvnetw=g&hvrand=14626331669425143640&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009299&hvtargid=pla-526453135916&psc=1&th=1&psc=1  
 * nvidia developer jetpack sdk  
-url：https://developer.nvidia.com/embedded/jetpack
+https://developer.nvidia.com/embedded/jetpack
+

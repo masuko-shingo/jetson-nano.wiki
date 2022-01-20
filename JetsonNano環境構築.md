@@ -90,12 +90,13 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 -->
 
 #### microUSB(J28:Micro B USB)から  
-直流の5V, 2.0Aであれば、microUSBジャック(J28:Micro B USB)から電源が供給できます。  
-
+直流5V, 2.0Aの給電を行いたい場合、microUSBジャック(J28:Micro B USB)から電源が供給できます。
+JetsonNanoのデフォルト給電方式になります．    
+※Micro B USBからの給電で処理の重いプロセスなどを動かす場合，突然電源が落ちる場合があります．  
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
 
 #### GPIOpin(J41 expansion header)から  
-- 5V2.5A供給
+-5　2.5A供給
 RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、  
 pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。  
 <!--

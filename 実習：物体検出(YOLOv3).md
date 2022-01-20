@@ -386,6 +386,10 @@ https://www.amazon.co.jp/%E3%83%AD%E3%82%B8%E3%82%AF%E3%83%BC%E3%83%AB-C310n-%E3
 Microsoft LifeCam HD5000 7ND-00006
 https://www.amazon.co.jp/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88-%E3%82%A6%E3%82%A7%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9-LifeCam-HD-5000-7ND-00006/dp/B003CYMA4U
 
-## SLAM，ナビゲーションの実習
-SLAMやナビゲーションを行う実習のドキュメントはこちらです．
-https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ATurtlebot3%E3%81%AE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99(SLAM,-Navigation)
+## ドキュメント
+・はじめに
+https://github.com/masuko-shingo/jetson-nano/blob/main/README.md
+・環境構築
+https://github.com/masuko-shingo/jetson-nano/wiki/Jetsonnano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89
+・実習:ナビゲーション面
+https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)

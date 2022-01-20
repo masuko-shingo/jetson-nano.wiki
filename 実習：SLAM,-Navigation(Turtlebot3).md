@@ -6,7 +6,6 @@
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  
 
 JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
-[図を挿入]  
 
 - 電源投入  
 →microUSB Bの場合はケーブルを接続  
@@ -370,7 +369,8 @@ rosrun map_server map_saver -f ~/map
 保存後は名前を変更してわかりやすく  
 ※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨
 ## Navigation
-bringupまで同工程 
+[bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#bringup)
+まで同工程 
 PC側で
 ```
 PC$ roscore

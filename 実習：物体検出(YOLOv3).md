@@ -366,9 +366,6 @@ $ ./darknet detector train build/darknet/x64/data/obj.data cfg/yolo-obj.cfg dark
 最後に，自作データセットで学習させたモデルを用いて画像認識を行っていきます．
 ここは，学習済みモデルを用いた際と同じ流れになります．
 
-## 物体検出(自作データセット)
-
-
 ## 参考文献
 Yolov3論文：
 https://arxiv.org/abs/1804.02767

@@ -57,13 +57,13 @@ RaspberryPiの代わりにJetonNanoを取り付けます．
 [取り付けた図]
 -->
 
+### 電源
 https://developer.nvidia.com/embedded/jetpack  
 上記のURL、Jetson Nano Developer Kit Guideに各種詳細が載っています。  
 Jetson Nanoハードウェアの情報(DEVELOPER KIT SETUP AND HARDWARE)：Jetson Nano Developer Kit Guide pdf5~9ページ
 ##### 参考画像
 ![Jetsonnano環境構築画像２](https://user-images.githubusercontent.com/72721963/129450142-f498d82c-4e78-4957-90b9-a45ea2850295.png)
 
-### 電源
 <!--
 Jetson Nano Developer Kit Guide pdf 8,9ページ
 ```

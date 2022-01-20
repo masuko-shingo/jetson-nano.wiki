@@ -51,7 +51,7 @@ windowsの場合は，「管理者権限で起動」でetcherを立ち上げて�
 | WiFi Dongle | TP-Link TL-WN725N | 1 |
 
 ### ロボットの組み立て
-まず，Turtlebot3をRaspberryPiを取り付けない状態で組み立てます．
+まず，Turtlebot3をRaspberryPiを取り付けない状態で組み立てます．  
 [参考]：http://www.robotis.com/service/download.php?no=748  
 
 RaspberryPiの代わりにJetonNanoを取り付けます．

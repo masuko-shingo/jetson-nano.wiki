@@ -5,7 +5,6 @@
 基本的にはROBOTISのe-manualに近いセットアップを行っていきますが、度々異なる点があるため、手順を記述していきます。  
 [参考]：https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/  
 
-### 手順
 JetsonNano(以下Nano)に、有線LANケーブル(WiFiドングル)、モニタ(HDMIもしくはDisplayPort)、マウス、キーボードが接続されているか確認する。
 [図を挿入]  
 

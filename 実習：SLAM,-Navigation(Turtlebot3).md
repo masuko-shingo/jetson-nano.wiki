@@ -425,18 +425,18 @@ $ rosbag play -l recorded1.bag
 - 試しに，navigationを行った際のbagファイルを取得し，再生してみましょう．
 ## rqt
 例  Bringupした際のトピックを図示したrqtグラフ  
-![220117turtlebot3bringup_active-topic_rosgraph](https://user-images.githubusercontent.com/72721963/149799508-9851a869-6e2f-4f5e-8db6-e68bf650d4cc.png)
-この図はrqtグラフとよばれ，ノード間で飛んでいる(publish，subscribeされている)，トピックを図で表したものです．
+![220117turtlebot3bringup_active-topic_rosgraph](https://user-images.githubusercontent.com/72721963/149799508-9851a869-6e2f-4f5e-8db6-e68bf650d4cc.png)  
+この図はrqtグラフとよばれ，ノード間で飛んでいる(publish，subscribeされている)，トピックを図で表したものです．  
+`rqt_graph`で，現在ROSで飛んでいるトピックを図示し，視覚化してくれます．
 ```
 $ rqt_graph
 ```
-このコマンドで，現在ROSで飛んでいるトピックを図示し，視覚化してくれます．
 
 - slamノードを立ち上げた状態でrqtグラフを見てみましょう．  
 参考：  
-https://qiita.com/srs/items/e6fb075ff57fa7ff8812
+https://qiita.com/srs/items/e6fb075ff57fa7ff8812  
+http://wiki.ros.org/rqt_graph  
 
-http://wiki.ros.org/rqt_graph
-
-### 物体検出の実習
+### ドキュメント
+実習：物体検出(YOLOv3)  
 https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9A%E7%89%A9%E4%BD%93%E6%A4%9C%E5%87%BA(YOLOv3)

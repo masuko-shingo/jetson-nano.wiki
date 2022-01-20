@@ -16,9 +16,8 @@ JetPackは、JetsonモジュールをサポートしているOS(オペレーシ�
 * etcher：https://www.balena.io/etcher/
 
 
-### microSDをPCにセット  
-
 ### etcherを開く  
+microSDをPCにセットして，etcherを開きます．  
 
 ### JetPack 4.5.1を選択  
 

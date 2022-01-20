@@ -90,7 +90,7 @@ GEO151UB-6025電源（NVIDIAによりJetson Nanoでの使用が認証されて�
 -->
 
 #### microUSB(J28:Micro B USB)から  
-直流5V, 2.0Aの給電を行いたい場合、microUSBジャック(J28:Micro B USB)から電源が供給できます。
+直流5V, 2.0Aの給電を行いたい場合，microUSBジャック(J28:Micro B USB)から電源が供給できます．  
 JetsonNanoのデフォルト給電方式になります．    
 ※Micro B USBからの給電で処理の重いプロセスなどを動かす場合，突然電源が落ちる場合があります．  
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
@@ -98,8 +98,8 @@ JetsonNanoのデフォルト給電方式になります．
 #### GPIOpin(J41 expansion header)から  
 アダプタを使用せず，RiPoバッテリからOpenCRを介して電源供給をする場合は、GPIOpin(J41 expansion header)からの給電を行います．  
 - 5V2.5A供給
-RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、  
-pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。  
+RiPoバッテリからOpenCRを介して電源供給をする場合は，turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し，  
+pin番号4(5V)に赤を，pin番号6(GND)に黒を接続します．  
 <!--
 [ケーブルの図]  
 -->
@@ -110,7 +110,7 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 ![opencr5vconnector](https://user-images.githubusercontent.com/72721963/149796963-39fdb8de-b7a1-4ae2-a51d-b1b775744722.jpg
 
 - 5V5A供給
-pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。 
+pin番号2,4(5V)に赤を，pin番号6(GND)に黒を接続します． 
 この場合は供給電流が2Aを超えているため，ジャンパーピンをJ48のピン(J48 Power Select Header pins)に追加します．  
 <!--
 ##### [J48のピンの図]  

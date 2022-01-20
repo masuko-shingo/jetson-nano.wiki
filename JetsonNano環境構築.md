@@ -406,7 +406,7 @@ issueのurl：https://github.com/masuko-shingo/jetson-nano/issues/4
 これでロボットの環境構築、セットアップは終了です。
 その他ドキュメントについては，その他の項目を参照してください．
 
-## その他の項目
+## ドキュメント
 はじめに：  
 https://github.com/masuko-shingo/jetson-nano/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB
 

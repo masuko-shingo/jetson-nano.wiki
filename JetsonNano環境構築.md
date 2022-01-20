@@ -49,11 +49,12 @@ windowsの場合は，「管理者権限で起動」でetcherを立ち上げて�
 
 RaspberryPiの代わりにJetonNanoを取り付けます．
 <!--
+図のようにJetsonNano，USBカメラ，Lidar(USB2LDS)を取り付けてください．  
 ##### 取り付け例
 [JetsonNano取り付けた図]
 ##### USBカメラ取り付け位置
 [取り付けた図]
-##### Lidar(USBLDS-2)取り付け位置
+##### Lidar(USB2LDS)取り付け位置
 [取り付けた図]
 -->
 
@@ -96,7 +97,7 @@ JetsonNanoのデフォルト給電方式になります．
 ![documents_microusbB](https://user-images.githubusercontent.com/72721963/149659523-2bd7c8c3-644a-477a-87bc-f0faf97716bc.png)
 
 #### GPIOpin(J41 expansion header)から  
-アダプタを使用せず，RiPoバッテリからOpenCRを介して電源供給をする場合は、PIOpin(J41 expansion header)からの給電を行います．  
+アダプタを使用せず，RiPoバッテリからOpenCRを介して電源供給をする場合は、GPIOpin(J41 expansion header)からの給電を行います．  
 - 5V2.5A供給
 RiPoバッテリからOpenCRを介して電源供給をする場合は、turtlebot3でのOpenCRからraspberryPiに電源供給するケーブルを流用し、  
 pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。  
@@ -111,7 +112,7 @@ pin番号4(5V)に赤を、pin番号6(GND)に黒を接続します。
 
 - 5V5A供給
 pin番号2,4(5V)に赤を、pin番号6(GND)に黒を接続します。 
-この場合はジャンパーピンをJ48のピン(J48 Power Select Header pins)に追加します．  
+この場合は供給電流が2Aを超えているため，ジャンパーピンをJ48のピン(J48 Power Select Header pins)に追加します．  
 <!--
 ##### [J48のピンの図]  
 -->
@@ -144,6 +145,7 @@ URL
 #### DC電源(J25:Power Jack)から
 DC電源から5V4Aで給電する場合は，DC電源ジャック(J25 power jack)にアダプタを接続します．  
 DC電源ジャックの内径は2.1mm，外径は5.5mmとなっています．  
+この場合も供給電流が2Aを超えているため，ジャンパーピンをJ48のピン(J48 Power Select Header pins)に追加します．  
 <!--
 ##### [DC電源ジャックの図]
 -->
@@ -192,7 +194,8 @@ https://www.amazon.co.jp/SODIAL-USB-2-1mm-5-5mm%E3%83%A2%E3%82%B8%E3%83%A5%E3%83
 * https://karaage.hatenadiary.jp/entry/2019/08/19/073000
 
 ### JetPack(OS)のセットアップ
-microSDにフラッシュできたら，OSのセットアップに入ります．  
+JetpackをmicroSDにフラッシュできたら，OSのセットアップに入ります．  
+Nanoの電源をつけ
 ![](https://digital-light.jp/wp-content/uploads/2019/04/0n04.jpg)  
 acceptしてcontinue  
 ![](https://digital-light.jp/wp-content/uploads/2019/04/on05.jpg)  

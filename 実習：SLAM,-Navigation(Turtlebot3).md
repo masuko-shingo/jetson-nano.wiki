@@ -65,7 +65,7 @@ $ ssh jetsonnano@IPアドレス
 ```
 と入力
 初めて接続する場合は以下の例のようなメッセージが表示されるが、yesと打ち、許可をする。  
-例
+例  
 ![doc-firstssh drawio](https://user-images.githubusercontent.com/72721963/149745008-9525f327-0c04-498a-9c83-57673c70f056.png)
 
 許可をした後は、
@@ -329,7 +329,9 @@ currently:	linear vel 0.04	 angular vel 0.0
 キーボードの `w`,`a`,`s`,`d`キーでロボット動かせれば完了です．
 ### 備考
 `s`キーで停止できます．
+<!--
 joystickでのteleoperationも行えます．
+-->
 ## SLAM
 ここまでは，ロボットを立ち上げるbringup，動かすteleoperationを行いました．  
 ここからは，ロボットを動かして，自分の位置推定を行いながら，地図を生成する，SLAMを行います．  

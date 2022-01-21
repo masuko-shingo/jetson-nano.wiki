@@ -199,9 +199,9 @@ $ mv ~/.ros/frame*.jpg workspace/
 [参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
 
 ### アノテーション(ラベリング)
-ここでは，labelImgというアノテーションツールを用います．
-labelImgはpascalVOC形式，YOLO形式どちらの形式でもアノテーションできるツールです．
-Yolo_Labelというツールもありますが，ここではlabelImgでのアノテーション手順を示していきます．
+ここでは，labelImgというアノテーションツールを用います．  
+labelImgはpascalVOC形式，YOLO形式どちらの形式でもアノテーションできるツールです．  
+Yolo_Labelというツールもありますが，ここではlabelImgでのアノテーション手順を示していきます．  
 
 使用するツール：labelImg  
 https://github.com/tzutalin/labelImg/tree/98e88371adc0203e170a7aa423e1b22df0570589  

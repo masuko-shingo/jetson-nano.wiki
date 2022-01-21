@@ -244,11 +244,11 @@ $ labelImg
 ![doc_annotation2_Screenshot from 2022-01-19 15-06-51](https://user-images.githubusercontent.com/72721963/150074622-93d36774-9cd7-4954-a18a-c0b636ad22e6.png)
 
 5. ラベル名を設定します．  
-ここでは例としてtb3とします．
+ここでは例としてtb3とします．  
 ![doc_annotation3_Screenshot from 2022-01-19 15-07-02](https://user-images.githubusercontent.com/72721963/150074643-407e097b-99d5-4774-b322-4e8db618dd4a.png)
 
-ラベル名を設定後は，
-6. 「保存する」もしくは'ctrl+s'でアノテーション結果を保存します．
+ラベル名を設定後は，  
+6. 「保存する」もしくは'ctrl+s'でアノテーション結果を保存します．  
 ![doc_annotation4_Screenshot from 2022-01-19 15-07-15](https://user-images.githubusercontent.com/72721963/150074693-3f72dccd-9b24-4365-a183-00f36ce3871f.png)
 
 ※「表示」の「自動で保存する」にチェックをいれると手間が省けます．  

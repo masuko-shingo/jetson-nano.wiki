@@ -405,7 +405,9 @@ bagファイルは，大まかに説明するとノード，プロセス間の�
 ロボットや，プログラムを動作させている状態で録ると，取得できたbagファイルの再生を行うことにより，  
 動作させた際のロボットやプログラムの状況を確認,することができます．そのため，デバッグ作業等で用いることが多いです．  
 参考：  
+<!--
 https://qiita.com/srs/items/f6e2c36996e34bcc4d73  
+-->
 http://wiki.ros.org/rosbag/Commandline  
 
 ### rosbag record
@@ -439,7 +441,9 @@ $ rqt_graph
 
 - slamノードを立ち上げた状態でrqtグラフを見てみましょう．  
 参考：  
+<!--
 https://qiita.com/srs/items/e6fb075ff57fa7ff8812  
+-->
 http://wiki.ros.org/rqt_graph  
 
 ### ドキュメント

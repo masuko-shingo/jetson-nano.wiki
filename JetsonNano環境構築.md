@@ -397,7 +397,55 @@ e-manualと同様の内容になります．
 
 ## 動作確認
 確認のため、Teleoperation(キー操作)を行います。
+まずbringupを行います．
+```
+$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch 
+... logging to /home/jetsonnano/.ros/log/99e71d62-f459-11eb-9fcf-7c7635a4ab69/roslaunch-jetsonnano-desktop-10689.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
 
+started roslaunch server http://192.168.0.57:36809/
+
+SUMMARY
+========
+
+PARAMETERS
+ * /model: burger
+ * /rosdistro: melodic
+ * /rosversion: 1.14.11
+
+NODES
+  /
+    turtlebot3_teleop_keyboard (turtlebot3_teleop/turtlebot3_teleop_key)
+
+ROS_MASTER_URI=http://192.168.0.42:11311
+
+process[turtlebot3_teleop_keyboard-1]: started with pid [10701]
+
+Control Your TurtleBot3!
+---------------------------
+Moving around:
+        w
+   a    s    d
+        x
+
+w/x : increase/decrease linear velocity (Burger : ~ 0.22, Waffle and Waffle Pi : ~ 0.26)
+a/d : increase/decrease angular velocity (Burger : ~ 2.84, Waffle and Waffle Pi : ~ 1.82)
+
+space key, s : force stop
+
+CTRL-C to quit
+
+currently:	linear vel 0.01	 angular vel 0.0 
+currently:	linear vel 0.01	 angular vel 0.1 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.1 
+currently:	linear vel 0.0	 angular vel 0.2 
+```
+キーボードの `w`,`a`,`s`,`d`キーでロボット動かせれば完了です．
+### 備考
+`s`キーで停止できます．
 #### エラーについて
 bringupが通らないエラーについては下記のissueを参考にしてください。  
 issueのurl：https://github.com/masuko-shingo/jetson-nano/issues/4
@@ -423,4 +471,3 @@ https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu18.04_desktop
 https://www.amazon.co.jp/Raspberry-Pi%E3%81%A7%E5%AD%A6%E3%81%B6-ROS%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%85%A5%E9%96%80-%E4%B8%8A%E7%94%B0-%E9%9A%86%E4%B8%80/dp/4822239292/ref=asc_df_4822239292/?tag=jpgo-22&linkCode=df0&hvadid=295706574430&hvpos=&hvnetw=g&hvrand=14626331669425143640&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009299&hvtargid=pla-526453135916&psc=1&th=1&psc=1  
 * nvidia developer jetpack sdk  
 https://developer.nvidia.com/embedded/jetpack
-

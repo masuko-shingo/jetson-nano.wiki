@@ -215,40 +215,45 @@ pip3のインストール
 ```
 $ sudo apt install python3-pip
 ```
-- アノテーションツールをインストール
-pip3で
+- アノテーションツールをインストール  
+pip3で  
 ```
 $ pip3 install labelImg
 ```
-※インストールできない場合，こちらのissueを試してください．
-url：https://github.com/masuko-shingo/jetson-nano/issues/8
+※インストールできない場合，こちらのissueを試してください．  
+url：https://github.com/masuko-shingo/jetson-nano/issues/8  
 
 #### ラベリング
-前項目でインストールができたら，`labelImg`でツールを起動
+1. 前項目でインストールができたら，`labelImg`でツールを起動
 ```
 $ labelImg
 ```
 起動時の画面  
 ![doc_annotation0_Screenshot from 2022-01-19 14-11-56](https://user-images.githubusercontent.com/72721963/150074579-46346d04-fcfb-43bf-963d-7df8b1c6799d.png)
 
-「ディレクトリを開く」で，生成したjpg画像が格納されているディレクトリを開いてください．  
-例
+2.　「ディレクトリを開く」で，生成したjpg画像が格納されているディレクトリを開いてください．  
+例  
 ![doc_annotation1_Screenshot from 2022-01-18 14-56-43](https://user-images.githubusercontent.com/72721963/150069441-b18e5eaf-c99a-4f89-a5a6-5351fc647792.png)
-YOLO形式でアノテーションを行いたいため，「PascalVOC」を選択して「YOLO」と表示された状態にします．  
+
+3. YOLO形式でアノテーションを行いたいため，「PascalVOC」を選択して「YOLO」と表示された状態にします．  
 ![doc_annotation2 Diagram drawio](https://user-images.githubusercontent.com/72721963/150078259-8e684f09-5df1-4756-9451-03d7d19dde18.png)
 
-「矩形を作成する」を選択して矩形(バウンディングボックス)を作成します．  
+4. 「矩形を作成する」を選択して矩形(バウンディングボックス)を作成します．  
 認識したい物体をドラッグで囲みます.  
-例
+例  
 ![doc_annotation2_Screenshot from 2022-01-19 15-06-51](https://user-images.githubusercontent.com/72721963/150074622-93d36774-9cd7-4954-a18a-c0b636ad22e6.png)
-ラベル名を設定します．  
+
+5. ラベル名を設定します．  
 ここでは例としてtb3とします．
 ![doc_annotation3_Screenshot from 2022-01-19 15-07-02](https://user-images.githubusercontent.com/72721963/150074643-407e097b-99d5-4774-b322-4e8db618dd4a.png)
-ラベル名を設定後は，「保存する」もしくは'ctrl+s'でアノテーション結果を保存します．
-![doc_annotation4_Screenshot from 2022-01-19 15-07-15](https://user-images.githubusercontent.com/72721963/150074693-3f72dccd-9b24-4365-a183-00f36ce3871f.png)
-「表示」から「自動で保存する」にチェックをいれると手間が省けます．  
 
-保存したディレクトリにテキストファイルがあるか確認します．  
+ラベル名を設定後は，
+6. 「保存する」もしくは'ctrl+s'でアノテーション結果を保存します．
+![doc_annotation4_Screenshot from 2022-01-19 15-07-15](https://user-images.githubusercontent.com/72721963/150074693-3f72dccd-9b24-4365-a183-00f36ce3871f.png)
+
+※「表示」の「自動で保存する」にチェックをいれると手間が省けます．  
+
+- 保存したディレクトリにテキストファイルがあるか確認します．  
 保存できていれば，ラベル名が記述されているclasses.txtと，画像に対応したtxtファイルが生成されています．  
 例
 ```
@@ -264,6 +269,9 @@ classes.txt frame0293.txt
 最初の数値0は，クラス数を意味している数字であり，0の場合はクラス数が1つ，1の場合はクラス数が2つということになります．  
 次の4つの数値0.373437 0.445833 0.365625 0.562500は，画像内におけるバウンディングボックスの座標を意味します．  
 左からx座標，y座標，幅(width)，高さ(height)となっています．画像内左上が(x,y)(0,0)になっています．  
+
+
+***
 
 これで，アノテーション作業は終了です．
 次の項目では，学習(トレーニング)に入っていきます．

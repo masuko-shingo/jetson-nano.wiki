@@ -392,12 +392,27 @@ map_fileはslamで保存した地図を選択する.
 ※export TURTLEBOT3_MODEL=${TB3_MODEL}は.bashrcに記述している場合は不要  
 ※デフォルトで生成される地図ファイルは、＄HOMEにmap.yamlが生成されるが、名前、保存されている場所(パス)を変更した場合は対応させる。(mapファイルの名前はデフォルトのままでのみ動作を確認した)  
 rvizが開き、マップ、ロボットモデル、などが表示されていれば成功  
-rviz画面上部にある2destimateをクリックし、ロボットが現在居る位置を設定する。ドラッグすることによって向きを指定できる。
-2destimateで現在位置を合わせたら、teleopで散らばったパーティクルを収束させる。  
+![doc-navigation-Screenshot from 2022-01-24 01-05-32](https://user-images.githubusercontent.com/72721963/150687315-63afffa0-65a3-4ff4-aca3-32a46fcd3906.png)
+<!--
+[マップ，ロボットモデルをハイライト表示した図を挿入]
+-->
+rviz画面上部にある2D Pose Estimateをクリックし、ロボットが現在居る位置を設定する。ドラッグすることによって向きを指定できる。  
+<!--
+[2destimateをハイライト表示した図を挿入]
+-->
+2D Pose Estimateで現在位置を合わせたら、teleopで散らばったパーティクルを収束させる。  
+url
 ```
 masuko@masuko-PC-VKM24BZG1:~$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
-緑の小さい矢印(パーティクル)がロボットモデルぐらいまで収束するまでランドマークと合わせ続ける
+緑の小さい矢印(パーティクル)がロボットモデルぐらいまで収束するまでランドマークと合わせ続ける  
+![doc-navigation-2-Screenshot from 2022-01-24 01-09-17](https://user-images.githubusercontent.com/72721963/150687437-0b9bc3c0-a619-4a01-8627-1594a1d2227d.png)
+
+パーティクルがおおよそ収束したら，ゴールを設定する.  
+rviz画面上部にある2D Nav Goalをクリックし、ロボットが現在居る位置を設定する。ドラッグすることによって向きを指定できる。 
+ドラッグを離すと，ナビゲーションが始まる．
+
+- ロボットの進行方向に障害物を置いて，挙動を観察してみましょう．
 
 ## bagファイルを録る(rosbag)
 rosbagというコマンドを用いてbagファイルを取得します．  
@@ -428,7 +443,7 @@ $ rosbag play -l recorded1.bag
 このコマンドで取得したbagファイルを再生します．
 オプションにより，再生速度や，ループ再生等が可能です．
 
-- 試しに，navigationを行った際のbagファイルを取得し，再生してみましょう．
+- navigationを行った際のbagファイルを取得し，再生してみましょう．
 
 ## rqt_graph
 例  Bringupした際のトピックを図示したrqtグラフ  

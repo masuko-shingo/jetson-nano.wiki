@@ -1,4 +1,4 @@
-## SLAM, Navigation(Turtlebot3)
+## SLAM, Navigation(Turtlebot3パッケージ)
 この項目では，地図生成やナビゲーションについて，実習を通して学んでいきます．
 以下に手順，説明を示します．
 ## 準備
@@ -369,8 +369,9 @@ rosrun map_server map_saver -f ~/map
 -fは地図をどこに保存するかのパスを指定できる  
 この場合/home/（ユーザー名）に保存される  
 生成されるファイルはmap.pgmとmap.yaml  
-保存後は名前を変更してわかりやすく  
+保存後は名前を変更してわかりやすくする．  
 ※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨
+
 ## Navigation
 [bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#bringup)
 まで同工程 

@@ -180,8 +180,10 @@ AdafruitのGEO241DA-0540電源は、Jetson Nano Developer Kitで使用するこ�
 https://www.amazon.co.jp/exec/obidos/ASIN/B015RKFAA2/karaage0703-22/
 * ジャンパーピン  
 https://www.amazon.co.jp/dp/B005KVKKRC/
-* ケーブル(DCジャック外形5.5内径2.1)
+<!--
+* ケーブル(DCジャック外形5.5内径2.1)  
 https://www.amazon.co.jp/dp/B07B6HVWXH/
+-->
 
 [参考]
   

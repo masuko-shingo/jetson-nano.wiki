@@ -181,7 +181,7 @@ https://www.amazon.co.jp/exec/obidos/ASIN/B015RKFAA2/karaage0703-22/
 * ジャンパーピン  
 https://www.amazon.co.jp/dp/B005KVKKRC/
 * ケーブル(DCジャック外形5.5内径2.1)
-https://www.amazon.co.jp/SODIAL-USB-2-1mm-5-5mm%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BFDC%E3%83%90%E3%83%AC%E3%83%AB%E3%82%AA%E3%82%B9%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E9%9B%BB%E6%BA%90%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%97%E3%83%A9%E3%82%B0%E3%80%81USB-DC%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB-1M%EF%BC%885V%EF%BC%9FDC-12V%EF%BC%89/dp/B07B6HVWXH/ref=sr_1_15?keywords=%E5%87%BA%E5%8A%9B5v4a+dc&qid=1639907219&sr=8-15
+https://www.amazon.co.jp/dp/B07B6HVWXH/
 
 [参考]
   

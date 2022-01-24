@@ -257,7 +257,7 @@ Anydeskでもいいかも
 ### ROS(melodic)の導入
 JetPackの設定が完了した後は，ROSを導入していきます．  
 今回のJetpack4.5.1では，ubuntu-desktop(18.04)とほぼ同じ環境なので，ubuntuのバージョンと合わせた，ROS(melodic)を導入します．  
-上田隆一(ryuichiueda)先生のセットアップスクリプトを用いてセットアップを行います．
+上田隆一([ryuichiueda](https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu18.04_desktop))先生のセットアップスクリプトを用いてセットアップを行います．
 
 #### 準備
 まずは，aptの更新，アップグレードと，  

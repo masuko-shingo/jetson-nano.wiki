@@ -121,7 +121,7 @@ $ vim ~/.bashrc
 ```
 $ source ~/.bashrc
 ```
-## bringup
+## Bringup
 前項の，[JetsonNanoとPCを接続する](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#pc%E3%81%A8jetsonnano%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B)
 ができた後は，turtlebot3のrosパッケージを用いて，bringupを行います．
 

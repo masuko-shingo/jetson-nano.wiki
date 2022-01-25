@@ -412,6 +412,147 @@ e-manualと同様の内容になります．
 ## 動作確認
 確認のため、Teleoperation(キー操作)を行います。
 まずbringupを行います．
+### bringup
+turtlebot3のrosパッケージを用いて，bringupを行います．
+
+#### 準備
+まずはJetsonNano(以下Nano)に，有線LANケーブル(WiFiドングル)，LiDAR，OpenCR，モニタ(HDMIもしくはDisplayPort)が接続されているか確認する。
+
+#### 手順
+PC側で，`roscore`を立ち上げ、NanoとPCのやりとりができるようにする
+```
+$ roscore
+```
+`ssh`でNanoにログイン  
+(下記は例)
+```
+$ ssh jetsonnano@IPアドレス
+```
+ログイン後、`/dev/ttyUSB0`が存在するか確認
+```
+$ ls /dev/ttyUSB0
+```
+もしくは
+```
+$ cd ~/catkin_ws/src/hls_lfcd_lds_driver/applications
+$ ls /dev/ttyUSB0
+```
+存在しない場合のメッセージ例  
+```
+$ Permission denied
+```
+存在する場合は権限を与える  
+※存在しない場合はLidarが接続されていない可能性
+```
+$ sudo chmod a+rw /dev/ttyUSB0
+```
+`/dev/ttyACM0`が存在するか確認
+```
+$ ls /dev/ttyACM0
+```
+存在する場合は権限を与える
+※存在しない場合はOpenCRが接続されていない可能性
+```
+$ sudo chmod 777 /dev/ttyACM0
+```
+`/dev/ttyACM0`、`/dev/ttyUSB0`に権限を与えたら、bringupする  
+
+例
+```
+$ roslaunch turtlebot3_bringup turtlebot3_robot.launch 
+... logging to /home/jetsonnano/.ros/log/99e71d62-f459-11eb-9fcf-7c7635a4ab69/roslaunch-jetsonnano-desktop-10309.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+
+started roslaunch server http://192.168.0.57:37433/
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: melodic
+ * /rosversion: 1.14.11
+ * /turtlebot3_core/baud: 115200
+ * /turtlebot3_core/port: /dev/ttyACM0
+ * /turtlebot3_core/tf_prefix: 
+ * /turtlebot3_lds/frame_id: base_scan
+ * /turtlebot3_lds/port: /dev/ttyUSB0
+
+NODES
+  /
+    turtlebot3_core (rosserial_python/serial_node.py)
+    turtlebot3_diagnostics (turtlebot3_bringup/turtlebot3_diagnostics)
+    turtlebot3_lds (hls_lfcd_lds_driver/hlds_laser_publisher)
+
+ROS_MASTER_URI=http://192.168.0.42:11311
+
+process[turtlebot3_core-1]: started with pid [10321]
+process[turtlebot3_lds-2]: started with pid [10322]
+process[turtlebot3_diagnostics-3]: started with pid [10323]
+[INFO] [1627995276.036103]: ROS Serial Python Node
+[INFO] [1627995276.076289]: Connecting to /dev/ttyACM0 at 115200 baud
+[INFO] [1627995278.191598]: Requesting topics...
+[INFO] [1627995278.221709]: Note: publish buffer size is 1024 bytes
+[INFO] [1627995278.228189]: Setup publisher on sensor_state [turtlebot3_msgs/SensorState]
+[INFO] [1627995278.243128]: Setup publisher on firmware_version [turtlebot3_msgs/VersionInfo]
+[INFO] [1627995278.678712]: Setup publisher on imu [sensor_msgs/Imu]
+[INFO] [1627995278.696463]: Setup publisher on cmd_vel_rc100 [geometry_msgs/Twist]
+[INFO] [1627995278.834303]: Setup publisher on odom [nav_msgs/Odometry]
+[INFO] [1627995278.845176]: Setup publisher on joint_states [sensor_msgs/JointState]
+[INFO] [1627995278.857941]: Setup publisher on battery_state [sensor_msgs/BatteryState]
+[INFO] [1627995278.869624]: Setup publisher on magnetic_field [sensor_msgs/MagneticField]
+[INFO] [1627995280.419722]: Setup publisher on /tf [tf/tfMessage]
+[INFO] [1627995280.448152]: Note: subscribe buffer size is 1024 bytes
+[INFO] [1627995280.457733]: Setup subscriber on cmd_vel [geometry_msgs/Twist]
+[INFO] [1627995280.479522]: Setup subscriber on sound [turtlebot3_msgs/Sound]
+[INFO] [1627995280.496880]: Setup subscriber on motor_power [std_msgs/Bool]
+[INFO] [1627995280.518429]: Setup subscriber on reset [std_msgs/Empty]
+[INFO] [1627995281.563173]: Setup TF on Odometry [odom]
+[INFO] [1627995281.585275]: Setup TF on IMU [imu_link]
+[INFO] [1627995281.594502]: Setup TF on MagneticField [mag_link]
+[INFO] [1627995281.602713]: Setup TF on JointState [base_link]
+[INFO] [1627995281.630359]: --------------------------
+[INFO] [1627995281.645076]: Connected to OpenCR board!
+[INFO] [1627995281.656418]: This core(v1.2.2) is compatible with TB3 Burger
+[INFO] [1627995281.665803]: --------------------------
+[INFO] [1627995281.683916]: Start Calibration of Gyro
+[INFO] [1627995284.123878]: Calibration End
+```
+`ctrl+alt+t`
+もしくは、
+`ctrl+shift+t`で別端末を開いて
+
+再度ssh通信でNanoにログイン
+```
+$ ssh jetsonnano@192.168.0.57
+jetsonnano@192.168.0.57's password: 
+Welcome to Ubuntu 18.04.5 LTS (GNU/Linux 4.9.201-tegra aarch64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+This system has been minimized by removing packages and content that are
+not required on a system that users do not log into.
+
+To restore this content, you can run the 'unminimize' command.
+
+47 updates can be applied immediately.
+30 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
+Last login: Tue Aug  3 22:52:58 2021 from 192.168.0.42
+```
+
+### Teleoperation
+
+[bringup](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/_edit#bringup)
+でロボットを立ち上げることができたら，  
+ここからは，Teleoperation(遠隔操作)で動かしていきます．  
+同じくturltebot3のrosパッケージを用います．
+
+#### 手順
+ログインできたら、teleop_keyする
 ```
 $ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch 
 ... logging to /home/jetsonnano/.ros/log/99e71d62-f459-11eb-9fcf-7c7635a4ab69/roslaunch-jetsonnano-desktop-10689.log
@@ -430,7 +571,7 @@ PARAMETERS
  * /rosversion: 1.14.11
 
 NODES
-  /https://emanual.robotis.com/docs/en/platform/turtlebot3/opencr_setup/#opencr-setup
+  /
     turtlebot3_teleop_keyboard (turtlebot3_teleop/turtlebot3_teleop_key)
 
 ROS_MASTER_URI=http://192.168.0.42:11311
@@ -456,6 +597,33 @@ currently:	linear vel 0.01	 angular vel 0.1
 currently:	linear vel 0.0	 angular vel 0.0 
 currently:	linear vel 0.0	 angular vel 0.1 
 currently:	linear vel 0.0	 angular vel 0.2 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.01	 angular vel 0.0 
+currently:	linear vel 0.02	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.01	 angular vel 0.0 
+currently:	linear vel 0.02	 angular vel 0.0 
+currently:	linear vel 0.03	 angular vel 0.0 
+currently:	linear vel 0.04	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.01	 angular vel 0.0 
+wcurrently:	linear vel 0.02	 angular vel 0.0 
+currently:	linear vel 0.02	 angular vel 0.1 
+currently:	linear vel 0.02	 angular vel 0.2 
+currently:	linear vel 0.02	 angular vel 0.3 
+currently:	linear vel 0.02	 angular vel 0.4 
+currently:	linear vel 0.0	 angular vel 0.0 
+currently:	linear vel 0.01	 angular vel 0.0 
+currently:	linear vel 0.02	 angular vel 0.0 
+currently:	linear vel 0.03	 angular vel 0.0 
+currently:	linear vel 0.04	 angular vel 0.0 
 ```
 キーボードの `w`,`a`,`s`,`d`キーでロボット動かせれば完了です．
 ### 備考

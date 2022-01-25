@@ -75,14 +75,38 @@ $ Make
 ```
 ## 物体検出(学習済みモデル)
 ここからは，デフォルトで入っている学習済みモデルを用いて，画像認識を行ってみます．  
+
+- ディレクトリの移動  
 ```
 $ cd ~/darknet
+```
+- 推定を行う際
+```
+$ ./darknet detector test cfg/coco.data cfg/yolov3.cfg yolov3.weights data/dog.jpg 
+```
+※dog.jpgは例
+dataに認識したい画像を追加すると他の画像の推定を行える
+frame0000を追加した際の例
+```
+$ ./darknet detector test cfg/coco.data cfg/yolov3.cfg yolov3.weights data/frame0000.jpg 
 ```
 ### USBカメラを用いた物体検出(学習済みモデル)
 ここでは，デフォルトで入っている学習済みモデルを用いて，USBカメラ画像から物体認識を行ってみます．  
+- ディレクトリの移動  
 ```
 $ cd ~/darknet
 ```
+- 推定を行う際
+```
+$ ./darknet detector demo cfg/coco.data cfg/yolov3.cfg yolov3.weights -c 0
+```
+最後の数値`0`はUSBの当てられている値．
+調べたい場合は，`ls /dev/ttyUSB*`と入力．
+```
+$ ls /dev/ttyUSB*
+```
+※`*`はワイルドカード
+
 ## 物体検出(自作データセット)
 学習済みモデルでは，データセットはCOCOデータセット，ネットワークのモデルは学習済みのモデルを用いて，推論を行っていました．  
 ここからは，実際にデータセットを作成し，自作データセットでの学習，推論を行います．

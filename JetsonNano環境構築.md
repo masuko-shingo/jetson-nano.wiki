@@ -15,6 +15,7 @@
 [ROS(melodic)の導入](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/#rosmelodic%E3%81%AE%E5%B0%8E%E5%85%A5)
 [Turtlebot3システムのセットアップ](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#turtlebot3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 [OpenCRの設定](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/#opencr%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+[動作確認](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/#%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
 
 -->
 ## microSDカードにOSをフラッシュ
@@ -650,6 +651,6 @@ https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9A%E7
 * github ryuichiueda ros_setup_scripts_Ubuntu18.04_desktop  
 https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu18.04_desktop
 * Raspberry Piで学ぶ ROSロボット入門(書籍)  
-https://www.amazon.co.jp/Raspberry-Pi%E3%81%A7%E5%AD%A6%E3%81%B6-ROS%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%85%A5%E9%96%80-%E4%B8%8A%E7%94%B0-%E9%9A%86%E4%B8%80/dp/4822239292/ref=asc_df_4822239292/?tag=jpgo-22&linkCode=df0&hvadid=295706574430&hvpos=&hvnetw=g&hvrand=14626331669425143640&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009299&hvtargid=pla-526453135916&psc=1&th=1&psc=1  
+https://www.amazon.co.jp/dp/4822239292/  
 * nvidia developer jetpack sdk  
 https://developer.nvidia.com/embedded/jetpack

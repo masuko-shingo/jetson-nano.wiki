@@ -12,6 +12,10 @@
 
 [ハードウェアの設定](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A8%AD%E5%AE%9A)  
 
+> [ロボットの組み立て](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
+> 
+> [電源](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/_edit#%E9%9B%BB%E6%BA%90)
+
 [ソフトウェアの設定](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A8%AD%E5%AE%9A)  
 
 > [ROS(melodic)の導入](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/#rosmelodic%E3%81%AE%E5%B0%8E%E5%85%A5)

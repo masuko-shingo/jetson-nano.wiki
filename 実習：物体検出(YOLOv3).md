@@ -89,7 +89,8 @@ $ cd ~/darknet
 
 ### データセット作成
 まずは，データセットの作成を行います．  
-今回はTurtlebot3の画像を使用してデータセットを作成していきます．
+この作業は主にPCで行っていきます．
+今回はTurtlebot3の画像を使用してデータセットを作成していきますが，他のものでも構いません．
 
 <!--
 #### 教師画像の撮影
@@ -104,6 +105,7 @@ $ cd ~/darknet
 ### bagfileから画像を生成する方法  
 まずUSBカメラを起動させた状態でbagfileを取得します．
 USBカメラを起動した状態で`rosbag record -a`を行います．  
+※bagfileの取得はPCからでも，Nanoからでも構いません．
 - USBカメラの起動  
 ```
 $ roscore
@@ -197,6 +199,17 @@ $ mv ~/.ros/frame*.jpg workspace/
 で画像を移動させます．
 
 [参考]：http://wiki.ros.org/ja/rosbag/Tutorials/Exporting%20image%20and%20video%20data
+<!--
+### 別の方法で画像を取得する
+カメラを起動
+```
+$ roscore
+$ rosrun uvc
+$ rosrun image_view
+```
+右クリックで画像を保存
+frame0000から
+-->
 
 ### アノテーション(ラベリング)
 ここでは，labelImgというアノテーションツールを用います．  

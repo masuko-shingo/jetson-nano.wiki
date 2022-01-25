@@ -7,14 +7,21 @@
 ## 構成
 構成としては，ハードウェア面の設定を行ってから，ソフトウェア面の環境構築を行います．  
 基本的にすべての項目で，手順やコマンドの説明を示していきます。 
-この章の構成
-[microSDカードにOSをフラッシュ](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#microsd%E3%82%AB%E3%83%BC%E3%83%89%E3%81%ABos%E3%82%92%E3%83%95%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5)
-[ハードウェアの設定](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A8%AD%E5%AE%9A)
-[ソフトウェアの設定](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A8%AD%E5%AE%9A)
-[ROS(melodic)の導入](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/#rosmelodic%E3%81%AE%E5%B0%8E%E5%85%A5)
-[Turtlebot3システムのセットアップ](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#turtlebot3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+
+[microSDカードにOSをフラッシュ](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#microsd%E3%82%AB%E3%83%BC%E3%83%89%E3%81%ABos%E3%82%92%E3%83%95%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5)  
+
+[ハードウェアの設定](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A8%AD%E5%AE%9A)  
+
+[ソフトウェアの設定](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A8%AD%E5%AE%9A)  
+
+> [ROS(melodic)の導入](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/#rosmelodic%E3%81%AE%E5%B0%8E%E5%85%A5)
+> 
+> [Turtlebot3システムのセットアップ](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#turtlebot3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+
 [OpenCRの設定](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/#opencr%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+
 [動作確認](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89/#%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
+
 [参考文献](https://github.com/masuko-shingo/jetson-nano/wiki/JetsonNano%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE)
 
 ## microSDカードにOSをフラッシュ

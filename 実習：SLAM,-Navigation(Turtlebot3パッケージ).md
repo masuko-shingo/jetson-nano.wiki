@@ -255,7 +255,7 @@ Last login: Tue Aug  3 22:52:58 2021 from 192.168.0.42
 ```
 
 ## Teleoperation
-[bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#bringup)
+[Bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)#bringup)
 でロボットを立ち上げることができたら，  
 ここからは，Teleoperation(遠隔操作)で動かしていきます．  
 同じくturltebot3のrosパッケージを用います．

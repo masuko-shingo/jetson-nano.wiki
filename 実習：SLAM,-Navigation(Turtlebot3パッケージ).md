@@ -381,7 +381,7 @@ rosrun map_server map_saver -f ~/map
 ※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨
 
 ## Navigation
-[bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#bringup)
+[Bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)#bringup)
 まで同工程 
 PC側で
 ```
@@ -423,7 +423,7 @@ rviz画面上部にある2D Nav Goalをクリックし、ロボットが現在�
 
 - ロボットの進行方向に障害物を置いて，挙動を観察してみましょう．
 
-## bagファイルを録る(rosbag)
+## bagファイルの取得(rosbag)
 rosbagというコマンドを用いてbagファイルを取得します．  
 bagファイルは，大まかに説明するとノード，プロセス間のトピックを記録したもので，  
 ロボットや，プログラムを動作させている状態で録ると，取得できたbagファイルの再生を行うことにより，  

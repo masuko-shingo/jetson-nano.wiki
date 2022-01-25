@@ -100,7 +100,7 @@ $ cd ~/darknet
 ```
 $ ./darknet detector demo cfg/coco.data cfg/yolov3.cfg yolov3.weights -c 0
 ```
-最後の数値`0`はUSBの当てられている値．
+最後の数値`0`はUSBカメラに当てられている値．  
 調べたい場合は，`ls /dev/ttyUSB*`と入力．
 ```
 $ ls /dev/ttyUSB*

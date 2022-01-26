@@ -3,10 +3,10 @@
 論文や著者のサイトは末尾の"参考文献"に記述しています．
 
 ### 動作を確認したUSBカメラ  
-Logicool C310 HD WEBCAM
+Logicool C310 HD WEBCAM  
 https://www.amazon.co.jp/dp/B084CC82PH/
 
-Microsoft LifeCam HD5000 7ND-00006
+Microsoft LifeCam HD5000 7ND-00006  
 https://www.amazon.co.jp/dp/B003CYMA4U
 
 ## 環境構築

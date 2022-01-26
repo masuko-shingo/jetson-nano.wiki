@@ -126,24 +126,24 @@ $ ls /dev/ttyUSB*
 8x2+8x2+1=33枚
 -->
 
-### bagfileから画像を生成する方法  
-まずUSBカメラを起動させた状態でbagfileを取得します．
+### bagファイルから画像を生成する  
+まずUSBカメラを起動させた状態でbagファイルを取得します．
 USBカメラを起動した状態で`rosbag record -a`を行います．  
-※bagfileの取得はPCからでも，Nanoからでも構いません．
+※bagファイルの取得はPCからでも，Nanoからでも構いません．
 - USBカメラの起動  
 ```
 $ roscore
 $ roslaunch usb_cam usb_cam-test.launch
 ```
-- bagfileを取得する  
+- bagファイルを取得する  
 全てのトピックを撮る場合(推奨)
 ```
 $ rosbag record -a
 ```
-bagfileの記録が始まったのを確認したら，認識したい物体を撮影します．  
+bagファイルの記録が始まったのを確認したら，認識したい物体を撮影します．  
 できるだけ様々な環境(背景)で，いろいろな角度の物体を撮影しましょう．  
 
-- bagfileから画像を取得
+- bagファイルから画像を取得
 ```
 $ roscd image_view
 $ rosmake image_view --rosdep-install
@@ -174,7 +174,7 @@ launchファイルに以下の内容を記述します．
 </launch>
 ~
 ```
-※`/home/masuko/2022-01-12-16-48-01.bag`の部分は，recordした任意のbagfileが存在するパスに当てはめてください．  
+※`/home/masuko/2022-01-12-16-48-01.bag`の部分は，recordした任意のbagファイルが存在するパスに当てはめてください．  
 `/image_raw`の部分は，`rosbag info`で確認できます．  
 例
 ```
@@ -203,7 +203,7 @@ $ roslaunch export.launch
 [rosbag-1] process has finished cleanly
 log file: /home/masuko/.ros/log/e7529e8c-737a-11ec-aa06-7c7635a4ab69/rosbag-1*.log
 ```
-取得した画像は，`~/.ros`に生成されています．  
+取得した画像は，`~/.ros`ディレクトリ内に生成されています．  
 ※500枚程度生成されます．  
 生成された画像を確認
 ```
@@ -319,9 +319,9 @@ classes.txt frame0293.txt
 まずは，学習を始める準備を行います．
 
 ### darknet53.conv74のダウンロード
-特徴抽出機darknet53.conv74のダウンロードをします．
+ネットワークアーキテクチャdarknet53.conv74のダウンロードをします．
 ```
-$ cd darknet/build/darknet/x64/
+$ cd ~/yolov3/darknet/build/darknet/x64/
 $ wget https://pjreddie.com/media/files/darknet53.conv.74
 ```
 ### yolov3.cfgの編集

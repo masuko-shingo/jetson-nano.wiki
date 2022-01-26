@@ -124,6 +124,7 @@ $ source ~/.bashrc
 ## Bringup
 前項の，[JetsonNanoとPCを接続する](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3)#pc%E3%81%A8jetsonnano%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B)
 ができた後は，turtlebot3のrosパッケージを用いて，bringupを行います．
+bringupはロボットを立ち上げるプロセスです．IMUのキャリブレーション等を行います．
 
 ### 準備
 まずはJetsonNano(以下Nano)に，有線LANケーブル(WiFiドングル)，LiDAR，OpenCR，モニタ(HDMIもしくはDisplayPort)が接続されているか確認する。
@@ -258,7 +259,7 @@ Last login: Tue Aug  3 22:52:58 2021 from 192.168.0.42
 [Bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)#bringup)
 でロボットを立ち上げることができたら，  
 ここからは，Teleoperation(遠隔操作)で動かしていきます．  
-同じくturltebot3のrosパッケージを用います．
+同じくturltebot3パッケージを用います．
 
 ### 手順
 ログインできたら、teleop_keyする
@@ -317,31 +318,20 @@ currently:	linear vel 0.02	 angular vel 0.0
 currently:	linear vel 0.0	 angular vel 0.0 
 currently:	linear vel 0.0	 angular vel 0.0 
 currently:	linear vel 0.01	 angular vel 0.0 
-currently:	linear vel 0.02	 angular vel 0.0 
-currently:	linear vel 0.03	 angular vel 0.0 
-currently:	linear vel 0.04	 angular vel 0.0 
-currently:	linear vel 0.0	 angular vel 0.0 
-currently:	linear vel 0.0	 angular vel 0.0 
-currently:	linear vel 0.01	 angular vel 0.0 
-wcurrently:	linear vel 0.02	 angular vel 0.0 
-currently:	linear vel 0.02	 angular vel 0.1 
-currently:	linear vel 0.02	 angular vel 0.2 
-currently:	linear vel 0.02	 angular vel 0.3 
-currently:	linear vel 0.02	 angular vel 0.4 
-currently:	linear vel 0.0	 angular vel 0.0 
-currently:	linear vel 0.01	 angular vel 0.0 
-currently:	linear vel 0.02	 angular vel 0.0 
-currently:	linear vel 0.03	 angular vel 0.0 
-currently:	linear vel 0.04	 angular vel 0.0 
 ```
 キーボードの `w`,`a`,`s`,`d`キーでロボット動かせれば完了です．
 ### 備考
 `s`キーで停止できます．
 <!--
-joystickでのteleoperationも行えます．
+joystickさえあれば，joystickでのteleoperationも行えます．
+```
+$ 
+```
 -->
+
 ## SLAM
-ここまでは，ロボットを立ち上げるbringup，動かすteleoperationを行いました．  
+ここまでは，ロボットを立ち上げる[Bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)#bringup)，
+キーボードで動かす[Teleoperation](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM%2C-Navigation%28Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%29/_edit#teleoperation%E9%81%A0%E9%9A%94%E6%93%8D%E4%BD%9C)を行いました．  
 ここからは，ロボットを動かして，自分の位置推定を行いながら，地図を生成する，SLAMを行います．  
 
 ### 手順
@@ -379,6 +369,8 @@ rosrun map_server map_saver -f ~/map
 生成されるファイルはmap.pgmとmap.yaml  
 保存後は名前を変更してわかりやすくする．  
 ※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨
+- rviz画面で地図生成される様子を確認してみましょう
+- 動的障害物(人など)が地図として残るか確認してみましょう
 
 ## Navigation
 [Bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)#bringup)

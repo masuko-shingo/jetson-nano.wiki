@@ -319,7 +319,7 @@ classes.txt frame0293.txt
 まずは，学習を始める準備を行います．
 
 ### darknet53.conv74のダウンロード
-ネットワークアーキテクチャdarknet53.conv74のダウンロードをします．
+特徴抽出器darknet53.conv74のダウンロードをします．
 ```
 $ cd ~/yolov3/darknet/build/darknet/x64/
 $ wget https://pjreddie.com/media/files/darknet53.conv.74

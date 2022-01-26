@@ -33,7 +33,7 @@ $ export LD_LIBRARY_PATH=/usr/local/cuda-10.0/lib64${LD_LIBRARY_PATH:+:${LD_LIBR
 Yolov3のリポジトリをgithubからcloneしてきます．
 ```
 $ git clone https://github.com/AlexeyAB/darknet
-$ cd darknet #darknetに移動
+$ cd ~/yolov3/darknet #darknetに移動
 ```
 - 重みのダウンロード  
 重みをダウンロードしてきます．  
@@ -78,14 +78,14 @@ $ Make
 
 - ディレクトリの移動  
 ```
-$ cd ~/darknet
+$ cd ~/yolov3/darknet
 ```
 - 推定を行う際
 ```
 $ ./darknet detector test cfg/coco.data cfg/yolov3.cfg yolov3.weights data/dog.jpg 
 ```
-※dog.jpgは例
-dataに認識したい画像を追加すると他の画像の推定を行える
+※dog.jpgは例  
+dataに認識したい画像を追加すると他の画像の推定を行える  
 frame0000を追加した際の例
 ```
 $ ./darknet detector test cfg/coco.data cfg/yolov3.cfg yolov3.weights data/frame0000.jpg 
@@ -94,7 +94,7 @@ $ ./darknet detector test cfg/coco.data cfg/yolov3.cfg yolov3.weights data/frame
 ここでは，デフォルトで入っている学習済みモデルを用いて，USBカメラ画像から物体認識を行ってみます．  
 - ディレクトリの移動  
 ```
-$ cd ~/darknet
+$ cd ~/yolov3/darknet
 ```
 - 推定を行う際
 ```

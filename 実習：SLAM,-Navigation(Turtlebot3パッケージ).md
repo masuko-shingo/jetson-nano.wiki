@@ -151,7 +151,7 @@ $ ls /dev/ttyUSB0
 ```
 存在しない場合のメッセージ例  
 ```
-$ Permission denied
+# ls: cannot access '/dev/ttyUSB0': No such file or directory
 ```
 存在する場合は権限を与える  
 ※存在しない場合はLidarが接続されていない可能性

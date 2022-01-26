@@ -90,10 +90,11 @@ password:
 [ssh passwd図を挿入]  
 
 ### IPアドレスが変更されていた場合
+#### PC側
 PC側で
 ROS_MASTER_URI,ROS_HOSTNAMEのIPアドレスを変更する
 ```
-$ vim ~/.bashrc
+PC$ vim ~/.bashrc
 ```
 
 例
@@ -104,13 +105,13 @@ $ vim ~/.bashrc
 
 変更を反映させる  
 ```
-$ source ~/.bashrc
+PC$ source ~/.bashrc
 ```
-
+#### Nano側
 Nano側でも同じく、
 ROS_MASTER等のIPを変更
 ```
-$ vim ~/.bashrc
+Nano$ vim ~/.bashrc
 ```
 ```
 # export ROS_MASTER_URI=http://PCのIPアドレス:11311
@@ -262,9 +263,9 @@ Last login: Tue Aug  3 22:52:58 2021 from 192.168.0.42
 同じくturltebot3パッケージを用います．
 
 ### 手順
-ログインできたら、teleop_keyする
+PC側でteleop_keyする
 ```
-$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch 
+PC$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch 
 ... logging to /home/jetsonnano/.ros/log/99e71d62-f459-11eb-9fcf-7c7635a4ab69/roslaunch-jetsonnano-desktop-10689.log
 Checking log directory for disk usage. This may take a while.
 Press Ctrl-C to interrupt
@@ -334,6 +335,9 @@ $
 キーボードで動かす[Teleoperation](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM%2C-Navigation%28Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%29/_edit#teleoperation%E9%81%A0%E9%9A%94%E6%93%8D%E4%BD%9C)を行いました．  
 ここからは，ロボットを動かして，自分の位置推定を行いながら，地図を生成する，SLAMを行います．  
 
+- rviz画面で地図生成される様子を確認してみましょう
+- 動的障害物(人など)が地図として残るか確認してみましょう
+
 ### 手順
 まず，最初にbringupを行います．  
 PC側で
@@ -348,12 +352,14 @@ jetsonnano$ roslaunch turtlebot3_bringup turtlebot3_robot.launch
 再度PC側
 SLAMノードを起動します．
 ```
-PC$ export TURTLEBOT3_MODEL=${TB3_MODEL}
+PC$ export TURTLEBOT3_MODEL=burger
 PC$ roslaunch turtlebot3_slam turtlebot3_slam.launch
 ```
-※export TURTLEBOT3_MODEL=${TB3_MODEL}は.bashrcに記述している場合は不要  
-※bringup時source ~/.bashrcの打ち忘れがあるとlidarのトピックが飛んでこず、rvizにmap,robotmodelに問題が発生する
-
+※`export TURTLEBOT3_MODEL=burger`は.bashrcに記述している場合は不要  
+※bringup時，Nano側の`ROS_MASTER_URI`や`ROS_HOSTNAME`のIPアドレスが正しく設定されていない．もしくは，`source ~/.bashrc`の打ち忘れがあるとlidarのトピックが飛んでこず、rvizにmap,robotmodelに問題が発生する．[対処法]()https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM%2C-Navigation%28Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%29/#nano%E5%81%B4
+<!--
+例
+-->
 別端末、PC側で
 ```
 PC$ export TURTLEBOT3_MODEL=burger
@@ -361,18 +367,20 @@ PC$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 ```
 ロボットを動かし、マッピングする  
 マッピングした地図を保存
+別端末で
 ```
-rosrun map_server map_saver -f ~/map
+PC$ rosrun map_server map_saver -f ~/map
 ```
 -fは地図をどこに保存するかのパスを指定できる  
 この場合/home/（ユーザー名）に保存される  
 生成されるファイルはmap.pgmとmap.yaml  
 保存後は名前を変更してわかりやすくする．  
 ※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨
-- rviz画面で地図生成される様子を確認してみましょう
-- 動的障害物(人など)が地図として残るか確認してみましょう
 
 ## Navigation
+
+- ロボットの進行方向に障害物を置いて，挙動を観察してみましょう．
+
 [Bringup](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)#bringup)
 まで同工程 
 PC側で
@@ -413,13 +421,14 @@ masuko@masuko-PC-VKM24BZG1:~$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.
 rviz画面上部にある2D Nav Goalをクリックし、ロボットが現在居る位置を設定する。ドラッグすることによって向きを指定できる。 
 ドラッグを離すと，ナビゲーションが始まる．
 
-- ロボットの進行方向に障害物を置いて，挙動を観察してみましょう．
-
 ## bagファイルの取得
 `rosbag`というコマンドを用いてbagファイルを取得します．  
 bagファイルは，大まかに説明するとノード，プロセス間のトピックを記録したもので，  
 ロボットや，プログラムを動作させている状態で録ると，取得できたbagファイルの再生を行うことにより，  
 動作させた際のロボットやプログラムの状況を確認,することができます．そのため，デバッグ作業等で用いることが多いです．  
+
+- navigationを行った際のbagファイルを取得し，再生してみましょう．
+
 参考：  
 <!--
 https://qiita.com/srs/items/f6e2c36996e34bcc4d73  
@@ -443,8 +452,6 @@ $ rosbag play -l recorded1.bag
 ```
 このコマンドで取得したbagファイルを再生します．
 オプションにより，再生速度や，ループ再生等が可能です．
-
-- navigationを行った際のbagファイルを取得し，再生してみましょう．
 
 ## rqt_graph
 例  Bringupした際のトピックを図示したrqtグラフ  

@@ -1,11 +1,10 @@
 ## SLAM, Navigation(Turtlebot3パッケージ)
 この項目では，地図生成やナビゲーションについて，実習を通して学んでいきます．  
 実習内容は，
-- Teleopelation(遠隔操作)
-- SLAM(地図生成)
-- Navigation
-- bagファイル取得
-
+- [Teleopration(遠隔操作)](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM%2C-Navigation%28Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%29/_edit#teleoperation%E9%81%A0%E9%9A%94%E6%93%8D%E4%BD%9C)
+- [SLAM(地図生成)](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM,-Navigation(Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)#slam)
+- [Navigation(自律走行)](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM%2C-Navigation%28Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%29/_edit#navigation)
+- [bagファイル取得](https://github.com/masuko-shingo/jetson-nano/wiki/%E5%AE%9F%E7%BF%92%EF%BC%9ASLAM%2C-Navigation%28Turtlebot3%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%29/_edit#bag%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E5%8F%96%E5%BE%97)
 となっています．
 
 以下に手順，説明を示します．
@@ -375,7 +374,7 @@ PC$ rosrun map_server map_saver -f ~/map
 この場合/home/（ユーザー名）に保存される  
 生成されるファイルはmap.pgmとmap.yaml  
 保存後は名前を変更してわかりやすくする．  
-※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨
+※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨  
 [(デモ)SLAMを行う様子](https://youtu.be/gwGdIPUF0_w)
 
 ## Navigation
@@ -420,8 +419,9 @@ masuko@masuko-PC-VKM24BZG1:~$ roslaunch turtlebot3_teleop turtlebot3_teleop_key.
 
 パーティクルがおおよそ収束したら，ゴールを設定する.  
 rviz画面上部にある2D Nav Goalをクリックし、ロボットが現在居る位置を設定する。ドラッグすることによって向きを指定できる。 
-ドラッグを離すと，ナビゲーションが始まる．
+ドラッグを離すと，ナビゲーションが始まる．  
 
+[(デモ)Navigationの様子](https://youtu.be/OZ8bpgLhdhE)
 ## bagファイルの取得
 `rosbag`というコマンドを用いてbagファイルを取得します．  
 bagファイルは，大まかに説明するとノード，プロセス間のトピックを記録したもので，  

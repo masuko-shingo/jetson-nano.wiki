@@ -376,6 +376,7 @@ PC$ rosrun map_server map_saver -f ~/map
 生成されるファイルはmap.pgmとmap.yaml  
 保存後は名前を変更してわかりやすくする．  
 ※使用する地図の名前は、変更すると動かない場合があるのでmapのままを推奨
+[(デモ)SLAMを行う様子](https://youtu.be/gwGdIPUF0_w)
 
 ## Navigation
 
